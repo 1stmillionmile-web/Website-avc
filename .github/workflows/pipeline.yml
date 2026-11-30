@@ -1,0 +1,51 @@
+# Collects news and deals 4 times a day and saves the JSON files back to the repo.
+# Each save triggers Vercel to update the live site.
+# Runs are repeat-safe: sources already done today are skipped, failures are retried.
+name: Collect data
+
+on:
+  schedule:
+    # Times are UTC. IST = UTC + 5:30 → 7:00, 12:00, 17:00 and 22:00 IST.
+    - cron: "30 1 * * *"
+    - cron: "30 6 * * *"
+    - cron: "30 11 * * *"
+    - cron: "30 16 * * *"
+  workflow_dispatch: # lets you start a run by hand from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-data
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run the pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_FREE_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: python pipeline/run.py
+
+      - name: Save new data
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "data: $(date -u +'%Y-%m-%d %H:%M') UTC run"
+            git pull --rebase
+            git push
+          fi

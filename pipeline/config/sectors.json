@@ -1,0 +1,13 @@
+{
+  "_help": "Asha Ventures sectors (from ashaventures.in, Nov 2026) and the words that tag an item with them. Matching is case-insensitive on title + snippet; words are matched as whole words. An item can get several sectors. Edit freely.",
+  "sectors": [
+    { "name": "Healthcare", "keywords": ["healthcare", "healthtech", "health tech", "hospital", "hospitals", "clinic", "clinics", "diagnostic", "diagnostics", "pharmacy", "e-pharmacy", "pharma", "medtech", "medical", "patients", "telemedicine", "insurtech health", "wellness", "biotech"] },
+    { "name": "Financial Services", "keywords": ["fintech", "lending", "lender", "nbfc", "microfinance", "credit", "loan", "loans", "insurance", "insurtech", "payments", "upi", "wealthtech", "housing finance", "home loans", "mortgage", "financial inclusion", "neobank", "savings", "gold loan"] },
+    { "name": "Sustainability", "keywords": ["climate", "climate tech", "cleantech", "sustainability", "sustainable", "waste", "recycling", "recycle", "circular economy", "plastic", "carbon", "solar", "renewable", "ev", "electric vehicle", "electric vehicles", "battery", "batteries", "green hydrogen", "water", "biofuel", "compost"] },
+    { "name": "Manufacturing", "keywords": ["manufacturing", "manufacturer", "factory", "factories", "industrial", "supply chain", "pli", "electronics manufacturing", "semiconductor", "robotics", "automation", "contract manufacturing", "machinery", "spacetech", "drone", "drones", "defence"] },
+    { "name": "Consumer", "keywords": ["d2c", "consumer", "brand", "brands", "fmcg", "retail", "e-commerce", "ecommerce", "quick commerce", "food", "beverage", "beauty", "fashion", "apparel", "snacks", "restaurant", "kirana"] },
+    { "name": "MSME Technology", "keywords": ["msme", "msmes", "smes", "small business", "small businesses", "b2b marketplace", "saas", "erp", "invoicing", "gst compliance", "digitisation", "digitization", "kirana tech", "sme lending"] },
+    { "name": "Agriculture", "keywords": ["agritech", "agri", "agriculture", "farmer", "farmers", "farm", "dairy", "crop", "crops", "fpo", "fisheries", "aquaculture", "seeds", "fertiliser", "fertilizer", "agri-input"] },
+    { "name": "Education", "keywords": ["edtech", "education", "school", "schools", "students", "exam prep", "test prep", "upskilling", "skilling", "learning", "coaching", "university"] }
+  ]
+}

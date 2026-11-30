@@ -1,0 +1,17 @@
+{
+  "_help": "Numbers you may want to change. The Gemini key is NOT here: put it in ashawebsite/.env as GEMINI_API_KEY=...",
+  "usd_to_inr": 88.0,
+  "eur_to_inr": 102.0,
+  "feed_lookback_hours": 36,
+  "google_news_pause_seconds": 3,
+  "google_news_retry_wait_seconds": 30,
+  "news_keep_days": 90,
+  "signals_keep_days": 180,
+  "deal_merge_days": 30,
+  "seen_days": 5,
+  "ai_batch_size": 40,
+  "max_funding_items_per_run": 120,
+  "spotlight_repeat_days": 365,
+  "gemini_models": ["gemini-3.6-flash", "gemini-flash-latest", "gemini-flash-lite-latest"],
+  "download_reminder_days": 7
+}

@@ -1,0 +1,16 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# website build output and packages
+web/node_modules/
+web/.next/
+
+# python
+__pycache__/
+*.pyc
+.ruff_cache/
+
+# temp files from safe writes
+*.tmp
