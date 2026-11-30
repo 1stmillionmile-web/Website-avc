@@ -1,4 +1,5 @@
 import { getSourcesConfig, getState } from "@/lib/data";
+import { dmyTime } from "@/components/format";
 
 export default function SourcesPage() {
   const cfg = getSourcesConfig();
@@ -21,7 +22,7 @@ export default function SourcesPage() {
         <div className="table-wrap"><table>
           <thead><tr><th>Started</th><th>New items</th><th>Deals</th><th>News</th><th>Signals</th><th>Gemini calls</th><th>Notes</th></tr></thead>
           <tbody>{runs.slice(0, 10).map((r) => (
-            <tr key={r.started}><td>{r.started?.replace("T", " ").slice(0, 16)}</td><td>{r.items_new}</td><td>{r.deals_added}</td><td>{r.news_added}</td><td>{r.signals_added}</td>
+            <tr key={r.started}><td>{dmyTime(r.started)}</td><td>{r.items_new}</td><td>{r.deals_added}</td><td>{r.news_added}</td><td>{r.signals_added}</td>
               <td>{r.ai_calls}{r.model && <span className="muted"> ({r.model})</span>}</td><td className="muted">{(r.errors || []).join(" · ")}</td></tr>))}
           </tbody></table></div>
       )}

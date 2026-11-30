@@ -42,6 +42,9 @@ const nextConfig = {
   outputFileTracingIncludes: {
     "/**": ["../data/*.json", "../pipeline/config/*.json"],
   },
+  async redirects() {
+    return [{ source: "/spotlight", destination: "/interests", permanent: true }]; // old tab address
+  },
   async headers() {
     return [
       { source: "/:path*", headers: securityHeaders },

@@ -67,3 +67,32 @@ tr:last-child td { border-bottom: 0; }
 pre.log { background: #1f1e1d; color: #eee; padding: 12px; border-radius: var(--radius); max-height: 320px; overflow: auto; font-size: 12px; white-space: pre-wrap; }
 .datenav { display: flex; gap: 8px; align-items: center; margin-bottom: 14px; }
 .empty { color: var(--muted); padding: 18px; text-align: center; border: 1px dashed var(--line); border-radius: var(--radius); }
+
+/* ---------- Asha Interests: deal boxes ---------- */
+.ai-pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 8px; }
+.ai-pills button { border-radius: 99px; padding: 6px 14px; }
+.ai-pills button.on { background: #1c2336; color: #fff; border-color: #1c2336; }
+.ai-pills button:disabled { opacity: .45; cursor: default; }
+.ai-day { margin-top: 26px; }
+.ai-date { font-family: var(--font-heading), sans-serif; font-weight: 700; font-size: 30px; margin: 0 0 6px; letter-spacing: .2px; }
+.ai-bucket { margin-top: 14px; }
+.ai-bucket-name { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .8px; color: var(--muted); margin-bottom: 10px; }
+.ai-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 24px; }
+.ai-card { background: #2f3a51; border: 1px solid #3d4862; border-radius: 10px; padding: 30px 26px 28px;
+  text-align: center; display: flex; flex-direction: column; align-items: center; color: #fff;
+  font-family: var(--font-body), sans-serif; }
+.ai-industry { color: #aab3c2; font-size: 16px; margin-bottom: 8px; }
+.ai-name { font-family: var(--font-heading), sans-serif; font-weight: 700; font-size: 38px; line-height: 1.12; overflow-wrap: anywhere; }
+.ai-raised { color: #e2ea6a; font-weight: 700; font-size: 21px; margin-top: 12px; }
+.ai-rule { width: 100%; height: 1px; background: #435069; margin: 26px 0; }
+.ai-backed { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+.ai-label { color: #8f98aa; font-size: 14px; margin-bottom: 8px; }
+.ai-investors { color: #c6ccd7; font-size: 18px; line-height: 1.6; }
+.ai-valuation { color: #8f98aa; font-style: italic; font-size: 17px; }
+.ai-button { margin-top: 24px; background: #e2ea6a; color: #1c2336; font-weight: 700; font-size: 17px;
+  padding: 12px 30px; border-radius: 4px; }
+.ai-button:hover { background: #eef37f; text-decoration: none; }
+@media (max-width: 600px) {
+  .ai-date { font-size: 24px; }
+  .ai-name { font-size: 32px; }
+}

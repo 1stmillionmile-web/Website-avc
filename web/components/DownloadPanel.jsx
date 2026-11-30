@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import { readDownloads, recordDownload } from "./DownloadReminder";
+import { dmy, dmyTime } from "./format";
 
 export default function DownloadPanel({ defaultFrom, defaultTo }) {
   const [from, setFrom] = useState(defaultFrom);
@@ -27,7 +28,7 @@ export default function DownloadPanel({ defaultFrom, defaultTo }) {
       <h2>Past downloads (this browser)</h2>
       {history.length === 0 ? <div className="empty">None yet.</div> : (
         <table><thead><tr><th>When</th><th>Range</th><th>Type</th></tr></thead>
-          <tbody>{history.map((h, i) => <tr key={i}><td>{h.at.replace("T", " ").slice(0, 16)}</td><td>{h.from} → {h.to}</td><td>{h.type}</td></tr>)}</tbody></table>
+          <tbody>{history.map((h, i) => <tr key={i}><td>{dmyTime(new Date(new Date(h.at).getTime() + 19800000).toISOString())}</td><td>{dmy(h.from)} → {dmy(h.to)}</td><td>{h.type}</td></tr>)}</tbody></table>
       )}
     </>
   );

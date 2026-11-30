@@ -17,7 +17,6 @@ function read(file, fallback) {
 export const getDeals = () => read(path.join(DATA_DIR, "deals.json"), { deals: [] }).deals;
 export const getNews = () => read(path.join(DATA_DIR, "news.json"), { items: [] }).items;
 export const getSignals = () => read(path.join(DATA_DIR, "signals.json"), { items: [] }).items;
-export const getSpotlights = () => read(path.join(DATA_DIR, "spotlight.json"), { spotlights: [] }).spotlights;
 export const getState = () => read(path.join(DATA_DIR, "state.json"), { runs: [], sources: {}, pending: [] });
 export const getSourcesConfig = () => read(path.join(CONFIG_DIR, "sources.json"), { feeds: [], searches: [] });
 export const getSettings = () => read(path.join(CONFIG_DIR, "settings.json"), {});

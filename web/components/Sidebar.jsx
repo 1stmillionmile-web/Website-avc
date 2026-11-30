@@ -1,11 +1,12 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { dmyTime } from "./format";
 
 const TABS = [
   ["/brief", "Daily Brief"],
   ["/deals", "VC Deals"],
-  ["/spotlight", "Deeptech Spotlight"],
+  ["/interests", "Asha Interests"],
   ["/news", "Sector News"],
   ["/signals", "Incubators & Grants"],
   ["/sources", "Sources"],
@@ -30,7 +31,7 @@ export default function Sidebar({ lastRun }) {
       <div className="side-foot">
         {lastRun ? (
           <>
-            Last run: {lastRun.started?.slice(0, 16).replace("T", " ")}
+            Last run: {dmyTime(lastRun.started)}
             <br />
             {lastRun.items_new} new items · {lastRun.deals_added} deals
           </>

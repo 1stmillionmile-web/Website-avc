@@ -80,3 +80,40 @@ class Sorting(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Window(unittest.TestCase):
+    """14-day first-in-first-out window, tested in a temporary folder (real data untouched)."""
+
+    def test_prune_keeps_14_days(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            data, raw = Path(tmp), Path(tmp) / "raw"
+            raw.mkdir()
+            old_data, old_raw = run.c.DATA, run.c.RAW
+            run.c.DATA, run.c.RAW = data, raw
+            try:
+                for day in ("2026-11-16", "2026-11-17", "2026-11-30"):
+                    c.save_json(raw / f"{day}.json", {"items": []})
+                c.save_json(data / "deals.json", {"schema": 1, "deals": [
+                    {"startup": "Old", "date": "2026-11-16"},
+                    {"startup": "Edge", "date": "2026-11-17"},
+                    {"startup": "New", "date": "2026-11-30"}]})
+                c.save_json(data / "spotlight.json", {"spotlights": []})
+                gone = run.prune("2026-11-30", 14)  # keeps 17 Nov to 30 Nov = 14 days
+                self.assertEqual(gone, {"deals": 1, "raw_files": 1})
+                left = [d["startup"] for d in c.load_json(data / "deals.json", {})["deals"]]
+                self.assertEqual(left, ["Edge", "New"])
+                self.assertEqual(sorted(p.stem for p in raw.glob("*.json")), ["2026-11-17", "2026-11-30"])
+                self.assertFalse((data / "spotlight.json").exists())
+            finally:
+                run.c.DATA, run.c.RAW = old_data, old_raw
+
+    def test_upsert_drops_old_items(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "news.json"
+            c.save_json(path, {"items": [{"id": "a", "date": "2026-11-16", "title": "old story"},
+                                         {"id": "b", "date": "2026-11-17", "title": "edge story"}]})
+            run.upsert_list(path, [], 14, "2026-11-30")
+            self.assertEqual([i["id"] for i in c.load_json(path, {})["items"]], ["b"])

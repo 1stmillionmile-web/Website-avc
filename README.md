@@ -47,18 +47,16 @@ pipeline/            Python, standard library only (nothing to pip install)
     settings.json    USD→INR rate, pauses, days kept, Gemini models
   tests/             offline tests
 data/                written by the pipeline
-  raw/<date>.json    ORIGINAL: everything seen that day; only added to, never edited
+  raw/<date>.json    everything seen that day (deleted after 14 days)
   deals.json         working file: all funding rounds
-  news.json          working file: sector headlines (90 days)
-  signals.json       working file: incubators, grants, demo days, launches (180 days)
-  spotlight.json     working file: one deeptech pick a day
+  news.json          working file: sector headlines
+  signals.json       working file: incubators, grants, demo days, launches
   state.json         runs, source health, headlines waiting for Gemini
-  downloads.json     last weekly download (written by the website)
 web/                 Next.js website (tabs on the left, work area on the right)
 ```
 
 ## Rules this code follows
 
-- Only public news goes to free Gemini. About 2–4 calls a day.
-- One raw original plus one working file per type, with no backup copies. Writes are atomic: temp file, then swap.
+- Only public news goes to free Gemini. About 1–3 calls a day.
+- A 14-day window, first in first out: anything older than 14 days is deleted on every run, so storage stays small. No backup copies. Writes are atomic: temp file, then swap.
 - Amounts are converted by code. A "check" tag means the number wasn't found in the headline.

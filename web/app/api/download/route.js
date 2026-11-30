@@ -1,5 +1,5 @@
 // Weekly download. The browser records the time (see DownloadReminder.jsx); nothing is saved here.
-import { getDeals, getNews, getSignals, getSpotlights } from "@/lib/data";
+import { getDeals, getNews, getSignals } from "@/lib/data";
 import { dealsToCsv } from "@/components/format";
 
 export const dynamic = "force-dynamic";
@@ -23,7 +23,6 @@ export async function GET(req) {
       deals,
       news: getNews().filter(inRange),
       signals: getSignals().filter(inRange),
-      spotlight: getSpotlights().filter(inRange),
     };
     return new Response(JSON.stringify(body, null, 2), {
       headers: { "Content-Type": "application/json", "Content-Disposition": `attachment; filename="startup-radar-${from}-to-${to}.json"` },

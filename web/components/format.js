@@ -14,6 +14,45 @@ export function shortDate(day) {
   return d.toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 }
 
+// "2026-11-30" -> "30-11-2026" (how dates are shown on the site and in downloads).
+export function dmy(day) {
+  return isDay(day) ? `${day.slice(8, 10)}-${day.slice(5, 7)}-${day.slice(0, 4)}` : "";
+}
+
+// "2026-11-30T09:11:00+05:30" -> "30-11-2026 09:11"
+export function dmyTime(iso) {
+  if (typeof iso !== "string") return "";
+  const day = dmy(iso.slice(0, 10));
+  return day ? `${day} ${iso.slice(11, 16)}`.trim() : "";
+}
+
+// "2026-11-30" -> "Monday, 30 November 2026"
+export function longDate(day) {
+  if (!isDay(day)) return "";
+  return new Date(day + "T00:00:00Z").toLocaleDateString("en-GB", {
+    weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+}
+
+// Asha Interests buckets. A deal goes to the first bucket whose rule matches its sector or industry.
+export const BUCKETS = [
+  { name: "Healthcare & Biotech", sectors: ["Healthcare"],
+    words: /health|bio|medic|medtech|pharma|diagnos|genom|clinic|hospital|therapeut|drug|wellness/i },
+  { name: "Financial Services", sectors: ["Financial Services"], words: null },
+  { name: "Manufacturing & Industrials", sectors: ["Manufacturing"],
+    words: /manufactur|industrial|factory|robot|semiconductor|chip|electronics|machin|automation|drone|defen[cs]e|aerospace|logistics|supply chain/i },
+  { name: "Climate & Deeptech", sectors: ["Sustainability", "Deeptech"],
+    words: /climate|clean|carbon|solar|energy|battery|\bev\b|electric vehicle|hydrogen|space|rocket|satellite|quantum|deeptech|deep tech/i },
+  { name: "Other Sectors", sectors: [], words: null },
+];
+
+export function bucketOf(d) {
+  const text = `${d.industry || ""} ${d.startup || ""}`;
+  for (const b of BUCKETS) {
+    if (b.sectors.includes(d.sector) || (b.words && b.words.test(text))) return b.name;
+  }
+  return "Other Sectors";
+}
+
 // True only for a real calendar date written as YYYY-MM-DD (rejects 2026-13-45 etc.).
 export function isDay(v) {
   if (typeof v !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(v)) return false;
@@ -36,7 +75,7 @@ export function safeUrl(v) {
 }
 
 const DEAL_COLUMNS = [
-  ["Date", (d) => d.date],
+  ["Date", (d) => dmy(d.date)],
   ["Startup", (d) => d.startup],
   ["Website", (d) => d.website],
   ["Sector", (d) => d.sector],

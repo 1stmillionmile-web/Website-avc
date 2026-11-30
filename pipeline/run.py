@@ -3,21 +3,21 @@
 
   1. Reads every feed and Google News search in config/sources.json
   2. Keeps only new items (not seen in the last few days) and saves them, untouched,
-     to data/raw/<date>.json  (the "original raw" file; only added to, never edited)
+     to data/raw/<date>.json  (the "original raw" file for that day)
   3. Tags each item with Asha's sectors (code, no AI) and routes it:
        funding headlines  -> Gemini extracts the round -> data/deals.json
        sector articles    -> data/news.json      (titles + links only)
        incubator / grant / accelerator / launches -> data/signals.json
-       deeptech headlines -> one Gemini pick a day -> data/spotlight.json
-  4. Logs the run and each source's health in data/state.json
+  4. Keeps a 14-day window (first in, first out): older deals, news, signals and raw
+     files are deleted, so storage never grows
+  5. Logs the run and each source's health in data/state.json
 
-Free Gemini only, about 2-4 calls a day. Funding items that could not be sent to Gemini
+Free Gemini only, about 1-3 calls a day. Funding items that could not be sent to Gemini
 (no key, limit reached) wait in state.json and are sent on the next run.
 
 Usage (from the ashawebsite folder):
   python pipeline/run.py               normal run
   python pipeline/run.py --no-ai       collect and sort only, no Gemini
-  python pipeline/run.py --spotlight   write today's spotlight again
 """
 
 from __future__ import annotations
@@ -40,7 +40,6 @@ import common as c  # noqa: E402
 STAGES = ["Pre-seed", "Seed", "Pre-Series A", "Series A", "Series B", "Series C", "Series D+",
           "Bridge", "Debt", "Grant", "Undisclosed"]
 SIGNAL_GROUPS = {"incubator", "grant", "accelerator"}
-SPOTLIGHT_GROUPS = {"deeptech", "incubator", "grant"}
 
 FUNDING = re.compile(
     r"\b(raises?|raised|raising|bags|nabs|snags|secures?|garners|mops up|funding|fundraise|fund-raise|"
@@ -109,37 +108,6 @@ Rules:
 - "valuation": only if stated, else "".
 - Use only facts in the text. Never guess or add outside knowledge. If there are no rounds, return {{"deals": []}}."""
 
-SPOTLIGHT_PROMPT = """You screen Indian deeptech startups for Asha Ventures, an Indian venture capital firm.
-
-Asha's preferences:
-- Thesis: technology businesses that serve India's emerging middle class and underserved people.
-- Sectors: Healthcare (low-cost care, diagnostics, medical devices), Financial Services (inclusion, MSME credit),
-  Sustainability (waste, recycling, circular economy, clean energy, batteries), Manufacturing (productivity,
-  quality, supply chains, industrial automation, semiconductors), Consumer (affordable products), MSME Technology,
-  Agriculture (farmer income, agri inputs, dairy), Education.
-- Stage: young companies, pre-seed to Series A; cheques up to about ₹10 Cr. Companies that already raised
-  ₹20-30 Cr or more are less relevant. Prefer IIT/IISc/IIM or other incubator spin-offs, grant winners
-  (BIRAC, RDI Fund, DST NIDHI, MeitY SAMRIDH) and first rounds.
-- Never: quantum computing, defence or weapons, companies building general-purpose agentic AI models,
-  large established companies, apps that only use AI as a feature.
-
-Deeptech means products built on hard science or engineering (devices, materials, chips, biotech,
-robotics, energy storage, advanced manufacturing, applied AI hardware).
-
-Pick 0 to 3 startups that are genuinely worth a closer look for Asha. Quality over quantity: return fewer,
-or none, if the headlines do not contain good fits. Each pick must be a different startup.
-
-Return only JSON:
-{{"picks": [{{"name": "", "field": "", "origin": "", "what": "", "whyAsha": "", "stage": "", "founders": "", "headline": 0}}]}}
-
-- "field": one or two words, e.g. "Medtech", "Agritech", "Battery tech".
-- "origin": incubator, institute or lab behind it, e.g. "Incubated at IIT Madras". "" if not stated.
-- "what": 2 plain sentences: what it builds and what is new.
-- "whyAsha": 1 sentence on how it fits Asha's sectors and stage.
-- "stage": funding or maturity if stated, e.g. "Seed, ₹12 Cr". "" if not stated.
-- "founders": names if stated, else "".
-- "headline": the number of the headline you used.
-- Use only facts in the headlines. Never invent. Do not pick any of these, already featured: {featured}."""
 
 
 # ---------------------------------------------------------------------------
@@ -416,82 +384,6 @@ def merge_deals(existing: list[dict], new: list[dict], merge_days: int) -> int:
 
 
 # ---------------------------------------------------------------------------
-# 3. Spotlight (Gemini, once a day)
-# ---------------------------------------------------------------------------
-
-
-def spotlight(today: str, settings: dict, run: dict, force: bool) -> None:
-    path = c.DATA / "spotlight.json"
-    data = c.load_json(path, {"spotlights": []})
-    if not force and (today in data.get("checked", []) or any(s["date"] == today for s in data["spotlights"])):
-        c.log("  spotlight already written today")
-        return
-    cutoff = (Date.fromisoformat(today) - timedelta(days=4)).isoformat()
-    # Early-stage rounds found in the last 7 days are strong candidates too (pre-seed to Series A, or ≤ ₹30 Cr).
-    deal_cut = (Date.fromisoformat(today) - timedelta(days=7)).isoformat()
-    early_urls = {
-        s["url"] for d in c.load_json(c.DATA / "deals.json", {"deals": []})["deals"]
-        if d["date"] >= deal_cut and (d.get("stage") in ("Pre-seed", "Seed", "Pre-Series A", "Series A")
-                                      or (d.get("amount_inr_cr") or 999) <= 30)
-        for s in d.get("sources", [])
-    }
-    rounds: list[dict] = []
-    heads: list[dict] = []
-    for p in sorted(c.RAW.glob("*.json"), reverse=True):
-        if p.stem < deal_cut:
-            break
-        for i in c.load_json(p, {}).get("items", []):
-            if i["url"] in early_urls:
-                rounds.append(i)
-            elif p.stem >= cutoff and i["group"] in SPOTLIGHT_GROUPS:
-                heads.append(i)
-    heads = rounds + heads  # funding rounds first
-    picked: list[dict] = []
-    for h in heads:
-        if not any(c.same_story(h["title"], k["title"]) for k in picked):
-            picked.append(h)
-    picked = picked[:45]
-    if not picked:
-        c.log("  no deeptech headlines for a spotlight")
-        return
-    repeat_cut = (Date.fromisoformat(today) - timedelta(days=settings["spotlight_repeat_days"])).isoformat()
-    featured = [s["name"] for s in data["spotlights"] if s["date"] >= repeat_cut and s["date"] != today]
-    system = SPOTLIGHT_PROMPT.format(featured=", ".join(featured) or "none")
-    user = "Headlines (number | source | headline | snippet):\n" + "\n".join(
-        f"{n} | {h['publisher']} | {h['title']} | {h['snippet'][:200]}" for n, h in enumerate(picked))
-    try:
-        result, model = ai.ask_json(system, user, settings["gemini_models"])
-    except ai.AIError as exc:
-        run["errors"].append(f"Spotlight skipped: {exc}")
-        c.log(f"  ! spotlight: {exc}")
-        return
-    run["ai_calls"] += 1
-    run["model"] = model
-    entries, names = [], set()
-    for p in (result.get("picks") or [])[:3] if isinstance(result, dict) else []:
-        if not isinstance(p, dict):
-            continue
-        name = _s(p.get("name"), 100)
-        idx = p.get("headline")
-        if not name or c.norm(name) in names or not isinstance(idx, int) or not 0 <= idx < len(picked):
-            continue
-        names.add(c.norm(name))
-        src = picked[idx]
-        entries.append({
-            "date": today, "name": name, "field": _s(p.get("field"), 40), "origin": _s(p.get("origin"), 120),
-            "what": _s(p.get("what"), 600), "whyAsha": _s(p.get("whyAsha"), 400),
-            "stage": _s(p.get("stage"), 120), "founders": _s(p.get("founders"), 200),
-            "source": src["publisher"], "source_url": src["url"], "headline": src["title"],
-        })
-    # Remember the day was checked even with 0 picks, so later runs today do not ask Gemini again.
-    data["checked"] = sorted(set(data.get("checked", [])) | {today})[-60:]
-    data["spotlights"] = [s for s in data["spotlights"] if s["date"] != today] + entries
-    data["spotlights"].sort(key=lambda s: s["date"], reverse=True)
-    c.save_json(path, data)
-    c.log(f"  spotlight: {', '.join(e['name'] for e in entries) or 'no startup worth a look today'}")
-
-
-# ---------------------------------------------------------------------------
 # Main
 # ---------------------------------------------------------------------------
 
@@ -546,7 +438,7 @@ def is_sector_news(it: dict, text: str, feed_names: set[str]) -> bool:
 def upsert_list(path: Path, new: list[dict], keep_days: int, today: str) -> int:
     """Add new items to a working file (news.json / signals.json), skip repeats, drop old ones."""
     data = c.load_json(path, {"items": []})
-    cutoff = (Date.fromisoformat(today) - timedelta(days=keep_days)).isoformat()
+    cutoff = (Date.fromisoformat(today) - timedelta(days=keep_days - 1)).isoformat()
     items = [i for i in data["items"] if i["date"] >= cutoff]
     have = {i["id"] for i in items}
     recent = [i for i in items if i["date"] >= (Date.fromisoformat(today) - timedelta(days=3)).isoformat()]
@@ -563,10 +455,29 @@ def upsert_list(path: Path, new: list[dict], keep_days: int, today: str) -> int:
     return added
 
 
+def prune(today: str, keep_days: int) -> dict:
+    """First in, first out: keep only the last keep_days days of data; delete anything older."""
+    cutoff = (Date.fromisoformat(today) - timedelta(days=keep_days - 1)).isoformat()
+    removed = {"deals": 0, "raw_files": 0}
+    store = c.load_json(c.DATA / "deals.json", {"schema": 1, "deals": []})
+    kept = [d for d in store["deals"] if d.get("date", today) >= cutoff]
+    removed["deals"] = len(store["deals"]) - len(kept)
+    if removed["deals"]:
+        store["deals"] = kept
+        c.save_json(c.DATA / "deals.json", store)
+    for path in c.RAW.glob("*.json"):
+        if path.stem < cutoff:
+            path.unlink()
+            removed["raw_files"] += 1
+    old = c.DATA / "spotlight.json"  # replaced by the Asha Interests tab, which uses deals.json
+    if old.exists():
+        old.unlink()
+    return removed
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--no-ai", action="store_true", help="collect and sort only, no Gemini calls")
-    ap.add_argument("--spotlight", action="store_true", help="write today's spotlight again")
     ap.add_argument("--rebuild-deals", action="store_true",
                     help="with --rebuild: also re-extract every deal from data/raw (a few Gemini calls)")
     ap.add_argument("--force", action="store_true", help="read every source again, even those already done today")
@@ -588,7 +499,7 @@ def main(argv: list[str] | None = None) -> int:
            "items_seen": 0, "items_new": 0, "deals_added": 0, "news_added": 0, "signals_added": 0,
            "ai_calls": 0, "model": "", "pending_left": 0, "errors": []}
     if not args.no_ai and not use_ai:
-        run["errors"].append("No GEMINI_API_KEY in .env, so deals and spotlight were skipped (items wait for the next run).")
+        run["errors"].append("No GEMINI_API_KEY in .env, so deals were skipped (items wait for the next run).")
 
     state = c.load_json(c.DATA / "state.json", {"runs": [], "sources": {}, "pending": []})
     if args.rebuild:
@@ -600,10 +511,9 @@ def main(argv: list[str] | None = None) -> int:
             if h.get("ok") and ist_date(h.get("at"), "") == today}
         active = [s["name"] for s in sources["feeds"] + sources["searches"] if s.get("active") is not False]
         due = [n for n in active if n not in done]
-        spot = c.load_json(c.DATA / "spotlight.json", {"spotlights": []})
-        spot_done = today in spot.get("checked", []) or any(s["date"] == today for s in spot["spotlights"])
-        if not due and not state.get("pending") and (spot_done or not use_ai) and not args.spotlight:
-            c.log("All done for today: every source read, no headlines waiting for Gemini, spotlight written.")
+        if not due and not (state.get("pending") and use_ai):
+            prune(today, settings["keep_days"])
+            c.log("All done for today: every source read and no headlines waiting for Gemini.")
             return 0
         c.log(f"1/4 Collecting {len(due)} sources ({len(done)} already done today) …")
         items, health = collect(sources, settings, now, done)
@@ -641,8 +551,8 @@ def main(argv: list[str] | None = None) -> int:
         # A plain rebuild keeps the existing Gemini queue: headlines Gemini already read are not sent again.
         funding_items = [f for f in funding_items if f["url"] not in dealt] if args.rebuild_deals else []
     pending += funding_items
-    run["news_added"] = upsert_list(c.DATA / "news.json", news, settings["news_keep_days"], today)
-    run["signals_added"] = upsert_list(c.DATA / "signals.json", signals, settings["signals_keep_days"], today)
+    run["news_added"] = upsert_list(c.DATA / "news.json", news, settings["keep_days"], today)
+    run["signals_added"] = upsert_list(c.DATA / "signals.json", signals, settings["keep_days"], today)
 
     c.log("3/4 Funding rounds …")
     uniq, pids = [], set()
@@ -659,11 +569,14 @@ def main(argv: list[str] | None = None) -> int:
         c.save_json(c.DATA / "deals.json", store)
         pending = [p for p in pending if p["id"] not in done]
         c.log(f"  {run['deals_added']} new deals ({len(deals)} rounds read)")
+    keep_cut = (Date.fromisoformat(today) - timedelta(days=settings["keep_days"] - 1)).isoformat()
+    pending = [p for p in pending if p.get("date", today) >= keep_cut]  # too old to matter any more
     run["pending_left"] = len(pending)
 
-    c.log("4/4 Deeptech spotlight …")
-    if use_ai:
-        spotlight(today, settings, run, args.spotlight)
+    c.log(f"4/4 Keeping the last {settings['keep_days']} days …")
+    gone = prune(today, settings["keep_days"])
+    if gone["deals"] or gone["raw_files"]:
+        c.log(f"  removed {gone['deals']} old deals and {gone['raw_files']} old raw files")
 
     run["finished"] = datetime.now(timezone.utc).astimezone(c.IST).isoformat(timespec="seconds")
     state["runs"] = ([run] + state.get("runs", []))[:30]

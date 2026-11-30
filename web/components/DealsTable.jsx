@@ -1,6 +1,6 @@
 "use client";
 import { useMemo, useState } from "react";
-import { crore, dealsToCsv } from "./format";
+import { crore, dealsToCsv, dmy } from "./format";
 import ExtLink from "./ExtLink";
 
 const STAGES = ["Pre-seed", "Seed", "Pre-Series A", "Series A", "Series B", "Series C", "Series D+", "Bridge", "Debt", "Grant", "Undisclosed"];
@@ -60,7 +60,7 @@ export default function DealsTable({ deals, sectors, initialFrom = "", initialTo
             <tbody>
               {rows.map((d) => (
                 <tr key={d.id}>
-                  <td style={{ whiteSpace: "nowrap" }}>{d.date}</td>
+                  <td style={{ whiteSpace: "nowrap" }}>{dmy(d.date)}</td>
                   <td><b>{d.startup}</b>{d.website && <><br /><ExtLink href={d.website}>{d.website}</ExtLink></>}</td>
                   <td><span className="tag accent">{d.sector}</span><br /><span className="muted">{d.industry}</span></td>
                   <td>{d.stage}</td>
