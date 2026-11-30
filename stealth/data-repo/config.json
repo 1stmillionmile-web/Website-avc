@@ -1,9 +1,14 @@
 {
-  "_help": "per_day: most profiles filled per day. per_run: per scheduled run (7 runs a day). actor/actor_input: the Apify actor and its input; {urls} is replaced by the LinkedIn links. max_attempts: tries for a profile that failed for a temporary reason.",
-  "per_day": 7,
-  "per_run": 1,
+  "_help": "per_month: most lookups per Apify usage month (199 keeps harvestapi inside its 200-profile free limit); a new batch starts when Apify's free credit renews. batch_size: profiles per Apify run. price_usd_per_profile: used to check credit left. max_charge_usd_per_profile: hard cap Apify enforces on each run. run_wait_minutes: longest wait for one run. actor/actor_input: the Apify actor; {urls} is replaced by the LinkedIn links. max_attempts: tries for a profile that failed for a temporary reason.",
+  "per_month": 199,
+  "batch_size": 25,
   "max_attempts": 2,
-  "max_wait_minutes": 25,
   "actor": "harvestapi/linkedin-profile-scraper",
-  "actor_input": { "profileScraperMode": "Profile details no email ($4 per 1k)", "queries": "{urls}" }
+  "actor_input": {
+    "profileScraperMode": "Profile details no email ($4 per 1k)",
+    "queries": "{urls}"
+  },
+  "price_usd_per_profile": 0.004,
+  "max_charge_usd_per_profile": 0.006,
+  "run_wait_minutes": 12
 }

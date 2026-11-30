@@ -72,64 +72,99 @@ class MapTests(unittest.TestCase):
         self.assertEqual(got, {"profileScraperMode": "Profile details no email ($4 per 1k)", "queries": ["u1"]})
 
 
+CYCLE = {"start": "2026-12-03", "end": "2027-01-03", "used_usd": 0.0, "limit_usd": 5.0}
+
+
+def items_for(urls):
+    """Fake actor: returns HARVEST for asha-test, nothing for anyone else."""
+    return [dict(HARVEST)] if any("asha-test" in u for u in urls) else []
+
+
 class RunTests(unittest.TestCase):
-    def make_repo(self, tmp: Path):
+    def make_repo(self, tmp: Path, cfg=None):
         (tmp / "sheets" / "s1").mkdir(parents=True)
-        (tmp / "config.json").write_text(json.dumps({"per_day": 2, "per_run": 1}))
+        (tmp / "config.json").write_text(json.dumps(cfg or {"per_month": 199, "batch_size": 25}))
         (tmp / "sheets" / "index.json").write_text(json.dumps({"sheets": [{"id": "s1", "name": "Test"}]}))
         rows = {"headers": ["Name", "LinkedIn"], "name_col": 0, "linkedin_col": 1, "rows": [
             {"r": 3, "cells": ["No link", ""]},
             {"r": 4, "cells": ["Asha", "https://linkedin.com/in/asha-test"]},
             {"r": 5, "cells": ["Gone", "https://www.linkedin.com/in/gone-person"]},
+            {"r": 6, "cells": ["Third", "https://www.linkedin.com/in/third-person"]},
         ]}
         (tmp / "sheets" / "s1" / "rows.json").write_text(json.dumps(rows))
 
-    def run_main(self, tmp, **patch):
-        with mock.patch.object(fill, "run_actor", **patch), \
-             mock.patch.dict("os.environ", {"APIFY_TOKEN": "x", "GEMINI_API_KEY": ""}), \
-             mock.patch.object(sys, "argv", ["fill.py", "--data", str(tmp), "--no-wait"]):
+    def run_main(self, tmp, actor=None, cycle=CYCLE, count=0):
+        actor = actor or (lambda cfg, urls, token: (items_for(urls), True))
+        argv = ["fill.py", "--data", str(tmp)] + (["--count", str(count)] if count else [])
+        with mock.patch.object(fill, "run_actor", side_effect=actor),              mock.patch.object(fill, "apify_cycle", return_value=cycle),              mock.patch.dict("os.environ", {"APIFY_TOKEN": "x", "GEMINI_API_KEY": ""}),              mock.patch.object(sys, "argv", argv):
             fill.main()
 
     def profiles(self, tmp):
         return json.loads((tmp / "sheets" / "s1" / "profiles.json").read_text(encoding="utf-8"))["profiles"]
 
-    def test_daily_flow(self):
+    def state(self, tmp):
+        return json.loads((tmp / "state.json").read_text(encoding="utf-8"))
+
+    def test_monthly_batch_from_the_top(self):
+        with tempfile.TemporaryDirectory() as d:
+            tmp = Path(d)
+            self.make_repo(tmp, {"per_month": 2, "batch_size": 1})
+            calls = []
+            self.run_main(tmp, actor=lambda cfg, urls, token: (calls.append(urls) or (items_for(urls), True)))
+            self.assertEqual(len(calls), 2)  # batch_size 1 -> two Apify runs
+            prof = self.profiles(tmp)
+            self.assertEqual(sorted(prof), ["4", "5"])  # top 2 rows with links; row 6 waits
+            self.assertEqual(prof["4"]["status"], "ok")
+            self.assertEqual(prof["5"]["status"], "not_found")
+            self.assertEqual(prof["4"]["batch"], "2026-12-03")
+            self.assertNotIn("about_raw", prof["4"])
+            st = self.state(tmp)
+            self.assertEqual((st["month"], st["done_month"], st["queue_left"]), ("2026-12-03", 2, 1))
+            self.run_main(tmp, actor=lambda *a: self.fail("must not call Apify this cycle"))
+            self.assertIn("batch is done", self.state(tmp)["runs"][0]["note"])
+            self.assertIn("2027-01-03", self.state(tmp)["runs"][0]["note"])
+            renewed = dict(CYCLE, start="2027-01-03", end="2027-02-03")
+            self.run_main(tmp, cycle=renewed)  # Apify renewed: next batch starts at once
+            self.assertEqual(self.profiles(tmp)["6"]["batch"], "2027-01-03")
+            self.assertEqual(self.state(tmp)["done_month"], 1)
+
+    def test_credit_left_limits_the_batch(self):
         with tempfile.TemporaryDirectory() as d:
             tmp = Path(d)
             self.make_repo(tmp)
-            self.run_main(tmp, return_value=[HARVEST])
-            prof = self.profiles(tmp)
-            self.assertEqual(prof["4"]["status"], "ok")
-            self.assertNotIn("about_raw", prof["4"])
-            self.run_main(tmp, return_value=[])  # next row; actor returns nothing
-            self.assertEqual(self.profiles(tmp)["5"]["status"], "not_found")
-            state = json.loads((tmp / "state.json").read_text())
-            self.assertEqual(state["done_today"], 2)
-            self.assertEqual(state["queue_left"], 0)
-            self.run_main(tmp, side_effect=AssertionError("must not call Apify"))  # cap of 2 reached
-            self.assertIn("Daily limit", json.loads((tmp / "state.json").read_text())["runs"][0]["note"])
+            self.run_main(tmp, cycle=dict(CYCLE, used_usd=4.974))  # $0.006 left after margin -> 1 profile
+            self.assertEqual(list(self.profiles(tmp)), ["4"])
+
+    def test_manual_count(self):
+        with tempfile.TemporaryDirectory() as d:
+            tmp = Path(d)
+            self.make_repo(tmp)
+            self.run_main(tmp, count=1)
+            self.assertEqual(list(self.profiles(tmp)), ["4"])
 
     def test_temporary_error_is_retried_another_day(self):
         with tempfile.TemporaryDirectory() as d:
             tmp = Path(d)
             self.make_repo(tmp)
-            self.run_main(tmp, side_effect=fill.FetchError("busy"))
+            def busy(cfg, urls, token):
+                raise fill.FetchError("busy")
+            self.run_main(tmp, actor=busy)
             prof = self.profiles(tmp)
             self.assertEqual(prof["4"]["status"], "error")
+            self.assertNotIn("batch", prof["4"])
+            self.assertEqual(self.state(tmp)["done_month"], 0)  # nothing billed
             today = prof["4"]["tried_on"]
-            self.assertEqual([r for _, r, _ in fill.queue(tmp, fill.DEFAULT_CONFIG, today)], [5])
-            self.assertEqual([r for _, r, _ in fill.queue(tmp, fill.DEFAULT_CONFIG, "2099-01-01")], [4, 5])
+            self.assertEqual([r for _, r, _ in fill.queue(tmp, fill.DEFAULT_CONFIG, "2099-01-01")], [4, 5, 6])
+            self.assertEqual([r for _, r, _ in fill.queue(tmp, fill.DEFAULT_CONFIG, today)], [])
 
-    def test_monthly_limit(self):
+    def test_run_cut_short_retries_missing(self):
         with tempfile.TemporaryDirectory() as d:
             tmp = Path(d)
             self.make_repo(tmp)
-            (tmp / "config.json").write_text(json.dumps({"per_day": 5, "per_run": 3, "per_month": 1}))
-            self.run_main(tmp, return_value=[HARVEST])
-            self.assertEqual(json.loads((tmp / "state.json").read_text())["done_month"], 1)
-            self.assertEqual(list(self.profiles(tmp)), ["4"])  # only 1 despite per_run 3
-            self.run_main(tmp, side_effect=AssertionError("must not call Apify"))
-            self.assertIn("Monthly limit", json.loads((tmp / "state.json").read_text())["runs"][0]["note"])
+            self.run_main(tmp, actor=lambda cfg, urls, token: (items_for(urls), False))
+            prof = self.profiles(tmp)
+            self.assertEqual(prof["4"]["status"], "ok")
+            self.assertEqual(prof["5"]["status"], "error")  # not "not found": the run didn't finish
 
     def test_fill_filter(self):
         with tempfile.TemporaryDirectory() as d:
@@ -145,9 +180,11 @@ class RunTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             tmp = Path(d)
             self.make_repo(tmp)
-            self.run_main(tmp, side_effect=fill.StopRun("token refused"))
+            def refused(cfg, urls, token):
+                raise fill.StopRun("token refused")
+            self.run_main(tmp, actor=refused)
             self.assertFalse((tmp / "sheets" / "s1" / "profiles.json").exists())
-            self.assertIn("token", json.loads((tmp / "state.json").read_text())["last_error"]["message"])
+            self.assertIn("token", self.state(tmp)["last_error"]["message"])
 
 
 if __name__ == "__main__":

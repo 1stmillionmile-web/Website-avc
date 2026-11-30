@@ -86,7 +86,7 @@ function Setup({ missing }) {
 
 // ---------------------------------------------------------------- upload
 
-function Upload({ passcode, perDay, onDone, onCancel }) {
+function Upload({ passcode, perMonth, onDone, onCancel }) {
   const [file, setFile] = useState(null); // { name, tabs: [{name, rows}] }
   const [tab, setTab] = useState(0);
   const [header, setHeader] = useState(1); // 1-based
@@ -159,7 +159,7 @@ function Upload({ passcode, perDay, onDone, onCancel }) {
     setBusy(true);
     try {
       const res = await api(passcode, "", { method: "POST", body, gzip: true });
-      onDone(res.sheet.id);
+      onDone(res.sheet.id, res.started);
     } catch (ex) {
       setErr(ex.message);
     } finally {
@@ -218,7 +218,7 @@ function Upload({ passcode, perDay, onDone, onCancel }) {
           </label>
           <p className="sf-summary">
             {data.length} rows · {withLink.length} with a LinkedIn link · <b>{toFill.length} to look up</b>
-            {toFill.length > 0 && <> · about {Math.ceil(toFill.length / Math.max(1, perDay))} days at {perDay} a day</>}
+            {toFill.length > 0 && <> · {toFill.length <= perMonth ? "all in one monthly batch" : `about ${Math.ceil(toFill.length / Math.max(1, perMonth))} monthly batches of ${perMonth}`}</>}
           </p>
           <div className="row">
             <button className="primary" disabled={busy || linkCol < 0 || !data.length} onClick={send}>{busy ? "Uploading…" : "Upload"}</button>
@@ -418,6 +418,32 @@ export default function StealthBoard() {
     return i >= 0 ? i : h.findIndex((x) => /^(title|description)$/i.test(x.trim()));
   }, [sheet]);
 
+  // Download choices: each monthly batch (looked-up rows), the rows still waiting, or everything.
+  const [dlKey, setDlKey] = useState("");
+  const downloads = useMemo(() => {
+    if (!sheet) return [];
+    const final = (r) => ["ok", "not_found"].includes(sheet.profiles[r]?.status);
+    const batches = new Map();
+    for (const row of sheet.rows) {
+      if (!final(row.r)) continue;
+      const b = sheet.profiles[row.r].batch || "earlier";
+      batches.set(b, (batches.get(b) || 0) + 1);
+    }
+    const list = [...batches.entries()].sort((a, b) => (a[0] < b[0] ? 1 : -1)).map(([b, n]) => ({
+      key: `batch:${b}`, n,
+      label: b === "earlier" ? "Looked up earlier" : `Batch of ${dmy(b)}`,
+      file: b === "earlier" ? "looked up" : `batch ${dmy(b)}`,
+      keep: (row) => final(row.r) && (sheet.profiles[row.r].batch || "earlier") === b,
+    }));
+    const left = sheet.rows.filter((row) => !final(row.r)).length;
+    list.push({ key: "remaining", n: left, label: "Remaining, not looked up yet", file: "remaining", keep: (row) => !final(row.r) });
+    list.push({ key: "all", n: sheet.rows.length, label: "Whole sheet", file: "all", keep: () => true });
+    return list;
+  }, [sheet]);
+  useEffect(() => {
+    if (!downloads.some((d) => d.key === dlKey && d.n)) setDlKey(downloads.find((d) => d.n)?.key || "all");
+  }, [downloads, dlKey]);
+
   const shown = useMemo(() => {
     if (!sheet) return [];
     const q = query.trim().toLowerCase();
@@ -518,13 +544,15 @@ export default function StealthBoard() {
       const s = statuses[row.r];
       return s === "filled" ? "Looked up" : STATUS_TEXT[s] + (p?.message && s !== "waiting" ? ` (${p.message})` : "");
     };
-    const built = buildDownload(sheet, label);
+    const pick = downloads.find((d) => d.key === dlKey) || downloads[0];
+    const built = buildDownload(sheet, label, pick.keep);
     const bytes = xlsxBytes({ sheetName: "Stealth founders", ...built });
     const blob = new Blob([bytes], { type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
     const today = new Date(Date.now() + 19800000).toISOString().slice(0, 10).split("-").reverse().join("-");
-    a.download = `${(meta?.name || "stealth-founders").replace(/[^\w\- ]+/g, "").trim() || "stealth-founders"} ${today}.xlsx`;
+    const base = (meta?.name || "stealth-founders").replace(/[^\w\- ]+/g, "").trim() || "stealth-founders";
+    a.download = `${base} - ${pick.file} ${today}.xlsx`;
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 4000);
   }
@@ -532,8 +560,8 @@ export default function StealthBoard() {
   async function fillNow() {
     setNote("");
     try {
-      await api(passcode, "/fill", { method: "POST", body: { count: 1 } });
-      setNote("Started 1 lookup. It shows here in about 2–5 minutes (switch tabs and back, or press Refresh).");
+      await api(passcode, "/fill", { method: "POST", body: { count: 0 } });
+      setNote("Started. If this month's batch has room, results show here in a few minutes (press Refresh).");
     } catch (ex) {
       setNote(ex.status === 403 || /403|404/.test(ex.message) ? "Could not start: the GitHub token needs Actions read/write on avc-stealth-data." : ex.message);
     }
@@ -546,7 +574,8 @@ export default function StealthBoard() {
   if (!info) return error ? <div className="card bad">{error}</div> : <div className="empty">Loading…</div>;
 
   const st = info.state || {};
-  const perDay = info.config?.per_day || 7;
+  const perMonth = info.config?.per_month || 199;
+  const cycleEnd = st.cycle?.end ? dmy(st.cycle.end) : "";
   const lastRun = st.runs?.[0];
   const full = info.sheets.length >= info.max_sheets;
   const visible = shown.slice(0, limit);
@@ -571,21 +600,33 @@ export default function StealthBoard() {
       {full && !uploading && <p className="muted sf-small">Two sheets is the limit. To upload a third, download and delete one.</p>}
 
       {uploading && (
-        <Upload passcode={passcode} perDay={perDay} onCancel={() => setUploading(false)}
-          onDone={async (id) => { setUploading(false); await loadInfo(); setPickId(id); }} />
+        <Upload passcode={passcode} perMonth={perMonth} onCancel={() => setUploading(false)}
+          onDone={async (id, started) => {
+            setUploading(false);
+            setNote(started ? "Uploaded. This month's batch has started on it (if Apify credit is left); results show in a few minutes." : "Uploaded. It will be looked up with the next monthly batch.");
+            await loadInfo(); setPickId(id);
+          }} />
       )}
 
       <div className="card sf-status">
         <span><b>{counts.filled}</b> looked up · <b>{counts.waiting}</b> waiting{counts.other ? <> · {counts.other} can&apos;t be looked up</> : null}</span>
         <span>
-          Fills up to {perDay} a day at different times · today {st.today === new Date(Date.now() + 19800000).toISOString().slice(0, 10) ? st.done_today : 0}
-          {" "}· this month {st.month === new Date(Date.now() + 19800000).toISOString().slice(0, 7) ? st.done_month : 0} of {info.config?.per_month ?? 199}
+          Monthly batch: <b>{st.done_month || 0}</b> of {perMonth} used this month
+          {cycleEnd ? <> · next batch starts {cycleEnd}, when the Apify free credit renews</> : <> · a new batch starts when the Apify free credit renews</>}
+          {" "}· taken from the top of the oldest sheet
         </span>
         {lastRun && <span className="muted">Last run {time(lastRun.at)}: {lastRun.note}</span>}
         <span className="row">
-          <button onClick={fillNow} disabled={!info.sheets.length}>Fill 1 now</button>
+          <button onClick={fillNow} disabled={!info.sheets.length} title="Runs this month's batch now if any of the 199 are left">Run batch now</button>
           <button onClick={() => { loadInfo(); if (pickId) loadSheet(pickId, true); }}>Refresh</button>
-          {sheet && <button className="primary" onClick={download}>Download Excel</button>}
+          {sheet && (
+            <span className="row" style={{ gap: 6 }}>
+              <select value={dlKey} onChange={(e) => setDlKey(e.target.value)} aria-label="What to download">
+                {downloads.map((d) => <option key={d.key} value={d.key} disabled={!d.n}>{d.label} ({d.n})</option>)}
+              </select>
+              <button className="primary" onClick={download} disabled={!(downloads.find((d) => d.key === dlKey) || downloads[0])?.n}>Download Excel</button>
+            </span>
+          )}
           {sheet && <button className="sf-danger" onClick={remove}>Delete sheet</button>}
         </span>
         {st.last_error && st.last_error.at === lastRun?.at && <span className="bad">Problem: {st.last_error.message}</span>}

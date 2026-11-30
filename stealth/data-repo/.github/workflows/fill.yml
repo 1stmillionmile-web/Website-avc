@@ -1,24 +1,19 @@
-# Fills a few LinkedIn profiles a day into the uploaded stealth-founder sheets.
+# Looks up LinkedIn profiles for the uploaded stealth-founder sheets, one monthly batch (config.json -> per_month).
 # Code lives in the public repo 1stmillionmile-web/Website-avc (stealth/fill.py); data stays here (private).
 # Profiles come from Apify (no LinkedIn login, no browser). Secrets: APIFY_TOKEN, GEMINI_API_KEY (optional).
 name: Fill LinkedIn profiles
 
 on:
   schedule:
-    # UTC times; IST = UTC + 5:30. Seven runs a day, each also waits a random 0-25 min,
-    # so lookups land at different times. config.json -> per_day caps the daily total.
+    # UTC times (IST = UTC + 5:30). Twice a day the job checks whether Apify's free credit has renewed;
+    # if so it runs the new month's batch at once. The website also starts it right after an upload.
     - cron: "41 3 * * *"   # ~09:11 IST
-    - cron: "13 5 * * *"   # ~10:43 IST
-    - cron: "52 6 * * *"   # ~12:22 IST
-    - cron: "34 8 * * *"   # ~14:04 IST
-    - cron: "17 10 * * *"  # ~15:47 IST
-    - cron: "3 12 * * *"   # ~17:33 IST
-    - cron: "48 13 * * *"  # ~19:18 IST
+    - cron: "41 15 * * *"  # ~21:11 IST
   workflow_dispatch:
     inputs:
       count:
-        description: "Fill this many now (ignores the daily limit)"
-        default: "1"
+        description: "Look up at most this many now (0 = whatever is left of this month's batch)"
+        default: "0"
 
 permissions:
   contents: write
@@ -30,7 +25,7 @@ concurrency:
 jobs:
   fill:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
 

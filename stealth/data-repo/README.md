@@ -9,6 +9,6 @@ Data for the **Stealth Founders** tab of the Startup Radar site. Keep this repo 
 - `state.json` – daily count and the last 30 runs (fill job)
 - `config.json` – how many a day, which Apify actor
 
-The fill job (`.github/workflows/fill.yml`) runs 7 times a day and fills one profile each run. Its code is `stealth/fill.py` in the public repo Website-avc. Start one by hand: **Actions → Fill LinkedIn profiles → Run workflow**.
+The fill job (`.github/workflows/fill.yml`) looks up one monthly batch (199, from the top of the oldest sheet) as soon as Apify's free credit renews, and right after an upload. It checks twice a day. Its code is `stealth/fill.py` in the public repo Website-avc. Start it by hand: **Actions → Fill LinkedIn profiles → Run workflow** (or "Run batch now" on the site).
 
 Secrets (Settings → Secrets and variables → Actions): `APIFY_TOKEN` (required), `GEMINI_API_KEY` (optional, for the one-line About summary).

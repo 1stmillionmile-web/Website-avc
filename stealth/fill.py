@@ -1,13 +1,15 @@
-"""Stealth founders: fill a few LinkedIn profiles a day into the sheets saved in the private data repo.
+"""Stealth founders: fill LinkedIn profiles into the sheets saved in the private data repo, one monthly batch.
 
-Runs inside the private data repo's GitHub Actions (see stealth/data-repo/.github/workflows/fill.yml).
-No LinkedIn login and no browser: profiles come from an Apify "no cookies" profile actor.
+Runs inside the private data repo's GitHub Actions (see stealth/data-repo/.github/workflows/fill.yml):
+twice a day and right after an upload. Each month it looks up to `per_month` rows (top of the oldest
+sheet first). The month follows Apify's own usage cycle, so a new batch starts as soon as the free
+credit renews. No LinkedIn login and no browser: profiles come from an Apify "no cookies" actor.
 
-    python fill.py --data <path to data repo checkout> [--count N] [--no-wait]
+    python fill.py --data <path to data repo checkout> [--count N]
 
 Data repo layout (written by the website, except profiles.json and state.json):
-    config.json                      per_day, per_run, actor, actor_input, max_attempts
-    state.json                       today's count, last runs, last error         (this script)
+    config.json                      per_month, batch_size, actor, actor_input, prices, max_attempts
+    state.json                       this cycle's count, last runs, last error    (this script)
     sheets/index.json                the uploaded sheets, oldest first            (website)
     sheets/<id>/rows.json            the uploaded rows, as they were              (website)
     sheets/<id>/profiles.json        LinkedIn results per row number              (this script)
@@ -20,7 +22,6 @@ from __future__ import annotations
 import argparse
 import json
 import os
-import random
 import re
 import sys
 import time
@@ -32,14 +33,14 @@ from pathlib import Path
 
 IST = timezone(timedelta(hours=5, minutes=30))
 DEFAULT_CONFIG = {
-    "per_day": 7,
-    "per_run": 1,
     "per_month": 199,  # Apify free plan: harvestapi allows 200 profiles; stay under it
+    "batch_size": 25,  # profiles per Apify run (results are saved after each run)
     "max_attempts": 2,
     "actor": "harvestapi/linkedin-profile-scraper",
     "actor_input": {"profileScraperMode": "Profile details no email ($4 per 1k)", "queries": "{urls}"},
-    "max_wait_minutes": 25,
-    "max_charge_usd_per_run": 0.05,
+    "price_usd_per_profile": 0.004,  # used to check the Apify credit left this cycle
+    "max_charge_usd_per_profile": 0.006,  # hard cap Apify enforces on each run (guards against price rises)
+    "run_wait_minutes": 12,
 }
 SLUG = re.compile(r"linkedin\.com/in/([^/?#\s,;|\"']+)", re.I)
 STEALTHY = re.compile(r"stealth|confidential|self[- ]?employed|freelanc|undisclosed|not disclosed", re.I)
@@ -256,18 +257,18 @@ def build_input(template, urls: list[str]):
     return template
 
 
-def run_actor(cfg: dict, urls: list[str], token: str) -> list[dict]:
-    actor = cfg["actor"].replace("/", "~")
-    # maxTotalChargeUsd: Apify stops the run before it costs more than this (guards against price rises).
-    cap = float(cfg.get("max_charge_usd_per_run", 0.05))
-    api = (f"https://api.apify.com/v2/acts/{urllib.parse.quote(actor)}/run-sync-get-dataset-items"
-           f"?timeout=240&format=json&maxTotalChargeUsd={cap:.2f}")
-    body = json.dumps(build_input(cfg["actor_input"], urls)).encode("utf-8")
-    req = urllib.request.Request(api, data=body, method="POST", headers={
-        "Content-Type": "application/json", "Authorization": f"Bearer {token}"})
+class StopRun(RuntimeError):
+    """Problem that retrying won't fix (bad token, no credit): leave the rows untouched."""
+
+
+def apify(method: str, path: str, token: str, body=None, timeout: int = 120):
+    req = urllib.request.Request(
+        f"https://api.apify.com/v2/{path}", method=method,
+        data=json.dumps(body).encode("utf-8") if body is not None else None,
+        headers={"Content-Type": "application/json", "Authorization": f"Bearer {token}"})
     try:
-        with urllib.request.urlopen(req, timeout=300) as resp:
-            items = json.loads(resp.read().decode("utf-8"))
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return json.loads(resp.read().decode("utf-8"))
     except urllib.error.HTTPError as exc:
         detail = exc.read().decode("utf-8", errors="replace")[:300]
         if exc.code in (401, 403):
@@ -277,11 +278,41 @@ def run_actor(cfg: dict, urls: list[str], token: str) -> list[dict]:
         raise FetchError(f"Apify HTTP {exc.code}: {detail}") from exc
     except (urllib.error.URLError, TimeoutError, ValueError) as exc:
         raise FetchError(f"Apify did not answer: {exc}") from exc
-    return [x for x in items if isinstance(x, dict)] if isinstance(items, list) else []
 
 
-class StopRun(RuntimeError):
-    """Problem that retrying won't fix (bad token, no credit): leave the rows untouched."""
+def apify_cycle(token: str) -> dict | None:
+    """Apify's monthly usage cycle and credit: {start, end, used_usd, limit_usd}. None if unknown."""
+    try:
+        d = (apify("GET", "users/me/limits", token, timeout=60) or {}).get("data") or {}
+    except FetchError as exc:
+        log(f"  could not read Apify usage: {exc}")
+        return None
+    cycle = d.get("monthlyUsageCycle") or {}
+    start = str(cycle.get("startAt") or "")[:10]
+    if not start:
+        return None
+    return {"start": start, "end": str(cycle.get("endAt") or "")[:10],
+            "used_usd": (d.get("current") or {}).get("monthlyUsageUsd"),
+            "limit_usd": (d.get("limits") or {}).get("maxMonthlyUsageUsd")}
+
+
+def run_actor(cfg: dict, urls: list[str], token: str) -> tuple[list[dict], bool]:
+    """Start one Apify run for these URLs, wait for it, return (items, finished_normally)."""
+    actor = urllib.parse.quote(cfg["actor"].replace("/", "~"))
+    wait = int(cfg["run_wait_minutes"])
+    # maxTotalChargeUsd: Apify stops the run before it costs more than this (guards against price rises).
+    cap = max(0.05, len(urls) * float(cfg["max_charge_usd_per_profile"]) + 0.01)  # Apify rejects tiny caps
+    run = apify("POST", f"actors/{actor}/runs?maxTotalChargeUsd={cap:.3f}&timeout={wait * 60}", token,
+                build_input(cfg["actor_input"], urls))["data"]
+    status, deadline = run.get("status"), time.monotonic() + wait * 60 + 90
+    while status in ("READY", "RUNNING") and time.monotonic() < deadline:
+        status = apify("GET", f"actor-runs/{run['id']}?waitForFinish=60", token)["data"].get("status")
+    items = apify("GET", f"datasets/{run['defaultDatasetId']}/items?format=json&clean=true", token)
+    items = [x for x in items if isinstance(x, dict)] if isinstance(items, list) else []
+    log(f"  Apify run {status}: {len(items)} item(s)")
+    if status != "SUCCEEDED" and not items:
+        raise FetchError(f"Apify run ended {status} with no results")
+    return items, status == "SUCCEEDED"
 
 
 def match_items(items: list[dict], urls: list[str]) -> dict[str, dict]:
@@ -360,21 +391,54 @@ def queue(data: Path, cfg: dict, today: str) -> list[tuple[str, int, str]]:
     return out
 
 
+def process(data: Path, todo: list, found: dict | None, finished: bool, error: str, today: str, batch: str) -> list[dict]:
+    """Write one Apify run's results into profiles.json; returns the entries written."""
+    stamp = datetime.now(IST).isoformat(timespec="seconds")
+    results, written = [], []
+    by_sheet: dict[str, dict] = {}
+    for sid, r, url in todo:
+        path = data / "sheets" / sid / "profiles.json"
+        if not path.parent.exists():  # sheet deleted on the site meanwhile
+            continue
+        book = by_sheet.setdefault(sid, read_json(path, {"profiles": {}}))
+        prev = book["profiles"].get(str(r), {})
+        if found is None:
+            entry = {"status": "error", "url": url, "message": error[:200]}
+        elif url in found and not is_error_item(found[url]):
+            entry = map_profile(found[url], url)
+            results.append(entry)
+        elif not finished and url not in found:
+            entry = {"status": "error", "url": url, "message": "Apify run stopped before this profile"}
+        else:
+            item = found.get(url) or {}
+            msg = str(item.get("error") or item.get("errorMessage") or "Profile not returned (private, removed or wrong link)")
+            entry = {"status": "not_found", "url": url, "message": msg[:200]}
+        entry.update(filled_at=stamp, tried_on=today, attempts=prev.get("attempts", 0) + 1)
+        if entry["status"] != "error":
+            entry["batch"] = batch
+        book["profiles"][str(r)] = entry
+        written.append(entry)
+    ai_summaries(results)
+    for p in results:
+        p.pop("about_raw", None)  # keep only the short summary (storage rule: conclusions, not copies)
+    for sid, book in by_sheet.items():
+        book["updated_at"] = stamp
+        write_json(data / "sheets" / sid / "profiles.json", book)
+    return written
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", required=True, help="checkout of the private data repo")
-    ap.add_argument("--count", type=int, default=0, help="manual run: fill this many now, ignoring the daily cap")
-    ap.add_argument("--no-wait", action="store_true", help="skip the random start delay")
+    ap.add_argument("--count", type=int, default=0, help="manual run: look up at most this many now")
+    ap.add_argument("--no-wait", action="store_true", help="kept for old workflow files; does nothing")
     args = ap.parse_args()
     data = Path(args.data)
     cfg = {**DEFAULT_CONFIG, **read_json(data / "config.json", {})}
-    now = datetime.now(IST)
-    today = now.strftime("%Y-%m-%d")
+    today = datetime.now(IST).strftime("%Y-%m-%d")
     state = read_json(data / "state.json", {})
     if state.get("today") != today:
         state.update(today=today, done_today=0)
-    if state.get("month") != today[:7]:
-        state.update(month=today[:7], done_month=0)
 
     def finish(note: str, filled: int = 0, errors: list[str] | None = None) -> int:
         run = {"at": datetime.now(IST).isoformat(timespec="seconds"), "filled": filled, "note": note}
@@ -387,68 +451,61 @@ def main() -> int:
         log(note)
         return 0
 
-    manual = args.count > 0
-    month_left = int(cfg["per_month"]) - state.get("done_month", 0)
-    if month_left <= 0:  # applies to manual runs too: protects the free plan
-        return finish(f"Monthly limit reached ({cfg['per_month']}). Lookups resume on the 1st.")
-    room = args.count if manual else min(int(cfg["per_run"]), int(cfg["per_day"]) - state.get("done_today", 0))
-    room = min(room, month_left)
-    if room <= 0:
-        return finish(f"Daily limit reached ({cfg['per_day']}).")
-    todo = queue(data, cfg, today)[:room]
-    if not todo:
-        return finish("Nothing waiting: every row with a LinkedIn link is filled.")
+    if not queue(data, cfg, today):
+        return finish("Nothing waiting: every row with a LinkedIn link is looked up.")
     token = os.environ.get("APIFY_TOKEN", "").strip()
     if not token:
         return finish("Not run: add the APIFY_TOKEN secret to the data repo.", errors=["APIFY_TOKEN secret is missing"])
 
-    if not manual and not args.no_wait and cfg.get("max_wait_minutes"):
-        wait = random.randint(0, int(cfg["max_wait_minutes"]) * 60)  # a different time each day
-        log(f"Waiting {wait // 60} min before starting.")
-        time.sleep(wait)
-
-    urls = [u for _, _, u in todo]
-    log(f"Looking up {len(urls)} profile(s).")
-    errors: list[str] = []
+    # The "month" is Apify's usage cycle, so a new batch starts the day the free credit renews.
     try:
-        found = match_items(run_actor(cfg, urls, token), urls)
+        cycle = apify_cycle(token)
     except StopRun as exc:
         return finish("Stopped: " + str(exc)[:200], errors=[str(exc)])
-    except FetchError as exc:
-        found, errors = None, [str(exc)]
-    stamp = datetime.now(IST).isoformat(timespec="seconds")
-    results = []
-    by_sheet: dict[str, dict] = {}
-    for sid, r, url in todo:
-        path = data / "sheets" / sid / "profiles.json"
-        if not path.parent.exists():  # sheet deleted on the site meanwhile
-            continue
-        book = by_sheet.setdefault(sid, read_json(path, {"profiles": {}}))
-        prev = book["profiles"].get(str(r), {})
+    key = cycle["start"] if cycle else today[:7]
+    if state.get("month") != key:
+        state.update(month=key, done_month=0)
+    state["cycle"] = cycle
+    month_left = int(cfg["per_month"]) - state.get("done_month", 0)
+    if cycle and isinstance(cycle.get("limit_usd"), (int, float)) and isinstance(cycle.get("used_usd"), (int, float)):
+        credit = cycle["limit_usd"] - cycle["used_usd"] - 0.02  # small margin for run start fees
+        month_left = min(month_left, int(credit / float(cfg["price_usd_per_profile"])))
+    if month_left <= 0:  # applies to manual runs too: protects the free plan
+        when = f" on {cycle['end']}" if cycle and cycle.get("end") else " next month"
+        return finish(f"This month's batch is done ({state.get('done_month', 0)}). Next batch starts when Apify renews{when}.")
+    room = min(args.count, month_left) if args.count > 0 else month_left
+    todo = queue(data, cfg, today)[:room]
+
+    batch = key
+    size = max(1, int(cfg["batch_size"]))
+    filled = looked_total = 0
+    errors: list[str] = []
+    log(f"Looking up {len(todo)} profile(s) in runs of {size}.")
+    for i in range(0, len(todo), size):
+        part = todo[i:i + size]
+        urls = [u for _, _, u in part]
+        try:
+            items, finished = run_actor(cfg, urls, token)
+            found, err = match_items(items, urls), ""
+        except StopRun as exc:
+            errors.append(str(exc))
+            break
+        except FetchError as exc:
+            found, finished, err = None, False, str(exc)
+            errors.append(err)
+        written = process(data, part, found, finished, err, today, batch)
+        looked = sum(1 for e in written if e["status"] != "error")  # only returned profiles are billed
+        filled += sum(1 for e in written if e["status"] == "ok")
+        looked_total += looked
+        state["done_today"] = state.get("done_today", 0) + looked
+        state["done_month"] = state.get("done_month", 0) + looked
+        write_json(data / "state.json", state)  # progress survives a timeout
         if found is None:
-            entry = {"status": "error", "url": url, "message": errors[0][:200]}
-        elif url in found and not is_error_item(found[url]):
-            entry = map_profile(found[url], url)
-            results.append(entry)
-        else:
-            item = found.get(url) or {}
-            msg = str(item.get("error") or item.get("errorMessage") or "Profile not returned (private, removed or wrong link)")
-            entry = {"status": "not_found", "url": url, "message": msg[:200]}
-        entry.update(filled_at=stamp, tried_on=today, attempts=prev.get("attempts", 0) + 1)
-        book["profiles"][str(r)] = entry
-    ai_summaries(results)
-    for p in results:
-        p.pop("about_raw", None)  # keep only the short summary (storage rule: conclusions, not copies)
-    for sid, book in by_sheet.items():
-        book["updated_at"] = stamp
-        write_json(data / "sheets" / sid / "profiles.json", book)
-    done = [by_sheet[sid]["profiles"][str(r)] for sid, r, _ in todo if sid in by_sheet]
-    looked = sum(1 for e in done if e["status"] != "error")
-    state["done_today"] = state.get("done_today", 0) + looked
-    state["done_month"] = state.get("done_month", 0) + len(done)  # every attempt may be billed
-    state["filled_total"] = state.get("filled_total", 0) + len(results)
-    return finish(f"Done: {len(results)} filled, {looked - len(results)} not found, {len(done) - looked} to retry.",
-                  filled=len(results), errors=errors)
+            break  # Apify trouble: stop this run, rows are retried next time
+    state["filled_total"] = state.get("filled_total", 0) + filled
+    note = (f"Done: {filled} filled, {looked_total - filled} not found, {len(todo) - looked_total} left for retry."
+            if not errors or looked_total else "Stopped: " + errors[0][:200])
+    return finish(note, filled=filled, errors=errors)
 
 
 if __name__ == "__main__":

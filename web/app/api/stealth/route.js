@@ -1,5 +1,5 @@
 // Stealth Founders: list sheets (GET) and upload a new one (POST, gzipped JSON). Passcode required.
-import { guard, json, readJson, commit, pretty, newSheetId, readGzipJson, errorResponse, MAX_SHEETS } from "@/lib/stealth";
+import { guard, json, readJson, commit, pretty, newSheetId, readGzipJson, errorResponse, startFill, MAX_SHEETS } from "@/lib/stealth";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 60;
@@ -19,7 +19,7 @@ export async function GET(req) {
     return json({
       sheets: index.sheets || [],
       max_sheets: MAX_SHEETS,
-      state: { today: state.today, done_today: state.done_today || 0, month: state.month, done_month: state.done_month || 0, queue_left: state.queue_left, runs: (state.runs || []).slice(0, 8), last_error: state.last_error || null },
+      state: { today: state.today, done_today: state.done_today || 0, month: state.month, done_month: state.done_month || 0, cycle: state.cycle || null, queue_left: state.queue_left, runs: (state.runs || []).slice(0, 8), last_error: state.last_error || null },
       config: { per_day: config.per_day ?? 7, per_month: config.per_month ?? 199, actor: config.actor || "" },
     });
   } catch (e) {
@@ -40,7 +40,7 @@ export async function POST(req) {
   const rows = Array.isArray(body?.rows) ? body.rows : [];
   const linkedinCol = intOrNull(body?.linkedin_col);
   if (!headers.length || linkedinCol == null || linkedinCol >= headers.length) return json({ error: "Pick the LinkedIn column." }, 400);
-  if (!rows.length || rows.length > 50000) return json({ error: "The sheet needs 1 to 50,000 rows." }, 400);
+  if (!rows.length || rows.length > 200000) return json({ error: "The sheet needs 1 to 200,000 rows." }, 400);
   const clean = [];
   for (const row of rows) {
     if (!Number.isInteger(row?.r) || row.r < 1 || !Array.isArray(row.cells)) return json({ error: "Bad row in upload." }, 400);
@@ -78,7 +78,15 @@ export async function POST(req) {
       };
     });
     if (result?.full) return json({ error: `Only ${MAX_SHEETS} sheets at a time. Delete one first.` }, 409);
-    return json(result);
+    // Start this month's batch now (if credit is left); otherwise the sheet waits for the next cycle.
+    let started = false;
+    try {
+      await startFill(0);
+      started = true;
+    } catch (e) {
+      console.error("stealth: could not start fill after upload:", e?.message || e);
+    }
+    return json({ ...result, started });
   } catch (e) {
     return errorResponse(e);
   }
