@@ -1,0 +1,9 @@
+{
+  "_help": "per_day: most profiles filled per day. per_run: per scheduled run (7 runs a day). actor/actor_input: the Apify actor and its input; {urls} is replaced by the LinkedIn links. max_attempts: tries for a profile that failed for a temporary reason.",
+  "per_day": 7,
+  "per_run": 1,
+  "max_attempts": 2,
+  "max_wait_minutes": 25,
+  "actor": "harvestapi/linkedin-profile-scraper",
+  "actor_input": { "profileScraperMode": "Profile details no email ($4 per 1k)", "queries": "{urls}" }
+}

@@ -55,6 +55,16 @@ data/                written by the pipeline
 web/                 Next.js website (tabs on the left, work area on the right)
 ```
 
+## Stealth Founders tab
+
+Upload a Tracxn stealth-founder sheet (.xlsx or .csv, max 2 at a time). A few LinkedIn profiles a day are filled in automatically; mark each founder Yes/No with the keyboard; download everything as Excel.
+
+- **Data is private:** sheets, LinkedIn results and Yes/No live in the private repo `1stmillionmile-web/avc-stealth-data`, never in this public repo. The site reads and writes it through `/api/stealth` (`web/lib/stealth.js`), only after the passcode.
+- **Filling:** the private repo's GitHub Action runs `stealth/fill.py` (from this repo) 7 times a day at varied times, 1 profile per run (`config.json` there: `per_day`, `per_run`). Profiles come from the Apify actor `harvestapi/linkedin-profile-scraper` (no LinkedIn login, no browser). About is summarised by free Gemini when the `GEMINI_API_KEY` secret is set there.
+- **Vercel env vars:** `STEALTH_PASSCODE` (you choose), `STEALTH_GITHUB_TOKEN` (fine-grained token, only avc-stealth-data: Contents read/write, Actions read/write).
+- **Private repo secrets:** `APIFY_TOKEN` (required), `GEMINI_API_KEY` (optional).
+- Tests: `python -m unittest discover -s stealth -t stealth -v`
+
 ## Rules this code follows
 
 - Only public news goes to free Gemini. About 1–3 calls a day.

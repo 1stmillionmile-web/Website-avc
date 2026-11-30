@@ -1,0 +1,3 @@
+code/
+*.tmp
+__pycache__/

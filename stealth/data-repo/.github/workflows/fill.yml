@@ -1,0 +1,73 @@
+# Fills a few LinkedIn profiles a day into the uploaded stealth-founder sheets.
+# Code lives in the public repo 1stmillionmile-web/Website-avc (stealth/fill.py); data stays here (private).
+# Profiles come from Apify (no LinkedIn login, no browser). Secrets: APIFY_TOKEN, GEMINI_API_KEY (optional).
+name: Fill LinkedIn profiles
+
+on:
+  schedule:
+    # UTC times; IST = UTC + 5:30. Seven runs a day, each also waits a random 0-25 min,
+    # so lookups land at different times. config.json -> per_day caps the daily total.
+    - cron: "41 3 * * *"   # ~09:11 IST
+    - cron: "13 5 * * *"   # ~10:43 IST
+    - cron: "52 6 * * *"   # ~12:22 IST
+    - cron: "34 8 * * *"   # ~14:04 IST
+    - cron: "17 10 * * *"  # ~15:47 IST
+    - cron: "3 12 * * *"   # ~17:33 IST
+    - cron: "48 13 * * *"  # ~19:18 IST
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "Fill this many now (ignores the daily limit)"
+        default: "1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fill
+  cancel-in-progress: false
+
+jobs:
+  fill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Get the code (public repo)
+        uses: actions/checkout@v4
+        with:
+          repository: 1stmillionmile-web/Website-avc
+          path: code
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fill profiles
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          COUNT: ${{ github.event_name == 'workflow_dispatch' && inputs.count || '' }}
+        run: |
+          if [[ "$COUNT" =~ ^[0-9]{1,2}$ && "$COUNT" -gt 0 ]]; then
+            python code/stealth/fill.py --data . --count "$COUNT"
+          else
+            python code/stealth/fill.py --data .
+          fi
+
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json sheets
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git commit -m "fill: $(date -u +'%Y-%m-%d %H:%M') UTC"
+          for i in 1 2 3; do
+            if git pull --rebase && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 7))
+          done
+          echo "Could not save (the sheet may have been deleted on the site meanwhile)."
+          exit 1

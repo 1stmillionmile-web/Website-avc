@@ -7,6 +7,7 @@ const TABS = [
   ["/brief", "Daily Brief"],
   ["/deals", "VC Deals"],
   ["/interests", "Asha Interests"],
+  ["/stealth", "Stealth Founders"],
   ["/news", "Sector News"],
   ["/signals", "Incubators & Grants"],
   ["/sources", "Sources"],
