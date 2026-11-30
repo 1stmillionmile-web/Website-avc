@@ -577,7 +577,10 @@ export default function StealthBoard() {
 
       <div className="card sf-status">
         <span><b>{counts.filled}</b> looked up · <b>{counts.waiting}</b> waiting{counts.other ? <> · {counts.other} can&apos;t be looked up</> : null}</span>
-        <span>Fills up to {perDay} a day at different times · today {st.today === new Date(Date.now() + 19800000).toISOString().slice(0, 10) ? st.done_today : 0}</span>
+        <span>
+          Fills up to {perDay} a day at different times · today {st.today === new Date(Date.now() + 19800000).toISOString().slice(0, 10) ? st.done_today : 0}
+          {" "}· this month {st.month === new Date(Date.now() + 19800000).toISOString().slice(0, 7) ? st.done_month : 0} of {info.config?.per_month ?? 199}
+        </span>
         {lastRun && <span className="muted">Last run {time(lastRun.at)}: {lastRun.note}</span>}
         <span className="row">
           <button onClick={fillNow} disabled={!info.sheets.length}>Fill 1 now</button>

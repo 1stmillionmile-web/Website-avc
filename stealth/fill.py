@@ -34,6 +34,7 @@ IST = timezone(timedelta(hours=5, minutes=30))
 DEFAULT_CONFIG = {
     "per_day": 7,
     "per_run": 1,
+    "per_month": 199,  # Apify free plan: harvestapi allows 200 profiles; stay under it
     "max_attempts": 2,
     "actor": "harvestapi/linkedin-profile-scraper",
     "actor_input": {"profileScraperMode": "Profile details no email ($4 per 1k)", "queries": "{urls}"},
@@ -372,6 +373,8 @@ def main() -> int:
     state = read_json(data / "state.json", {})
     if state.get("today") != today:
         state.update(today=today, done_today=0)
+    if state.get("month") != today[:7]:
+        state.update(month=today[:7], done_month=0)
 
     def finish(note: str, filled: int = 0, errors: list[str] | None = None) -> int:
         run = {"at": datetime.now(IST).isoformat(timespec="seconds"), "filled": filled, "note": note}
@@ -385,7 +388,11 @@ def main() -> int:
         return 0
 
     manual = args.count > 0
+    month_left = int(cfg["per_month"]) - state.get("done_month", 0)
+    if month_left <= 0:  # applies to manual runs too: protects the free plan
+        return finish(f"Monthly limit reached ({cfg['per_month']}). Lookups resume on the 1st.")
     room = args.count if manual else min(int(cfg["per_run"]), int(cfg["per_day"]) - state.get("done_today", 0))
+    room = min(room, month_left)
     if room <= 0:
         return finish(f"Daily limit reached ({cfg['per_day']}).")
     todo = queue(data, cfg, today)[:room]
@@ -438,6 +445,7 @@ def main() -> int:
     done = [by_sheet[sid]["profiles"][str(r)] for sid, r, _ in todo if sid in by_sheet]
     looked = sum(1 for e in done if e["status"] != "error")
     state["done_today"] = state.get("done_today", 0) + looked
+    state["done_month"] = state.get("done_month", 0) + len(done)  # every attempt may be billed
     state["filled_total"] = state.get("filled_total", 0) + len(results)
     return finish(f"Done: {len(results)} filled, {looked - len(results)} not found, {len(done) - looked} to retry.",
                   filled=len(results), errors=errors)

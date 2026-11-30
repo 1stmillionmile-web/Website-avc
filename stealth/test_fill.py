@@ -120,6 +120,17 @@ class RunTests(unittest.TestCase):
             self.assertEqual([r for _, r, _ in fill.queue(tmp, fill.DEFAULT_CONFIG, today)], [5])
             self.assertEqual([r for _, r, _ in fill.queue(tmp, fill.DEFAULT_CONFIG, "2099-01-01")], [4, 5])
 
+    def test_monthly_limit(self):
+        with tempfile.TemporaryDirectory() as d:
+            tmp = Path(d)
+            self.make_repo(tmp)
+            (tmp / "config.json").write_text(json.dumps({"per_day": 5, "per_run": 3, "per_month": 1}))
+            self.run_main(tmp, return_value=[HARVEST])
+            self.assertEqual(json.loads((tmp / "state.json").read_text())["done_month"], 1)
+            self.assertEqual(list(self.profiles(tmp)), ["4"])  # only 1 despite per_run 3
+            self.run_main(tmp, side_effect=AssertionError("must not call Apify"))
+            self.assertIn("Monthly limit", json.loads((tmp / "state.json").read_text())["runs"][0]["note"])
+
     def test_fill_filter(self):
         with tempfile.TemporaryDirectory() as d:
             tmp = Path(d)

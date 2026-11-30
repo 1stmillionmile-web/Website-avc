@@ -19,8 +19,8 @@ export async function GET(req) {
     return json({
       sheets: index.sheets || [],
       max_sheets: MAX_SHEETS,
-      state: { today: state.today, done_today: state.done_today || 0, queue_left: state.queue_left, runs: (state.runs || []).slice(0, 8), last_error: state.last_error || null },
-      config: { per_day: config.per_day ?? 7, actor: config.actor || "" },
+      state: { today: state.today, done_today: state.done_today || 0, month: state.month, done_month: state.done_month || 0, queue_left: state.queue_left, runs: (state.runs || []).slice(0, 8), last_error: state.last_error || null },
+      config: { per_day: config.per_day ?? 7, per_month: config.per_month ?? 199, actor: config.actor || "" },
     });
   } catch (e) {
     return errorResponse(e);
