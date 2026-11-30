@@ -38,6 +38,7 @@ DEFAULT_CONFIG = {
     "actor": "harvestapi/linkedin-profile-scraper",
     "actor_input": {"profileScraperMode": "Profile details no email ($4 per 1k)", "queries": "{urls}"},
     "max_wait_minutes": 25,
+    "max_charge_usd_per_run": 0.05,
 }
 SLUG = re.compile(r"linkedin\.com/in/([^/?#\s,;|\"']+)", re.I)
 STEALTHY = re.compile(r"stealth|confidential|self[- ]?employed|freelanc|undisclosed|not disclosed", re.I)
@@ -256,7 +257,10 @@ def build_input(template, urls: list[str]):
 
 def run_actor(cfg: dict, urls: list[str], token: str) -> list[dict]:
     actor = cfg["actor"].replace("/", "~")
-    api = f"https://api.apify.com/v2/acts/{urllib.parse.quote(actor)}/run-sync-get-dataset-items?timeout=240&format=json"
+    # maxTotalChargeUsd: Apify stops the run before it costs more than this (guards against price rises).
+    cap = float(cfg.get("max_charge_usd_per_run", 0.05))
+    api = (f"https://api.apify.com/v2/acts/{urllib.parse.quote(actor)}/run-sync-get-dataset-items"
+           f"?timeout=240&format=json&maxTotalChargeUsd={cap:.2f}")
     body = json.dumps(build_input(cfg["actor_input"], urls)).encode("utf-8")
     req = urllib.request.Request(api, data=body, method="POST", headers={
         "Content-Type": "application/json", "Authorization": f"Bearer {token}"})
