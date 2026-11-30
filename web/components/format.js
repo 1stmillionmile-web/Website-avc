@@ -9,9 +9,30 @@ export function crore(n) {
 }
 
 export function shortDate(day) {
-  if (!day) return "";
+  if (!isDay(day)) return "";
   const d = new Date(day + "T00:00:00Z");
   return d.toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+}
+
+// True only for a real calendar date written as YYYY-MM-DD (rejects 2026-13-45 etc.).
+export function isDay(v) {
+  if (typeof v !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(v)) return false;
+  const d = new Date(v + "T00:00:00Z");
+  return !Number.isNaN(d.getTime()) && d.toISOString().slice(0, 10) === v;
+}
+
+// Links come from outside news feeds. Only allow normal web links (http/https);
+// anything else (javascript:, data:, …) becomes null and is shown as plain text.
+export function safeUrl(v) {
+  if (typeof v !== "string") return null;
+  const s = v.trim();
+  if (!s) return null;
+  try {
+    const u = new URL(/^[a-z][a-z0-9+.-]*:/i.test(s) ? s : `https://${s}`);
+    return u.protocol === "http:" || u.protocol === "https:" ? u.href : null;
+  } catch {
+    return null;
+  }
 }
 
 const DEAL_COLUMNS = [
@@ -34,8 +55,10 @@ const DEAL_COLUMNS = [
 ];
 
 function cell(v) {
-  const s = String(v ?? "");
-  return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+  let s = String(v ?? "");
+  // Text from the news could start with = + - @ and run as a formula in Excel. A leading ' stops that.
+  if (/^[=+\-@\t\r]/.test(s) && typeof v !== "number") s = `'${s}`;
+  return /[",\r\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 }
 
 export function dealsToCsv(deals) {

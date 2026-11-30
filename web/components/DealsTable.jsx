@@ -1,6 +1,7 @@
 "use client";
 import { useMemo, useState } from "react";
 import { crore, dealsToCsv } from "./format";
+import ExtLink from "./ExtLink";
 
 const STAGES = ["Pre-seed", "Seed", "Pre-Series A", "Series A", "Series B", "Series C", "Series D+", "Bridge", "Debt", "Grant", "Undisclosed"];
 
@@ -60,7 +61,7 @@ export default function DealsTable({ deals, sectors, initialFrom = "", initialTo
               {rows.map((d) => (
                 <tr key={d.id}>
                   <td style={{ whiteSpace: "nowrap" }}>{d.date}</td>
-                  <td><b>{d.startup}</b>{d.website && <><br /><a href={d.website.startsWith("http") ? d.website : `https://${d.website}`} target="_blank" rel="noreferrer">{d.website}</a></>}</td>
+                  <td><b>{d.startup}</b>{d.website && <><br /><ExtLink href={d.website}>{d.website}</ExtLink></>}</td>
                   <td><span className="tag accent">{d.sector}</span><br /><span className="muted">{d.industry}</span></td>
                   <td>{d.stage}</td>
                   <td style={{ whiteSpace: "nowrap" }}>{d.amount || <span className="muted">Not disclosed</span>}
@@ -70,7 +71,7 @@ export default function DealsTable({ deals, sectors, initialFrom = "", initialTo
                   <td>{d.lead_investor && <><b>{d.lead_investor}</b> (lead)<br /></>}{(d.investors || []).filter((i) => i !== d.lead_investor).join(", ") || (!d.lead_investor && <span className="muted">Not disclosed</span>)}</td>
                   <td>{d.founders || <span className="muted">—</span>}</td>
                   <td>{(d.sources || [{ name: d.source, url: d.source_url }]).map((s, i) => (
-                    <div key={i}><a href={s.url} target="_blank" rel="noreferrer">{s.name}</a></div>))}</td>
+                    <div key={i}><ExtLink href={s.url}>{s.name}</ExtLink></div>))}</td>
                 </tr>
               ))}
             </tbody>

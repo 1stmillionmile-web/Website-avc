@@ -2,6 +2,7 @@
 // Funding rounds live only in the VC Deals tab, so they are not repeated here.
 import Link from "next/link";
 import { shortDate } from "./format";
+import ExtLink from "./ExtLink";
 
 export default function Brief({ day, days, dealCount, signals, news }) {
   const idx = days.indexOf(day);
@@ -31,7 +32,7 @@ export default function Brief({ day, days, dealCount, signals, news }) {
         <ul className="points">
           {signals.map((s) => (
             <li key={s.id}>
-              <span className="tag">{s.source}</span> <a href={s.url} target="_blank" rel="noreferrer">{s.title}</a>{" "}
+              <span className="tag">{s.source}</span> <ExtLink href={s.url}>{s.title}</ExtLink>{" "}
               <span className="muted">· {s.publisher}</span>
             </li>
           ))}
@@ -44,7 +45,7 @@ export default function Brief({ day, days, dealCount, signals, news }) {
           <b>{sec}</b> <span className="muted">({list.length})</span>
           <ul className="points">
             {list.slice(0, 8).map((n) => (
-              <li key={n.id}><a href={n.url} target="_blank" rel="noreferrer">{n.title}</a> <span className="muted">· {n.publisher}</span></li>
+              <li key={n.id}><ExtLink href={n.url}>{n.title}</ExtLink> <span className="muted">· {n.publisher}</span></li>
             ))}
           </ul>
           {list.length > 8 && <Link href="/news">+{list.length - 8} more in Sector News</Link>}

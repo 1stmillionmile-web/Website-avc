@@ -1,5 +1,6 @@
 "use client";
 import { useMemo, useState } from "react";
+import ExtLink from "./ExtLink";
 
 // Headline list with filters, used by Sector News (facet = sectors) and Incubators & Grants (facet = kind).
 const KIND_LABEL = { incubator: "Incubator", grant: "Grant", accelerator: "Accelerator / demo day", launch: "Launch (Product Hunt)" };
@@ -49,7 +50,7 @@ export default function ItemList({ items, facet, options }) {
               {rows.map((i) => (
                 <tr key={i.id}>
                   <td style={{ whiteSpace: "nowrap" }}>{i.date}</td>
-                  <td><a href={i.url} target="_blank" rel="noreferrer">{i.title}</a></td>
+                  <td><ExtLink href={i.url}>{i.title}</ExtLink></td>
                   <td>{facet === "sectors"
                     ? (i.sectors || []).map((s) => <span key={s} className="tag accent">{s}</span>)
                     : <><span className="tag accent">{KIND_LABEL[i.kind] || i.kind}</span> <span className="muted">{i.source}</span></>}</td>

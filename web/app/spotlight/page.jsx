@@ -1,5 +1,6 @@
 import { getSpotlights } from "@/lib/data";
 import { shortDate } from "@/components/format";
+import ExtLink from "@/components/ExtLink";
 
 export default function SpotlightPage() {
   const list = getSpotlights();
@@ -18,7 +19,7 @@ export default function SpotlightPage() {
               <p style={{ margin: "8px 0" }}>{s.what}</p>
               {(s.whyAsha || s.whyItMatters) && <p style={{ margin: "8px 0" }}><b>Why Asha:</b> {s.whyAsha || s.whyItMatters}</p>}
               {s.founders && <div className="muted">Founders: {s.founders}</div>}
-              <a href={s.source_url} target="_blank" rel="noreferrer">{s.source}: {s.headline}</a>
+              <ExtLink href={s.source_url}>{s.source}: {s.headline}</ExtLink>
             </div>
           ))}
         </div>
