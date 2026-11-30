@@ -37,7 +37,7 @@ Other commands:
 
 ```
 pipeline/            Python, standard library only (nothing to pip install)
-  run.py             the daily job: collect → sort → Gemini (deals, spotlight) → save
+  run.py             the daily job: collect → sort → Gemini (deals) → keep 14 days → save
   common.py          feeds, parsing, duplicate rules (from yogesh-research)
   ai.py              free Gemini with model fallbacks (from yogesh-research)
   amounts.py         ₹ / $ / € → ₹ crore, done by code
