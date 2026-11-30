@@ -1,6 +1,19 @@
 {
   "spotlights": [
     {
+      "date": "2026-11-30",
+      "name": "OSSO",
+      "field": "Medtech",
+      "origin": "",
+      "what": "It is an orthopaedic healthcare startup that builds care networks. It recently raised funds to expand its orthopaedic care network.",
+      "whyAsha": "It operates in the healthcare sector, focusing on low-cost and specialized care at an early seed stage.",
+      "stage": "Extended Seed, Rs 2.5 Cr",
+      "founders": "",
+      "source": "Siliconindia",
+      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRy1Lb19nT2xPUTFIeTQ3MVBXZXJmT3JjY2N3T1RxQnNFMG5tN0pVNEppODZ6Rlg3YXBVVFNEYkFjbWxHSlZoMzNZWWF1dFdnX1ZGelMxb1VhQk1pUnZvVlZfb1VrV2syd2RiOGVwc2ItOUpVVlMxT25VZ1VSajBMV0cySk9SQTZ3S1dzYUZ5eXV3a1k4NmZieU5NZVo1LTJ6bWNXblh4MlNXUElvZVJwYmNXZTNRaHJqdTVkNTdIdjk5Y29iNzVjczZDR25EeDRab3RzdzNGS1pGUk50V0RWSzFhdUk?oc=5",
+      "headline": "OSSO Raises Rs 2.5 Crore in Extended Seed Round to Expand Orthopaedic Care Network"
+    },
+    {
       "date": "2026-11-28",
       "name": "SUK-M",
       "field": "Clean Energy",
@@ -41,6 +54,7 @@
     }
   ],
   "checked": [
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-30"
   ]
 }

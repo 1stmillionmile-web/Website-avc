@@ -2,6 +2,147 @@
   "schema": 1,
   "deals": [
     {
+      "id": "astrobase-space-2026-11-30",
+      "date": "2026-11-30",
+      "startup": "Astrobase Space Technologies",
+      "website": "",
+      "sector": "Deeptech",
+      "industry": "Spacetech reusable rockets",
+      "stage": "Series A",
+      "amount": "$75 Mn",
+      "amount_inr_cr": 660.0,
+      "investors": [
+        "Peak XV Partners",
+        "Abu Dhabi Investment Authority"
+      ],
+      "lead_investor": "Peak XV Partners",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Inc42",
+      "source_url": "https://inc42.com/buzz/coindcx-cofounders-astrobase-raises-75-mn-to-build-reusable-rockets/",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/coindcx-cofounders-astrobase-raises-75-mn-to-build-reusable-rockets/"
+        },
+        {
+          "name": "TechCrunch Startups",
+          "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWi1uc2I3eTdOOTJ5MzNGNU80QmRaX0tiRXhSb2U4ekgtR09iWk5Yb2FVcFMzdDFRVHRRQ0d1QmZxQ0lSeFMySVN2b1M2b29PY1lPUkRJc3dOV0tRSWpSQm95OEw2Nmh1eUR4WTctZnN2cXF4bGpQN3hLZjV2Z0FFMlB2aDB0OGw3UV9ySmhPNUM2QTdpRThnakN6SkZSR1lYQnI0?oc=5"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcU54WW1wRVduNTE0LTgwM0FJQzJZVm9RNFFOUEZqa2VXbThRcHBuN1RFNF94dnBlM19yTGx1NDVOdTBVb0IyYTNiZlFVVFFJYV9wdUdKbGNGUkVzMlNHZEx1WTZHSFZZSjBuekktQXlNOUtxU0JyUnlTWXNCNW9aXzBabFdUMkxlN2ROanZrajBJbmlubFE?oc=5"
+        },
+        {
+          "name": "Indian Startup News",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2VON3ZMUW5wbFBtM3JUd3lzREZUNGF1dnZSS2pVV2hCYnduSjk4S1JkOHA3SEhxWGY4LTltY2RMUXlsVmg5Umo0NUI0Njk3bk1oSmxjSkVWN2tfamxNekw4eTZrTmZQaHN2Wk40bkJrak5xc2pSTkhNZkZha1hYdUxnem9fLWdDbTdZNzNwUm1POV9ETDVkT2FhXzlYWTl2X2lVZkJKazgzZzZzQ01PcTdQOEFVeG9WdTZTb0VRM2R0ZERHTnN0UkZDUXZZcjFB0gHQAUFVX3lxTE5TZU43dkxRbnBsUG0zclR3eXNERlQ0YXV2dlJLalVXaEJid25KOThLUmQ4cDdISHFYZjgtOW1jZExReWxWaDlSajQ1QjQ2OTduTWhKbGNKRVY3a19qbE16TDh5NmtOZlBoc3ZaTjRuQmtqTnFzalJOSE1mRmFrWFh1TGd6b18tZ0NtN1k3M3BSbU85X0RMNWRPYWFfOVhZOXZfaVVmQkprODNnNnNDTU9xN1A4QVV4b1Z1NlNvRVEzZHRkREdOc3RSRkNRdllyMUE?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-11-30"
+    },
+    {
+      "id": "ripik-2026-11-30",
+      "date": "2026-11-30",
+      "startup": "Ripik.ai",
+      "website": "",
+      "sector": "Deeptech",
+      "industry": "Industrial AI platform",
+      "stage": "Series B",
+      "amount": "$14 Mn",
+      "amount_inr_cr": 123.2,
+      "investors": [
+        "Gaja Capital",
+        "Accel",
+        "Force Ventures"
+      ],
+      "lead_investor": "Gaja Capital",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Entrackr",
+      "source_url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/11/physical-ai-startup-ripikai-raises-14-million-led-by-gaja-capital"
+        },
+        {
+          "name": "YourStory.com",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPenZqRWxLLU54d19uS2g1ZGx1Sngxb2tOWDhzZVBBdFBTZXNGYlIxdEFwWHd2RTh5UWkybHNMV19oZ01EX1JkLW1WRy1ieXJuOS1aWkdWeTUtUDNUVmpXc3BzNVcxVFZhN1Z6RUxmTkdnY01lN3hXV015S0hfYTJ1NmZMUEZwbGJQa1ppc1FLc3JXQ1lSd1ctSGUwQQ?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-11-30"
+    },
+    {
+      "id": "powerup-money-2026-11-30",
+      "date": "2026-11-30",
+      "startup": "PowerUp Money",
+      "website": "",
+      "sector": "Financial Services",
+      "industry": "Wealthtech platform",
+      "stage": "Series A",
+      "amount": "Rs 95.75 Cr",
+      "amount_inr_cr": 95.75,
+      "investors": [
+        "Flourish Ventures"
+      ],
+      "lead_investor": "Flourish Ventures",
+      "founders": "",
+      "valuation": "Rs 700 Cr",
+      "country": "India",
+      "region": "india",
+      "source": "Entrackr",
+      "source_url": "https://entrackr.com/decoding/decoding-powerup-money-founder-retains-1925-stake-after-series-a-at-rs-700-cr-valuation-12852469",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/decoding/decoding-powerup-money-founder-retains-1925-stake-after-series-a-at-rs-700-cr-valuation-12852469"
+        }
+      ],
+      "check": false,
+      "added": "2026-11-30"
+    },
+    {
+      "id": "supertake-2026-11-30",
+      "date": "2026-11-30",
+      "startup": "Supertake",
+      "website": "",
+      "sector": "Financial Services",
+      "industry": "AI managed investment portfolios",
+      "stage": "Seed",
+      "amount": "$20 Mn",
+      "amount_inr_cr": 176.0,
+      "investors": [],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "AI Insider",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQelhDYkxMX2pjTHpLNVlvcnJvWDRPamh4c0lJS2ltdFRQQllFaHNCUGRkUjE4Rl9ub3ZvUjFHV0lVYV9iV21RamRISG5RRUZqS2tSX2JpWndzMzQ1SzVLX0QwelZDcVRod1BkQ3AtU0txbEhXZEJKQmx6S2RoOURXdVhiZGF3aGl5SVpQN2dvdXIxRzBWRWxVQ09lNlJUVXpRV1VqMGpScnlRMFJEVlR3eDF3?oc=5",
+      "sources": [
+        {
+          "name": "AI Insider",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQelhDYkxMX2pjTHpLNVlvcnJvWDRPamh4c0lJS2ltdFRQQllFaHNCUGRkUjE4Rl9ub3ZvUjFHV0lVYV9iV21RamRISG5RRUZqS2tSX2JpWndzMzQ1SzVLX0QwelZDcVRod1BkQ3AtU0txbEhXZEJKQmx6S2RoOURXdVhiZGF3aGl5SVpQN2dvdXIxRzBWRWxVQ09lNlJUVXpRV1VqMGpScnlRMFJEVlR3eDF3?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-11-30"
+    },
+    {
       "id": "henfruit-2026-11-27",
       "date": "2026-11-27",
       "startup": "Henfruit",
@@ -53,6 +194,14 @@
         {
           "name": "Entrackr",
           "url": "https://entrackr.com/exclusive/exclusive-namma-yatri-raises-rs-2725-cr-led-by-michael-susan-dell-foundation-12844724"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTU9ROEl3MF9rSDdCNVBBa2VzYTZDdkVSNnFEZ2lLVTZoSEJxaW5TbURRN0ZJVEhZa0hKcFdLSkhINjZCYXNHQldkQXh0VWwwbXZIRl9POEt6eHM3NENnd0pnLV9RMXFNcVpaSUFWelRIdFFlclVfTWxPdS0ydGhsSW92TF9SV0VYb01CckY3b01TdFBwazFURm5vOEZFVDFFaVlZbkRnRjFFc2ZmZ2pVWnBod0xfTDDSAbcBQVVfeXFMT01PUThJdzBfa0g3QjVQQWtlc2E2Q3ZFUjZxRGdpS1U2aEhCcWluU21EUTdGSVRIWWtISnBXS0pISDY2QmFzR0JXZEF4dFVsMG12SEZfTzhLenhzNzRDZ3dKZy1fUTFxTXFaWklBVnpUSHRRZXJVX01sT3UtMnRobElvdkxfUldFWG9NQnJGN29NU3RQcGsxVEZubzhGRVQxRWlZWW5EZ0YxRXNmZmdqVVpwaHdMX0ww?oc=5"
+        },
+        {
+          "name": "Indian Retailer",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOelJneGozcFFDU3JrV2E3aXU4aTQwY2l1MVJSUE9ReG9RSU9iVjVnZWFTSXZrTV9DTDkyVFgyUDBHUnJZVEdhVVFUOGMzdnNjaldNOVNPNmMwdVEtS1lzYmFXOUJjdldBcGxaeXBvcnFTbnpBVUNvV0ZIM0dKNFlUT3I0bXd0RDhUV2xRWE1RVUxyMUlRUVE2WXZtOUlnMjRyMzVObndOUGk0SXItNU9icWlLVQ?oc=5"
         }
       ],
       "check": false,
@@ -263,6 +412,14 @@
         {
           "name": "The Economic Times",
           "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNa2tjQ05MT0FkazlJUXVxTEdQd3hva1R5UTc2Umo5aVpMZFQwaFR1RWRzSmtGMDNkTWRvTXNxVmYxQ0w2aVJEQ0ZBdWdWOUVXYndhMmtBY2U1Tl9UN2VwRHh5Y2RxRUdBUVRsY3RHYUlMby1VeTZLU0ZUbl80bGZwUFlnU0ZVQ1NOMmdyM19Rbl9xNVFvdjhOYmhLNTZJM01MT05NRXpvN1BKMEVmcTB1c2ltMWJKUl9ac0h0Wklob2VMU1JRbVZLcmNNaUtnUUpIbUlqMEVpaUh2OEJlVUpna0NGNVo4Ni1ibUk1SHozQk1nWlhqYzZ4d1FuSHjSAfYBQVVfeXFMTW9Xc2wxUzBmSEtqV3g0NmhaN1d4eEJrSjUyUkRUNlJMVFE1SHV3X0w2QlhlalBfMVk2V1VyNXoxUGdaN2haYUNpQUs1d1RhaUV1NGhNWDdQeFF1YTFzUS1OV0NZWmtjZFBIcmRWYnhQLUZQY3RuQUtMNTRZanhsd3RaMmJUUUpjbE9ITW1jVF9vNjN2dFZZZXJnVW1WNWRQRnFXUjZ3MjhmS2V6ck5iZEVISmJnNGhzbl9fRDFNckM5QTFBSWJ1cXdIQkIta3VnUmxoazM1RHI2T1c4b2dKQXR5TXhKc1h4M094RUZVX0lxb3Z5MHdB?oc=5"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQa0pSalRKM0JscHZGZDBGTDJMMkNicEQteEk3aEpRSHpFZGZmN1RycElCNmJIcDRnS3JnWUpLeVI2TlVTZ1pOTlQ2M3hhUld3SHF5M003Qzl1SGxUNUpBdnk0TVEzT29YQ20tOGUzMHVwX1BaUkdtTXJDZ2c3Vy00RUJSOEZ0d1k1YV9rZzBaOEtDV1hEWXQzQTdubWZMREpWOHd2MjJZVGgxVUhydFNnUUVjTTNrZzFMRTNldHQwWXl1ZXhlMVRMNV9MREstS0V1SzZuQmhJMTZlRm04clRZUWVaZnV3SHFubzJ3bW41RF_SAfYBQVVfeXFMTW9Xc2wxUzBmSEtqV3g0NmhaN1d4eEJrSjUyUkRUNlJMVFE1SHV3X0w2QlhlalBfMVk2V1VyNXoxUGdaN2haYUNpQUs1d1RhaUV1NGhNWDdQeFF1YTFzUS1OV0NZWmtjZFBIcmRWYnhQLUZQY3RuQUtMNTRZanhsd3RaMmJUUUpjbE9ITW1jVF9vNjN2dFZZZXJnVW1WNWRQRnFXUjZ3MjhmS2V6ck5iZEVISmJnNGhzbl9fRDFNckM5QTFBSWJ1cXdIQkIta3VnUmxoazM1RHI2T1c4b2dKQXR5TXhKc1h4M094RUZVX0lxb3Z5MHdB?oc=5"
+        },
+        {
+          "name": "NewsAffinity",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTjdta1h6ZUJJUHk1ZTRzVHJ5b0RlTnlERkRmcmNGWUw3MXREMnBTRXk1LXRvRnFPemQ0c0ZHRHktWWdTRlFjaVhmMkJrcWdQU1doUG51Y3NrTlZ3YzlRMTNjNTV3ZzNaN05KS2F0RWV2cUYtRnNnelQxMXoydzRoTTB2WUFuT0Fsd3Izd1VyV0pRclRhRlZYdHdEcnpOWmt1VW9MM2Q5bDRjQWFNOVpCN0tsaENqMUpCOTU0cmxB?oc=5"
         }
       ],
       "check": false,
@@ -279,9 +436,10 @@
       "amount": "$10.5 million",
       "amount_inr_cr": 92.4,
       "investors": [
-        "Emirates Growth Fund"
+        "Emirates Growth Fund",
+        "EGF"
       ],
-      "lead_investor": "",
+      "lead_investor": "EGF",
       "founders": "",
       "valuation": "",
       "country": "India",
@@ -296,6 +454,10 @@
         {
           "name": "Indian Startup Times",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQldfV2o4aFE0clBDaU1wSDFtTnBJWm1qQVdNWFp4ZGVHbk5kS2JvTXB0WkRISUhHejZqYWl0T2Z2OEh2SVlLc1F3UTduWmR5U1QwY05yaWRLYzl6ZFR1Y09Wd3JBN0xuYjdodEdLLVg5OE9EV1NsRWVlTDlnZGV4cGEtRElBSlhCV1BRRTB1NC1kSmp4YkFOTEFvSGtLVXk0Rmc0UTFQRWJQUzhicVRmc1J1T1NXVERUUEkxWnp4LUVjMUtUT3ZIUW1SN083MWpJLXpmMQ?oc=5"
+        },
+        {
+          "name": "Siliconindia",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOakthSk5jOThRNG5WOEFFbkVPd0lxY1ZPMnVsU3ZxR2R1aUNsaHVxMUZmNnV2azRkSXlmWkFxN1FIWXR1ZGhCLTBXWWJISFB6dmlOTlFIZlk3ZW5GbFpnWXZMeXlvT2lodV9LWFlpb08xMGViNnBQTkdKYmtVMzRXTTNmaWdiTUJTc0piR1JraDFHeDhSb25IOXJLV20tWE1HbldvYnlOZ19NV3hWa0NUQ2laOEZpa3UxU1EtY1Zjd2cxVzQ?oc=5"
         }
       ],
       "check": false,

@@ -1,6 +1,44 @@
 {
   "items": [
     {
+      "id": "2c1d20f1bafd",
+      "date": "2026-11-30",
+      "published": "2026-11-30T07:02:00+00:00",
+      "title": "Doto Health Wins DHN HealthTech Innovation Challenge 2026, Demo Day Concludes at IIT Kanpur",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX1ZwNk9YNEhyVWJFbTUwbDNUMWVKNTdnMWk5a3l5WjdWR1k4clQ0TVBYUUx0QWl1b21la2lJSkFLMldMczY0eEhic2g2X0xBRVB0VHgxbld6N25PaEVsTWFkTVpZWFJnM3Vsek5HcEZsem5iZHpFWUlhc1h6SVhCaWpaTXE0bTBEelMySEw1emxZakFHbnBwSEt6UDEtNjhrN0pDTUZyZUxkN3JCeXNfZ0xhYjhMeUoyRGpLaTlLVVhiQQ?oc=5",
+      "source": "SIIC IIT Kanpur",
+      "publisher": "Digital Health News",
+      "region": "india",
+      "sectors": [
+        "Healthcare"
+      ],
+      "kind": "incubator"
+    },
+    {
+      "id": "a7e42befd860",
+      "date": "2026-11-28",
+      "published": "2026-11-28T08:56:29+00:00",
+      "title": "India's AI, startup boom still in early stages, says Peak XV's Anandan",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOHlMX0JlcmE1SUp2UWs1ckVjN1NLTjJuakFGN1YzVm9jU2VTMnB4TU5jRlM2c1FSNVZ3NHZ6QVRpaFpXVUxoT2lTWVI3ZnR0amtjaWtBdHhjUUhlcmxvUW0wYmxkMEdBZFpoRXlLX0g4aWhxOHdZcXVIbEpSUFkzWVNCbnctTkZtelYtOVQxWlFtemtJS0s4YzJRZlE5UkhwMkF3Y09maElqNHB4akxBRDdpemx5VHFvbzh5RXhCbHNDV0xQN2tlZDFB0gHPAUFVX3lxTFBaVm1WV2NvbTJ0QXJIMHRaUjdvdW9pNDYzU19tT3M4VDBVc3JtN0QtZHEtRXdLanNoOUkxMGZRTTFkdE5ia1ZDZy1QZ1RacXpyTHEwRTBGQ2h3TDRoNW54MnJob2NXeWY0VkNwV0pfWUZlbHVMdWZHX3J2NEh5WlVGaUtVdTlFSE9qR0dsbzV3T3BTZnh4Sl9ydzYxOExtWERNREtrd253eEVIem01c1J0dWNkWHRncjdOalZpdXFYVUxFRlpxbDBnOFN4YmlLTQ?oc=5",
+      "source": "Peak XV Surge",
+      "publisher": "Business Standard",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
+      "id": "39f260127d97",
+      "date": "2026-11-27",
+      "published": "2026-11-27T17:16:21+00:00",
+      "title": "More Time to Apply for National Startup Awards 6.0: 12 New Categories Added; Is Your Startup Eligible?",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOTVwU2FtbF9yZnVGNndNX2RpcjFVVnZDU3BQUHhaMFdyT1Q4V09lbk9lOWNiTjhhZG9ldWtrcDFod0tiRkRXZV9POTJubEtuZXhjSWptYk82ZVJQVzB6Z3p5RlFiVTVCbUpETFR3bDgxbzEzOXNtYjl6OXVoWi1wQUJR?oc=5",
+      "source": "DPIIT National Startup Awards",
+      "publisher": "Sahyadri Startups",
+      "region": "india",
+      "sectors": [],
+      "kind": "grant"
+    },
+    {
       "id": "4dda32f7da2a",
       "date": "2026-11-26",
       "published": "2026-11-26T13:54:51+00:00",
