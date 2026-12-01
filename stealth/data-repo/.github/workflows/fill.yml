@@ -47,6 +47,7 @@ jobs:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           FIRECRAWL_KEY: ${{ secrets.FIRECRAWL_KEY }}
+          FIRECRAWL_KEY2: ${{ secrets.FIRECRAWL_KEY2 }}
           PROBE: ${{ github.event_name == 'workflow_dispatch' && inputs.probe || '' }}
           COUNT: ${{ github.event_name == 'workflow_dispatch' && inputs.count || '' }}
         run: |

@@ -203,7 +203,7 @@ class RunTests(unittest.TestCase):
                         apify=lambda cfg, urls, token: (items_for(urls), True))
             prof = self.profiles(tmp)
             self.assertEqual(prof["4"]["source"], "apify")
-            self.assertIn("credits used up", self.state(tmp)["runs"][0]["note"])
+            self.assertIn("no Firecrawl credits left", self.state(tmp)["runs"][0]["note"])
 
     def test_firecrawl_402_changes_nothing(self):
         with tempfile.TemporaryDirectory() as d:
