@@ -2,6 +2,83 @@
   "schema": 1,
   "deals": [
     {
+      "id": "furrmate-2026-11-30",
+      "date": "2026-11-30",
+      "startup": "FURRMATE",
+      "website": "",
+      "sector": "Consumer",
+      "industry": "Plant-based pet nutrition",
+      "stage": "Pre-seed",
+      "amount": "Rs 1 crore",
+      "amount_inr_cr": 1.0,
+      "investors": [],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "ET Retail",
+      "source_url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOX0otREtmMV9xU245ODJLakhFRFF0c19NQUdhS3ZZbjg0emU3a1J5YkJacGlIci1yazloODdMZk5VbW1IcjhVeUxHUW1TVy12akhqaDJxTlNUZTJEOWFWUjg2eVZUcWFNVEhhb0dJYVY3ME5oaGhhSmZOWlpJSjk2blo0aFp5TkJvZG1IbE1FbjEwMUlURU9VVDdLUmx2aFNUbmZ4R2Z3dm9vcHRiZGY1azhlcVcwcm5ETldMMnlKRG9SWmFOb1IyRzBYYXF3bjZ3QUVIdTczLXNicDR6S0J1WWRIZlA4SDlkUDhzVkNMNXFpbF92RzA4RVlQYS1wd1lqaHVjN3ZaVVdlTkJ3MUs5QUxTa3U2SWkxZDFndFBB0gGjAkFVX3lxTE1oaUlwaWNqUUxsOGZJMVJMb08yc3I2NUNvYzFXM0NSWVhLRF85YmlsY3QwWFVwWU5WM19IZV9GVk81RDFmTm94RE9Hcms0Yms4d1pHYmV2dU42SG04ZU9NbkRiWExWQTNDa0dXOUk1UHNZRlBueG45X0dtS1djbjl4eGxTNGVhdVhkaUpOUnN2dmo1MzRTbzNuY0dGS1Q3d2RtNnJGREFMT0NNajZSSlR6TnUyUEp2VXlsaG9zeUlQdlFGTi0zZkFTV1czZnljRmdWLXlHTXBmSkdBOUxYWU1hNTZ2Z0NuUDNiRDl1MnpIaGJIOC1BejVXYzVsMERfSjBJUEtIV2VnU3JpU2llN1BSbzc2M0ZQaDlTUE8wZThpWWdTaw?oc=5",
+      "sources": [
+        {
+          "name": "ET Retail",
+          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOX0otREtmMV9xU245ODJLakhFRFF0c19NQUdhS3ZZbjg0emU3a1J5YkJacGlIci1yazloODdMZk5VbW1IcjhVeUxHUW1TVy12akhqaDJxTlNUZTJEOWFWUjg2eVZUcWFNVEhhb0dJYVY3ME5oaGhhSmZOWlpJSjk2blo0aFp5TkJvZG1IbE1FbjEwMUlURU9VVDdLUmx2aFNUbmZ4R2Z3dm9vcHRiZGY1azhlcVcwcm5ETldMMnlKRG9SWmFOb1IyRzBYYXF3bjZ3QUVIdTczLXNicDR6S0J1WWRIZlA4SDlkUDhzVkNMNXFpbF92RzA4RVlQYS1wd1lqaHVjN3ZaVVdlTkJ3MUs5QUxTa3U2SWkxZDFndFBB0gGjAkFVX3lxTE1oaUlwaWNqUUxsOGZJMVJMb08yc3I2NUNvYzFXM0NSWVhLRF85YmlsY3QwWFVwWU5WM19IZV9GVk81RDFmTm94RE9Hcms0Yms4d1pHYmV2dU42SG04ZU9NbkRiWExWQTNDa0dXOUk1UHNZRlBueG45X0dtS1djbjl4eGxTNGVhdVhkaUpOUnN2dmo1MzRTbzNuY0dGS1Q3d2RtNnJGREFMT0NNajZSSlR6TnUyUEp2VXlsaG9zeUlQdlFGTi0zZkFTV1czZnljRmdWLXlHTXBmSkdBOUxYWU1hNTZ2Z0NuUDNiRDl1MnpIaGJIOC1BejVXYzVsMERfSjBJUEtIV2VnU3JpU2llN1BSbzc2M0ZQaDlTUE8wZThpWWdTaw?oc=5"
+        },
+        {
+          "name": "Indian Retailer",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa1hYc04zVzVJOUhXVlF2Z1NraXowVW5JU1pGMTNuZnJhd2h4UDR5cDA1d1VNOUdsa3pFS2dsSXE1a1JGWnNobldzVFhlcVI1VGMzUEU1MldocUs1b3p4RUFqb011dk1MdHZNdnQ3TkxodGZtVVN4TFQ5Y3NNS2NUV0hQZDhLNjktbk9UQW1TdzlxanF0Vm5DdEw1dWY4SFhaeDRadWFRM1BSd2k0NDZEWWllbC0xQUpzT1E?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-01"
+    },
+    {
+      "id": "astrobase-2026-11-30",
+      "date": "2026-11-30",
+      "startup": "Astrobase",
+      "website": "",
+      "sector": "Deeptech",
+      "industry": "Reusable rockets for orbital launch",
+      "stage": "Series A",
+      "amount": "$75 million",
+      "amount_inr_cr": 660.0,
+      "investors": [
+        "Peak XV",
+        "Abu Dhabi Investment Authority"
+      ],
+      "lead_investor": "Peak XV",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Ventureburn",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wQTN1VG56Q2pDVGxQenlOV2tRN3ZjZEtSUXpfc3NsV1ZBUVVRUTVhOW9pblQtQUtObmVZaHNuR3R4RWxqZ2xjZGcyNlFMYlR3bFZxZkdxMFpabk5JdV9QalNaOVJ6Vjc1bmpwYnFMQdIBb0FVX3lxTE4wQTN1VG56Q2pDVGxQenlOV2tRN3ZjZEtSUXpfc3NsV1ZBUVVRUTVhOW9pblQtQUtObmVZaHNuR3R4RWxqZ2xjZGcyNlFMYlR3bFZxZkdxMFpabk5JdV9QalNaOVJ6Vjc1bmpwYnFMQQ?oc=5",
+      "sources": [
+        {
+          "name": "Ventureburn",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wQTN1VG56Q2pDVGxQenlOV2tRN3ZjZEtSUXpfc3NsV1ZBUVVRUTVhOW9pblQtQUtObmVZaHNuR3R4RWxqZ2xjZGcyNlFMYlR3bFZxZkdxMFpabk5JdV9QalNaOVJ6Vjc1bmpwYnFMQdIBb0FVX3lxTE4wQTN1VG56Q2pDVGxQenlOV2tRN3ZjZEtSUXpfc3NsV1ZBUVVRUTVhOW9pblQtQUtObmVZaHNuR3R4RWxqZ2xjZGcyNlFMYlR3bFZxZkdxMFpabk5JdV9QalNaOVJ6Vjc1bmpwYnFMQQ?oc=5"
+        },
+        {
+          "name": "NEWS.am TECH",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1MLXh6cGRJd1dFZ0pzWFljSWF2SFk5dGxuMlhPU0E2UWMxN1kwamsyTl9wUTBuRFdIdVNNTk9USDhDaGZhMl9lUQ?oc=5"
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UNkxNUC1WMGk3ZGdFUEhvaEY3c2NvdEVydVk1MzRwdXQ0VUthaXE5cE1jTHpzQkY4RDUtZWdsa3BpWTZmdG1pdUdYV1F4dnpLNWtTTk9PcGVQaEMyTHE1eHJkc3hfaEFPNUNjSm9aVUFDNXZRQnc?oc=5"
+        },
+        {
+          "name": "ET Entrepreneur",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZHB4dks1ZU5jOGNEdDlOQUhpa3dxblc0Y0JKRDZLRlZlVm91cl9XNnpkdnZObEZuYTNDTmhPTGhLTEVkdU5XQTB5YkRaZ3hYWXpaU25jNF8wT2p4YkdVZm10dHdFU01EX3gyNkk5NU9Jc2RNd3Q0cjQ2cDJuT0NvRzEzYmtFVFZDNzFpODZ4eDhhSHdXUzhseFI5QW8xRndjN0liVWk4UVd1QXFZalY1NllydDZ3eTB5R0pKZ0VGVzJyQVlUbm01UElzSdIBywFBVV95cUxNZHB4dks1ZU5jOGNEdDlOQUhpa3dxblc0Y0JKRDZLRlZlVm91cl9XNnpkdnZObEZuYTNDTmhPTGhLTEVkdU5XQTB5YkRaZ3hYWXpaU25jNF8wT2p4YkdVZm10dHdFU01EX3gyNkk5NU9Jc2RNd3Q0cjQ2cDJuT0NvRzEzYmtFVFZDNzFpODZ4eDhhSHdXUzhseFI5QW8xRndjN0liVWk4UVd1QXFZalY1NllydDZ3eTB5R0pKZ0VGVzJyQVlUbm01UElzSQ?oc=5"
+        },
+        {
+          "name": "https://ascendants.in/",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMGxLTDZTelFWWXBjeVFQamhiN01tOWF5WXpvZDhCd0c4NFd2X2tEM29ZeDJ5T0hsb2JDa0M3M05KeWlBX19oaE52Y2VuMUt4el9HS3JfZ2VHc0JzYXJ1clktR0xOaU1ldkd0VlZhRDE1djFoSDAtMlRUQ2RZX0RRUzZVZDJKRWhCOFpsaDBpcVFLTUFDV3ZTUlVNbW41Nms?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-01"
+    },
+    {
       "id": "astrobase-space-2026-11-30",
       "date": "2026-11-30",
       "startup": "Astrobase Space Technologies",
@@ -81,6 +158,18 @@
         {
           "name": "YourStory.com",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPenZqRWxLLU54d19uS2g1ZGx1Sngxb2tOWDhzZVBBdFBTZXNGYlIxdEFwWHd2RTh5UWkybHNMV19oZ01EX1JkLW1WRy1ieXJuOS1aWkdWeTUtUDNUVmpXc3BzNVcxVFZhN1Z6RUxmTkdnY01lN3hXV015S0hfYTJ1NmZMUEZwbGJQa1ppc1FLc3JXQ1lSd1ctSGUwQQ?oc=5"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/ripik-ai-raises-14-mn-to-bring-ai-intelligence-to-factory-floors/"
+        },
+        {
+          "name": "ET Entrepreneur",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcGlENTdaUEtWOE4zRnhvNy12WEhTRjFyeUFDeGNsc3g4V09jbzNZcTlrM1FlVFMyRlNjV3dFVktKbXZpQ1V1eXZueFVwZ3NHeWp2WUJ3X19LNkdrcUxlTkRYSFdiaV95TUJWb0psckU2LUpvOFRPS0FZb1diUGhBcUlKYm11cWVHMWFsS2R2TnN1aXZSNnRkY1VNWTJxaXJ3MVNsUDUxYVVZc0NsdHBWc1V1V0Jma0ZCLUloeEVBZ0tLRzNSM1MyZGJ1TdIB0AFBVV95cUxNeGZTeW1VTm5rekE4ZkJDbi1fMFoxajNRTzNJOHc0QlJBaUxBQkRpTUhReXA0SXdNVFQ2QlhISy1xTGxLdHJ0UzZpN0VGekE0ODh5RHNIR1NtSi05RUhUTXFIOVVXeU1fXzhKWEtKdkw1UU9SSEhxNzJRT0xDNlc3ZUUtbTBzcFpaRGxEWHB3Y2tVLU9VUkFhZ0NUWHZIUExDN0xSZlpja3R0ZUZPbTMzVkU1NFNoanVSRFUzaGhhZXRVQ0JaSXltRzlxVGs0TF81?oc=5"
+        },
+        {
+          "name": "https://ascendants.in/",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX0VHMmh0NzhyYjBSTkUzaFRWWVM4OTRJOGtteTlXd0ZuMkxEenBvNUFidC04TGU4emN3TFFaUmoyRmRTbkNhbXBjOG1JTTlieW5LNmNRQTFqRF9pRDZURlgwTFR0b1EzQTFBQWV6SDZTazVMclRKZThlUVVIaXZyd1FnSzREelEza3RHalA3aXBabTBoRFVKZjNSSWtjZ1BO?oc=5"
         }
       ],
       "check": false,
@@ -362,6 +451,14 @@
         {
           "name": "Digg",
           "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1mNVlYQkVYWVhkUW9tdHhSSE1rdk1BLUlrUUpPTkVTdExfNTQ2eDM0cFBQYkhmZ1BSSmUwRzNPZkcteTRD?oc=5"
+        },
+        {
+          "name": "FinTech Futures",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZzJrcVg2RmNYc3o3MWowZG1UN25rMUM2ZVk0MXpJc3BMREFscUJmTkZ1RGpldFVuelFjS2RDODlyVVJYdElNSFpJN2Jia2ZIUVNXN3gwUjZTMzc4OTd0WFZMUUF0aFNwMUxhenhaNUd4bkVWNWZBcXY4Ynl0NTFwZ0d3aWViUFhIVXFXUXN1OA?oc=5"
+        },
+        {
+          "name": "FinTech Global",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVFlHc3VETGd3bVN0Z1FDSndKeW44RUctZ2FNWmJpanIyTU1FTDJBWGM2M1lOVkdZNDFTRDRjSlJfN3pzVVNybXhaQmJITVhaSVpaeDlZYlJpLWpEYzQyOUVFWUphOENLNnAwNG8tdkc0dkFqVjdrU2RQX3dRbnNxdjNhQWRqWmMzOVlBaFhkd0Y?oc=5"
         }
       ],
       "check": false,

@@ -1,6 +1,21 @@
 {
   "runs": [
     {
+      "started": "2026-12-01T09:05:57+05:30",
+      "date": "2026-12-01",
+      "ai": true,
+      "items_seen": 761,
+      "items_new": 373,
+      "deals_added": 2,
+      "news_added": 71,
+      "signals_added": 2,
+      "ai_calls": 1,
+      "model": "gemini-3.6-flash",
+      "pending_left": 0,
+      "errors": [],
+      "finished": "2026-12-01T09:10:23+05:30"
+    },
+    {
       "started": "2026-11-30T14:32:26+05:30",
       "date": "2026-11-30",
       "ai": true,
@@ -140,562 +155,562 @@
     "Inc42": {
       "kind": "feed",
       "ok": true,
-      "items": 8,
+      "items": 17,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Inc42 Funding Galore": {
       "kind": "feed",
       "ok": true,
       "items": 0,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Entrackr": {
       "kind": "feed",
       "ok": true,
-      "items": 6,
+      "items": 7,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "YourStory": {
       "kind": "feed",
       "ok": true,
-      "items": 12,
+      "items": 16,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "ET Tech": {
       "kind": "feed",
       "ok": true,
-      "items": 8,
+      "items": 10,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "ET Industry": {
       "kind": "feed",
       "ok": true,
-      "items": 28,
+      "items": 20,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "ET Banking & Finance": {
       "kind": "feed",
       "ok": true,
       "items": 1,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "ET Economy": {
       "kind": "feed",
       "ok": true,
-      "items": 14,
+      "items": 12,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "ET Markets": {
       "kind": "feed",
       "ok": true,
-      "items": 32,
+      "items": 50,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Mint Companies": {
       "kind": "feed",
       "ok": true,
       "items": 35,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Mint Markets": {
       "kind": "feed",
       "ok": true,
       "items": 35,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Mint Industry": {
       "kind": "feed",
       "ok": true,
-      "items": 11,
+      "items": 18,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Mint Technology": {
       "kind": "feed",
       "ok": true,
-      "items": 6,
+      "items": 12,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "TechCrunch Funding": {
       "kind": "feed",
       "ok": true,
       "items": 0,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "TechCrunch Venture": {
       "kind": "feed",
       "ok": true,
       "items": 0,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "TechCrunch Startups": {
       "kind": "feed",
       "ok": true,
-      "items": 3,
+      "items": 6,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Crunchbase News": {
       "kind": "feed",
       "ok": true,
-      "items": 0,
+      "items": 1,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Sifted": {
       "kind": "feed",
       "ok": true,
-      "items": 1,
+      "items": 3,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Axios": {
       "kind": "feed",
       "ok": true,
       "items": 0,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Product Hunt": {
       "kind": "feed",
       "ok": true,
-      "items": 12,
+      "items": 11,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Entrackr weekly funding report": {
       "kind": "search",
       "ok": true,
-      "items": 4,
+      "items": 5,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Axios Pro Rata": {
       "kind": "search",
       "ok": true,
-      "items": 0,
+      "items": 2,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "StrictlyVC": {
       "kind": "search",
       "ok": true,
       "items": 4,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Seed rounds India": {
       "kind": "search",
       "ok": true,
-      "items": 11,
+      "items": 25,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Pre-seed rounds India": {
       "kind": "search",
       "ok": true,
-      "items": 6,
+      "items": 12,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Series A India": {
       "kind": "search",
       "ok": true,
-      "items": 12,
+      "items": 20,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "IIT Madras Incubation Cell": {
       "kind": "search",
       "ok": true,
-      "items": 6,
+      "items": 4,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "SINE IIT Bombay": {
       "kind": "search",
       "ok": true,
       "items": 0,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "FITT IIT Delhi": {
       "kind": "search",
       "ok": true,
-      "items": 4,
+      "items": 1,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "SIIC IIT Kanpur": {
       "kind": "search",
       "ok": true,
       "items": 2,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "IIT Kharagpur STEP": {
       "kind": "search",
       "ok": true,
-      "items": 1,
+      "items": 0,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "IIT Hyderabad i-TIC": {
       "kind": "search",
       "ok": true,
-      "items": 1,
+      "items": 2,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "IIT Roorkee TIDES": {
       "kind": "search",
       "ok": true,
       "items": 0,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "IIT Guwahati TIC": {
       "kind": "search",
       "ok": true,
       "items": 0,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "CIIE.CO IIM Ahmedabad": {
       "kind": "search",
       "ok": true,
       "items": 0,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "NSRCEL IIM Bangalore": {
       "kind": "search",
       "ok": true,
-      "items": 2,
+      "items": 1,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "IIM Calcutta Innovation Park": {
       "kind": "search",
       "ok": true,
       "items": 2,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "IIM Lucknow EIC": {
       "kind": "search",
       "ok": true,
-      "items": 3,
+      "items": 0,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "IIM Kozhikode LIVE": {
       "kind": "search",
       "ok": true,
       "items": 1,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "IISc FSID / SID": {
       "kind": "search",
       "ok": true,
       "items": 0,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "C-CAMP": {
       "kind": "search",
       "ok": true,
       "items": 0,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "T-Hub": {
       "kind": "search",
       "ok": true,
-      "items": 6,
+      "items": 5,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Venture Center Pune": {
       "kind": "search",
       "ok": true,
       "items": 0,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "IIIT Hyderabad CIE": {
       "kind": "search",
       "ok": true,
       "items": 0,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "BITS Pilani PIEDS": {
       "kind": "search",
       "ok": true,
       "items": 0,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "KIIT TBI": {
       "kind": "search",
       "ok": true,
       "items": 0,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Atal Incubation Centres": {
       "kind": "search",
       "ok": true,
-      "items": 3,
+      "items": 2,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "NASSCOM 10,000 Startups": {
       "kind": "search",
       "ok": true,
       "items": 0,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "iDEX winners": {
       "kind": "search",
       "ok": true,
-      "items": 1,
+      "items": 0,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "BIRAC BIG": {
       "kind": "search",
       "ok": true,
       "items": 0,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "DPIIT National Startup Awards": {
       "kind": "search",
       "ok": true,
-      "items": 3,
+      "items": 1,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "RDI Fund": {
       "kind": "search",
       "ok": true,
-      "items": 7,
+      "items": 8,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "MeitY SAMRIDH": {
       "kind": "search",
       "ok": true,
       "items": 0,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "DST NIDHI": {
       "kind": "search",
       "ok": true,
-      "items": 1,
+      "items": 0,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Y Combinator India": {
       "kind": "search",
       "ok": true,
-      "items": 7,
+      "items": 10,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Antler India": {
       "kind": "search",
       "ok": true,
-      "items": 9,
+      "items": 8,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Peak XV Surge": {
       "kind": "search",
       "ok": true,
       "items": 7,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "100X.VC": {
       "kind": "search",
       "ok": true,
       "items": 1,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Google for Startups Accelerator India": {
       "kind": "search",
       "ok": true,
-      "items": 8,
+      "items": 5,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Axilor": {
       "kind": "search",
       "ok": true,
       "items": 0,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Upekkha": {
       "kind": "search",
       "ok": true,
       "items": 0,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Demo days India": {
       "kind": "search",
       "ok": true,
-      "items": 9,
+      "items": 10,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Financial inclusion": {
       "kind": "search",
       "ok": true,
-      "items": 19,
+      "items": 23,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "MSME credit": {
       "kind": "search",
       "ok": true,
-      "items": 31,
+      "items": 22,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Affordable housing finance": {
       "kind": "search",
       "ok": true,
-      "items": 6,
+      "items": 9,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "E-pharmacy and diagnostics": {
       "kind": "search",
       "ok": true,
-      "items": 40,
+      "items": 27,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Waste and recycling": {
       "kind": "search",
       "ok": true,
-      "items": 40,
+      "items": 24,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Circular economy": {
       "kind": "search",
       "ok": true,
-      "items": 40,
+      "items": 24,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Agritech": {
       "kind": "search",
       "ok": true,
-      "items": 4,
+      "items": 10,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Dairy": {
       "kind": "search",
       "ok": true,
-      "items": 40,
+      "items": 29,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Edtech": {
       "kind": "search",
       "ok": true,
-      "items": 20,
+      "items": 25,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "D2C brands": {
       "kind": "search",
       "ok": true,
-      "items": 13,
+      "items": 17,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "MSME SaaS": {
       "kind": "search",
       "ok": true,
-      "items": 3,
+      "items": 1,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Manufacturing": {
       "kind": "search",
       "ok": true,
-      "items": 29,
+      "items": 33,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Deeptech India": {
       "kind": "search",
       "ok": true,
-      "items": 25,
+      "items": 20,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Spacetech India": {
       "kind": "search",
       "ok": true,
-      "items": 6,
+      "items": 24,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Semiconductor startups India": {
       "kind": "search",
       "ok": true,
-      "items": 29,
+      "items": 21,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Robotics and drones India": {
       "kind": "search",
       "ok": true,
-      "items": 40,
+      "items": 20,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Biotech and medtech India": {
       "kind": "search",
       "ok": true,
-      "items": 23,
+      "items": 25,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     },
     "Climate hardware India": {
       "kind": "search",
       "ok": true,
-      "items": 17,
+      "items": 15,
       "error": "",
-      "at": "2026-11-30T09:02:26+00:00"
+      "at": "2026-12-01T03:35:57+00:00"
     }
   },
   "pending": []
