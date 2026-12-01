@@ -600,6 +600,12 @@ FC_DEFAULT = {
 }
 
 
+def fc_keys() -> list[tuple[str, str]]:
+    """[(name, key)] from FIRECRAWL_KEY, FIRECRAWL_KEY2, ... — newest (highest number) first."""
+    found = [(k, v.strip()) for k, v in os.environ.items() if re.fullmatch(r"FIRECRAWL_KEY\d*", k) and v.strip()]
+    return sorted(found, key=lambda kv: -int(kv[0][13:] or 1))
+
+
 def fc_cfg(cfg: dict) -> dict:
     return {**FC_DEFAULT, **(cfg.get("firecrawl") or {})}
 
@@ -666,29 +672,36 @@ def fc_parse(raw, url: str) -> dict:
 def firecrawl_source(data: Path, cfg: dict, state: dict, today: str, count: int):
     """Look up rows with Firecrawl, up to per_day a day. Returns (outcome, note, errors, filled)."""
     fc = fc_cfg(cfg)
-    key = os.environ.get("FIRECRAWL_KEY", "").strip()
-    if not key:
+    keys = fc_keys()
+    if not keys:
         return "unavailable", "Not run: add the FIRECRAWL_KEY secret to the data repo.", [], 0
     fs = state.setdefault("firecrawl", {})
     if fs.get("today") != today:
         fs.update(today=today, done_today=0)
     blocked = fs.get("blocked") or {}
-    if blocked.get("until") in (today, today[:7]):
+    if blocked.get("until") in (today, today[:7]) and blocked.get("keys") == len(keys):
         when = "next month" if blocked["until"] == today[:7] else "tomorrow"
         return "unavailable", f"Paused until {when}: {blocked.get('message', '')[:200]}", [], 0
-    fs.pop("blocked", None)
-    try:
-        credits = fc_credits(fc, key)
-    except StopRun as exc:
-        fs["blocked"] = {"until": today, "message": str(exc)[:300]}
-        return "unavailable", "Stopped: " + str(exc)[:200], [str(exc)], 0
-    fs["credits_left"] = credits
+    fs.pop("blocked", None)  # a new key was added, or the pause is over
+    # Several Firecrawl accounts can be used (FIRECRAWL_KEY, FIRECRAWL_KEY2, ...): keep those with credits left.
+    usable, credits_by_key, bad = [], {}, []
+    for name, key in keys:
+        try:
+            credits = fc_credits(fc, key)
+        except StopRun as exc:
+            bad.append(f"{name}: {str(exc)[:150]}")
+            continue
+        credits_by_key[name] = credits
+        if credits is None or credits > fc["keep_credits"]:
+            usable.append((name, key, credits))
+    fs["credits_left"] = credits_by_key
+    if not usable:
+        msg = "; ".join(bad) or f"no Firecrawl credits left ({credits_by_key})"
+        fs["blocked"] = {"until": today[:7] if not bad else today, "message": msg[:300], "keys": len(keys)}
+        return "unavailable", f"Firecrawl not usable: {msg[:200]}", bad, 0
     room = int(fc["per_day"]) - fs.get("done_today", 0)
-    if credits is not None:
-        room = min(room, int((credits - fc["keep_credits"]) // max(1, fc["credits_per_profile"])))
-        if room <= 0 and fs.get("done_today", 0) < int(fc["per_day"]):
-            fs["blocked"] = {"until": today[:7], "message": f"only {credits} Firecrawl credits left"}
-            return "unavailable", f"Firecrawl credits used up ({credits} left).", [], 0
+    if all(c is not None for _, _, c in usable):
+        room = min(room, sum(int((c - fc["keep_credits"]) // max(1, fc["credits_per_profile"])) for _, _, c in usable))
     if room <= 0:
         return "done", f"Daily limit reached ({fc['per_day']}).", [], 0
     if count > 0:
@@ -702,7 +715,15 @@ def firecrawl_source(data: Path, cfg: dict, state: dict, today: str, count: int)
         items, stop = [], None
         for _, _, url in part:
             try:
-                items.append(fc_lookup(fc, url, key))
+                while True:
+                    try:
+                        items.append(fc_lookup(fc, url, usable[0][1]))
+                        break
+                    except StopRun as exc:  # this account is out of credit (or its key is bad): next account
+                        log(f"  {usable[0][0]} stopped: {str(exc)[:120]}")
+                        usable.pop(0)
+                        if not usable:
+                            raise
             except StopRun as exc:
                 stop = str(exc)
                 break
@@ -725,7 +746,7 @@ def firecrawl_source(data: Path, cfg: dict, state: dict, today: str, count: int)
         if stop is not None:
             if stop:
                 errors.append(stop)
-                fs["blocked"] = {"until": today[:7], "message": stop[:300]}
+                fs["blocked"] = {"until": today[:7], "message": stop[:300], "keys": len(keys)}
             break
     if errors and not looked_total:
         return "unavailable", "Stopped: " + errors[0][:200], errors, 0
@@ -735,10 +756,14 @@ def firecrawl_source(data: Path, cfg: dict, state: dict, today: str, count: int)
 def probe_firecrawl(cfg: dict, url: str) -> int:
     """Test one lookup and print the SHAPE of the answer (keys and types, no values) and credits."""
     fc = fc_cfg(cfg)
-    key = os.environ.get("FIRECRAWL_KEY", "").strip()
-    if not key:
+    keys = fc_keys()
+    if not keys:
         log("FIRECRAWL_KEY is not set.")
         return 1
+    for name, k in keys:
+        log(f"{name}: credits {fc_credits(fc, k)}")
+    name, key = keys[0]
+    log(f"testing with {name}")
 
     def shape(v, depth=0):
         if depth > 4:
