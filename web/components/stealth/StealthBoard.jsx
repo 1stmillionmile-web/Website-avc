@@ -618,15 +618,17 @@ export default function StealthBoard() {
   }, [sheet, shown.length]);
 
   // ---- actions
-  async function remove() {
-    const meta = info.sheets.find((s) => s.id === sheet.id);
-    if (!window.confirm(`Delete "${meta?.name}"?\n\nIts LinkedIn data and Yes/No marks are removed for good. Download it first if you need it.`)) return;
+  async function remove(id = sheet?.id) {
+    const meta = info.sheets.find((s) => s.id === id);
+    if (!meta) return;
+    if (!window.confirm(`Delete "${meta.name}"?\n\nIts LinkedIn data, Yes/No marks and remarks are removed for good. Download it first if you need it.`)) return;
     try {
-      clearTimeout(timer.current[sheet.id]);
-      delete pending.current[sheet.id];
-      store.set(`stealth-pending-${sheet.id}`, null);
-      await api(passcode, `/${sheet.id}`, { method: "DELETE" });
-      setSheet(null); setPickId(null);
+      clearTimeout(timer.current[id]);
+      delete pending.current[id];
+      store.set(`stealth-pending-${id}`, null);
+      store.set(`stealth-pending2-${id}`, null);
+      await api(passcode, `/${id}`, { method: "DELETE" });
+      if (id === pickId) { setSheet(null); setPickId(null); }
       await loadInfo();
     } catch (ex) { fail(ex); }
   }
@@ -684,9 +686,12 @@ export default function StealthBoard() {
       <div className="sf-bar">
         <div className="ai-pills" style={{ margin: 0 }}>
           {info.sheets.map((s) => (
-            <button key={s.id} className={s.id === pickId ? "on" : ""} onClick={() => setPickId(s.id)} title={`${s.file_name} · uploaded ${time(s.uploaded_at)}`}>
-              {s.name}
-            </button>
+            <span key={s.id} className={`sf-sheet${s.id === pickId ? " on" : ""}`}>
+              <button className="sf-sheet-name" onClick={() => setPickId(s.id)} title={`${s.file_name} · uploaded ${time(s.uploaded_at)}`}>
+                {s.name}
+              </button>
+              <button className="sf-sheet-x" onClick={() => remove(s.id)} title={`Delete "${s.name}"`} aria-label={`Delete sheet ${s.name}`}>×</button>
+            </span>
           ))}
           <button onClick={() => setUploading(true)} disabled={full} title={full ? "Two sheets already: delete one to upload another" : ""}>+ Upload sheet</button>
         </div>
@@ -726,7 +731,7 @@ export default function StealthBoard() {
               <button className="primary" onClick={download} disabled={!(downloads.find((d) => d.key === dlKey) || downloads[0])?.n}>Download Excel</button>
             </span>
           )}
-          {sheet && <button className="sf-danger" onClick={remove}>Delete sheet</button>}
+          {sheet && <button className="sf-danger" onClick={() => remove(sheet.id)}>Delete sheet</button>}
         </span>
         {st.last_error && st.last_error.at === lastRun?.at && <span className="bad">Problem: {st.last_error.message}</span>}
         {note && <span className="muted">{note}</span>}
