@@ -8,6 +8,8 @@ import zlib from "zlib";
 const REPO = process.env.STEALTH_REPO || "1stmillionmile-web/avc-stealth-data";
 const BRANCH = process.env.STEALTH_BRANCH || "main";
 const API = "https://api.github.com";
+// Copy-paste into Vercel often adds spaces, a newline or quotes around the token: drop them.
+const TOKEN = () => String(process.env.STEALTH_GITHUB_TOKEN || "").trim().replace(/^["']+|["']+$/g, "").trim();
 export const MAX_SHEETS = 2;
 export const SHEET_ID = /^\d{8}-\d{6}-[a-z0-9]{4}$/;
 
@@ -64,7 +66,7 @@ async function gh(path, { method = "GET", body, accept = "application/vnd.github
     method,
     cache: "no-store",
     headers: {
-      Authorization: `Bearer ${process.env.STEALTH_GITHUB_TOKEN}`,
+      Authorization: `Bearer ${TOKEN()}`,
       Accept: accept,
       "X-GitHub-Api-Version": "2022-11-28",
       "User-Agent": "startup-radar",
@@ -74,7 +76,7 @@ async function gh(path, { method = "GET", body, accept = "application/vnd.github
   });
   if (!res.ok) {
     const text = (await res.text()).slice(0, 300);
-    const hint = res.status === 401 ? " (token expired or wrong)" : res.status === 403 || res.status === 404 ? " (token can't reach the data repo)" : "";
+    const hint = res.status === 401 ? " (GitHub doesn't recognise STEALTH_GITHUB_TOKEN in Vercel: re-copy it, starting github_pat_, then redeploy)" : res.status === 403 || res.status === 404 ? " (token can't reach the data repo)" : "";
     throw new GitHubError(res.status, `GitHub ${res.status}${hint}: ${text}`);
   }
   return res;
