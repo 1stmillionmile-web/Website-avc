@@ -161,7 +161,7 @@ def educations(p: dict) -> list[dict]:
             school = school.get("name")
         degree = _get(e, "degree", "degreeName", "degree_name", "subtitle")
         field = _get(e, "fieldOfStudy", "field", "field_of_study")
-        year = _year(_get(e, "endDate", "ended_at", "ends_at", "end")) or _year(_get(e, "period", "dateRange", "caption"))
+        year = _year(_get(e, "endDate", "end_date", "ended_at", "ends_at", "end", "date_to", "graduation_year", "end_year")) or _year(_get(e, "period", "dateRange", "caption"))
         if not school:
             continue
         out.append({"school": str(school).strip(), "degree": str(degree or "").strip(),

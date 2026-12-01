@@ -152,6 +152,69 @@ class RunTests(unittest.TestCase):
             self.run_main(tmp, count=1)
             self.assertEqual(list(self.profiles(tmp)), ["4"])
 
+    def run_fc(self, tmp, answers, credits=900, apify=None):
+        """Firecrawl first, Apify second. answers: url-slug -> raw Firecrawl response (or an exception)."""
+        cfg = json.loads((tmp / "config.json").read_text())
+        cfg["providers"] = ["firecrawl", "apify"]
+        cfg.setdefault("firecrawl", {"per_day": 2})
+        (tmp / "config.json").write_text(json.dumps(cfg))
+        def fake(url, key, body=None, timeout=120):
+            if body is None:
+                return {"data": {"remainingCredits": credits}}
+            a = answers(body["alexandria"]["options"]["person_linkedin_url"])
+            if isinstance(a, Exception):
+                raise a
+            return a
+        apify = apify or (lambda *a: self.fail("Apify must not be used"))
+        with mock.patch.object(fill, "fc_request", side_effect=fake), \
+             mock.patch.object(fill, "run_actor", side_effect=apify), \
+             mock.patch.object(fill, "apify_cycle", return_value=CYCLE), \
+             mock.patch.dict("os.environ", {"APIFY_TOKEN": "x", "FIRECRAWL_KEY": "fc-x", "GEMINI_API_KEY": ""}), \
+             mock.patch.object(sys, "argv", ["fill.py", "--data", str(tmp)]):
+            fill.main()
+
+    FC_PERSON = {"success": True, "data": {"alexandria": [{"provider": "blitzapi", "data": {"found": True, "person": {
+        "full_name": "Asha Test", "headline": "Founder", "connection_count": 700,
+        "experiences": [{"company_name": "Stealth", "job_title": "Founder", "start_date": "2026-03-01", "is_current": True},
+                        {"company_name": "PwC", "job_title": "Manager", "start_date": "2018-01-01", "end_date": "2026-02-01"}],
+        "education": [{"school_name": "IIT Bombay", "degree_name": "B.Tech", "end_date": "2017-05-01"}]}}}]}}
+    FC_MISS = {"success": True, "data": {"alexandria": [{"provider": "blitzapi", "data": {"found": False}}]}}
+
+    def test_firecrawl_fills_with_daily_limit(self):
+        with tempfile.TemporaryDirectory() as d:
+            tmp = Path(d)
+            self.make_repo(tmp)
+            self.run_fc(tmp, lambda u: self.FC_PERSON if "asha-test" in u else self.FC_MISS)
+            prof = self.profiles(tmp)
+            self.assertEqual(sorted(prof), ["4", "5"])  # per_day 2: row 6 waits for tomorrow
+            p = prof["4"]
+            self.assertEqual((p["status"], p["source"], p["name"], p["connections"]), ("ok", "firecrawl", "Asha Test", 700))
+            self.assertEqual(p["experience"][1], "PwC (Manager, Jan 2018 - Feb 2026)")
+            self.assertEqual(p["education"], ["IIT Bombay - B.Tech (2017)"])
+            self.assertEqual(prof["5"]["status"], "not_found")
+            self.run_fc(tmp, lambda u: self.fail("daily limit reached"))
+            self.assertIn("firecrawl: Daily limit", self.state(tmp)["runs"][0]["note"])
+
+    def test_firecrawl_out_of_credits_falls_back_to_apify(self):
+        with tempfile.TemporaryDirectory() as d:
+            tmp = Path(d)
+            self.make_repo(tmp)
+            self.run_fc(tmp, lambda u: self.fail("no credits: must not call"), credits=0,
+                        apify=lambda cfg, urls, token: (items_for(urls), True))
+            prof = self.profiles(tmp)
+            self.assertEqual(prof["4"]["source"], "apify")
+            self.assertIn("credits used up", self.state(tmp)["runs"][0]["note"])
+
+    def test_firecrawl_402_changes_nothing(self):
+        with tempfile.TemporaryDirectory() as d:
+            tmp = Path(d)
+            self.make_repo(tmp)
+            def refuse(u):
+                return fill.StopRun('Firecrawl credits used up (HTTP 402). {"code":"insufficient_credits"}')
+            self.run_fc(tmp, refuse, apify=lambda cfg, urls, token: ([], True))  # apify also empty -> refusal
+            self.no_rows_changed(tmp)
+            self.assertEqual(self.state(tmp)["firecrawl"]["blocked"]["until"], self.state(tmp)["firecrawl"]["today"][:7])
+
     def no_rows_changed(self, tmp):
         self.assertFalse((tmp / "sheets" / "s1" / "profiles.json").exists())
         self.assertEqual([r for _, r, _ in fill.queue(tmp, fill.DEFAULT_CONFIG, "2099-01-01")], [4, 5, 6])
