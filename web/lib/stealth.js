@@ -13,10 +13,14 @@ const TOKEN = () => String(process.env.STEALTH_GITHUB_TOKEN || "").trim().replac
 export const MAX_SHEETS = 2;
 export const SHEET_ID = /^\d{8}-\d{6}-[a-z0-9]{4}$/;
 
+// TEMPORARY (testing, user's call on 01-12-2026): the passcode is switched off, so anyone with the
+// site link can see and change this tab. Set to true to bring the passcode back (STEALTH_PASSCODE).
+export const PASSCODE_ON = false;
+
 export function missingSetup() {
   const miss = [];
   if (!process.env.STEALTH_GITHUB_TOKEN) miss.push("STEALTH_GITHUB_TOKEN");
-  if (!process.env.STEALTH_PASSCODE) miss.push("STEALTH_PASSCODE");
+  if (PASSCODE_ON && !process.env.STEALTH_PASSCODE) miss.push("STEALTH_PASSCODE");
   return miss;
 }
 
@@ -26,6 +30,7 @@ const digest = (s) => crypto.createHash("sha256").update(String(s)).digest();
 export async function guard(req) {
   const miss = missingSetup();
   if (miss.length) return json({ error: `Not set up yet. Add ${miss.join(" and ")} in Vercel.`, setup: miss }, 503);
+  if (!PASSCODE_ON) return null;
   const given = req.headers.get("x-stealth-key") || "";
   if (!crypto.timingSafeEqual(digest(given), digest(process.env.STEALTH_PASSCODE))) {
     await new Promise((r) => setTimeout(r, 600)); // slow down guessing

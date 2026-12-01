@@ -77,7 +77,6 @@ function Setup({ missing }) {
       <b>One-time setup needed</b>
       <p>Add these in Vercel → Website-avc project → Settings → Environment Variables, then redeploy: <code>{missing.join(", ")}</code>.</p>
       <ol className="points">
-        <li><b>STEALTH_PASSCODE</b>: any long passcode you choose (anyone with it can see and change this tab).</li>
         <li><b>STEALTH_GITHUB_TOKEN</b>: GitHub → Settings → Developer settings → Fine-grained token → only the repo <i>avc-stealth-data</i> → Permissions: Contents <i>Read and write</i>, Actions <i>Read and write</i>.</li>
       </ol>
     </div>
@@ -300,7 +299,9 @@ export default function StealthBoard() {
   const timer = useRef({});
   const grid = useRef(null);
 
-  useEffect(() => { setPasscode(store.get(KEY_STORE) || ""); setPickId(store.get(PICK_STORE)); }, []);
+  // Passcode is off on the server for now (lib/stealth.js PASSCODE_ON); a stand-in value skips the gate.
+  // If the server asks for one again (401), the passcode box comes back by itself.
+  useEffect(() => { setPasscode(store.get(KEY_STORE) || "open"); setPickId(store.get(PICK_STORE)); }, []);
 
   const fail = useCallback((ex) => {
     if (ex.status === 401) { store.set(KEY_STORE, null); setPasscode(""); setGateError("Wrong passcode."); return; }
@@ -594,7 +595,7 @@ export default function StealthBoard() {
         <div className="row">
           <span className={`sf-save ${save}`}>{save === "saved" ? "All marks saved" : save === "saving" ? "Saving…" : "Not saved"}</span>
           {save === "error" && sheet && <button onClick={() => flush(sheet.id)}>Retry save</button>}
-          <button onClick={() => { store.set(KEY_STORE, null); setPasscode(""); setInfo(null); setSheet(null); }}>Lock</button>
+          {passcode !== "open" && <button onClick={() => { store.set(KEY_STORE, null); setPasscode(""); setInfo(null); setSheet(null); }}>Lock</button>}
         </div>
       </div>
       {full && !uploading && <p className="muted sf-small">Two sheets is the limit. To upload a third, download and delete one.</p>}
