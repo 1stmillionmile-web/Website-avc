@@ -1,7 +1,7 @@
 {
-  "_help": "per_month: most lookups per Apify usage month (199 keeps harvestapi inside its 200-profile free limit); a new batch starts when Apify's free credit renews. batch_size: profiles per Apify run. price_usd_per_profile: used to check credit left. max_charge_usd_per_profile: hard cap Apify enforces on each run. run_wait_minutes: longest wait for one run. actor/actor_input: the Apify actor; {urls} is replaced by the LinkedIn links. max_attempts: tries for a profile that failed for a temporary reason.",
+  "_help": "providers: sources in order; a source that is missing, paused or out of credit is skipped. firecrawl.per_day: Firecrawl lookups per day (1 credit each on this account; 1,000 free credits a month). Apify settings (per_month, batch_size = 10 for the free plan, actor...) apply when Apify is used. per_month: most lookups per Apify usage month (199 keeps harvestapi inside its 200-profile free limit); a new batch starts when Apify's free credit renews. batch_size: profiles per Apify run. price_usd_per_profile: used to check credit left. max_charge_usd_per_profile: hard cap Apify enforces on each run. run_wait_minutes: longest wait for one run. actor/actor_input: the Apify actor; {urls} is replaced by the LinkedIn links. max_attempts: tries for a profile that failed for a temporary reason.",
   "per_month": 199,
-  "batch_size": 25,
+  "batch_size": 10,
   "max_attempts": 2,
   "actor": "harvestapi/linkedin-profile-scraper",
   "actor_input": {
@@ -10,5 +10,17 @@
   },
   "price_usd_per_profile": 0.004,
   "max_charge_usd_per_profile": 0.006,
-  "run_wait_minutes": 12
+  "run_wait_minutes": 12,
+  "providers": [
+    "firecrawl",
+    "apify"
+  ],
+  "firecrawl": {
+    "per_day": 20,
+    "provider": "blitzapi",
+    "capability": "people/enrich",
+    "option": "person_linkedin_url",
+    "credits_per_profile": 1,
+    "keep_credits": 5
+  }
 }

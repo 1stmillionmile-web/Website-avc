@@ -14,6 +14,9 @@ on:
       count:
         description: "Look up at most this many now (0 = whatever is left of this month's batch)"
         default: "0"
+      probe:
+        description: "Test only: one Firecrawl lookup for this LinkedIn URL (prints the answer's shape, changes nothing)"
+        default: ""
 
 permissions:
   contents: write
@@ -43,8 +46,13 @@ jobs:
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FIRECRAWL_KEY: ${{ secrets.FIRECRAWL_KEY }}
+          PROBE: ${{ github.event_name == 'workflow_dispatch' && inputs.probe || '' }}
           COUNT: ${{ github.event_name == 'workflow_dispatch' && inputs.count || '' }}
         run: |
+          if [[ "$PROBE" =~ ^https://(www\.)?linkedin\.com/in/[A-Za-z0-9_%-]+/?$ ]]; then
+            python code/stealth/fill.py --data . --probe "$PROBE"; exit 0
+          fi
           if [[ "$COUNT" =~ ^[0-9]{1,2}$ && "$COUNT" -gt 0 ]]; then
             python code/stealth/fill.py --data . --count "$COUNT"
           else
