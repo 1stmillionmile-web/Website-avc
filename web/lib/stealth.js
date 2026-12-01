@@ -67,7 +67,7 @@ class GitHubError extends Error {
 }
 
 async function gh(path, { method = "GET", body, accept = "application/vnd.github+json" } = {}) {
-  const res = await fetch(`${API}/repos/${REPO}/${path}`, {
+  const res = await fetch(`${API}/repos/${REPO}${path ? `/${path}` : ""}`, {
     method,
     cache: "no-store",
     headers: {
@@ -87,8 +87,26 @@ async function gh(path, { method = "GET", body, accept = "application/vnd.github
   return res;
 }
 
+// GitHub answers 404 both for "no such file" and for "this token can't see the repo".
+// Check the repo once so a token without access shows an error instead of an empty tab.
+let repoOk = false;
+async function ensureRepo() {
+  if (repoOk) return;
+  try {
+    await gh("");
+    repoOk = true;
+  } catch (e) {
+    if (e.status === 404 || e.status === 403) {
+      const err = new GitHubError(e.status, `The GitHub token in Vercel (STEALTH_GITHUB_TOKEN) can't see the repo ${REPO}. Edit the token on GitHub: Repository access → add ${REPO.split("/")[1]}, Contents and Actions → Read and write.`);
+      throw err;
+    }
+    throw e;
+  }
+}
+
 // File text at a commit (or the branch), or null if it doesn't exist. Works up to 100 MB.
 async function readText(path, ref = BRANCH) {
+  await ensureRepo();
   try {
     const res = await gh(`contents/${encodeURI(path)}?ref=${encodeURIComponent(ref)}`, { accept: "application/vnd.github.raw+json" });
     return await res.text();
