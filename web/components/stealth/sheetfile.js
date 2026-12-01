@@ -232,26 +232,35 @@ export const ADDED = [
 ];
 
 /** Original columns (empty ones filled from LinkedIn), then the LinkedIn columns, status, and Yes/No. */
-export function buildDownload(sheet, statusOf, keep = () => true) {
+export function buildDownload(sheet, statusOf, keep = () => true, screen = {}) {
   const heads = sheet.headers;
   const fillers = heads.map((h) => FILL_INTO.find(([re]) => re.test(String(h).trim()))?.[1] || null);
   const decisionCol = heads.findIndex((h) => DECISION_COL.test(String(h).trim()));
+  const remarksCol = heads.findIndex((h) => /^remarks?$/i.test(String(h).trim()));
   const columns = [
     ...heads.map((h, i) => ({ title: h || `Column ${colLetter(i)}`, width: i === sheet.linkedin_col ? 36 : 22 })),
     ...ADDED.map(({ title, width }) => ({ title, width })),
     { title: "LinkedIn status", width: 22 },
     { title: "Looked up on", width: 14 },
     { title: "Asha Yes/No", width: 12 },
+    { title: "Yes/No by", width: 12 },
+    { title: "Priority for Asha", width: 12 },
+    { title: "Work experience (years)", width: 12 },
+    { title: "Remark", width: 40 },
+    { title: "Remark by", width: 12 },
   ];
   const links = {};
   const rows = sheet.rows.filter(keep).map((row, ri) => {
     const p = sheet.profiles[row.r];
     const ok = p?.status === "ok" ? { experience: [], education: [], hints: [], ...p } : null;
     const decision = sheet.decisions[row.r] || "";
+    const remark = sheet.remarks?.[row.r];
+    const yrs = screen.years ? screen.years(row) : null;
     const cells = heads.map((_, i) => {
       let v = row.cells[i] ?? "";
       if (ok && fillers[i] && !String(v).trim()) v = fillers[i](ok);
       if (i === decisionCol && decision) v = decision;
+      if (i === remarksCol && remark?.text && !String(v).trim()) v = `${remark.text} (${remark.by})`;
       return v;
     });
     const url = linkedinUrl(row.cells[sheet.linkedin_col]);
@@ -262,7 +271,12 @@ export function buildDownload(sheet, statusOf, keep = () => true) {
       statusOf(row, p),
       p?.filled_at ? p.filled_at.slice(0, 10).split("-").reverse().join("-") : "",
       decision === "Y" ? "Yes" : decision === "N" ? "No" : "",
+      decision ? sheet.decision_by?.[row.r] || "" : "",
+      screen.priority && screen.priority(row) ? "1" : "",
+      yrs && yrs.years != null ? String(Math.round(yrs.years * 10) / 10) + (yrs.approx ? " (approx.)" : "") : "",
+      remark?.text || "",
+      remark?.by || "",
     ];
   });
-  return { columns, rows, links, highlight: new Set([columns.length - 1]) };
+  return { columns, rows, links, highlight: new Set([columns.length - 6, columns.length - 4]) };
 }

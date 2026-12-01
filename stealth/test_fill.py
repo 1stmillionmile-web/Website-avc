@@ -52,6 +52,16 @@ class MapTests(unittest.TestCase):
         self.assertEqual(p["last_role"], "Co-Founder, Stealth Startup")
         self.assertEqual(p["hints"], [])
         self.assertEqual(p["about_short"], "I build tools for small factories.")
+        self.assertFalse(p["student"])
+        self.assertGreater(p["years_exp"], 8)  # first real job 2017 (the 2016-less intern row is ignored)
+
+    def test_years_skip_internships_and_spot_students(self):
+        exps = [{"company": "X", "title": "Software Intern", "start": "Jun 2010", "end": "", "duration": ""},
+                {"company": "Y", "title": "Engineer", "start": "Jan 2022", "end": "Present", "duration": ""}]
+        years, student = fill.work_years(exps, [{"school": "IIT", "degree": "", "field": "", "year": "2099"}])
+        self.assertTrue(student)
+        self.assertLess(years, 6)  # counted from 2022, not the 2010 internship
+        self.assertEqual(fill.work_years([], []), (None, False))
 
     def test_other_actor_and_hints(self):
         p = fill.map_profile(UP2DATA, "https://www.linkedin.com/in/ravi")

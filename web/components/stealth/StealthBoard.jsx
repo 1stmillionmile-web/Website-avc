@@ -5,8 +5,10 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   readXlsx, readCsv, guessLayout, xlsxBytes, buildDownload, gzipSync, gunzipSync, strToU8, strFromU8, linkedinUrl, colLetter,
 } from "./sheetfile";
+import { TEAM, priorityFor, yearsOf, highlightColumn, highlightOptions, tagsOf } from "./screening";
 
 const KEY_STORE = "stealth-passcode";
+const WHO_STORE = "stealth-who";
 const PICK_STORE = "stealth-sheet";
 const PAGE = 48;
 const MAX_UPLOAD = 4 * 1024 * 1024; // gzipped bytes; Vercel accepts 4.5 MB
@@ -231,7 +233,24 @@ function Upload({ passcode, perMonth, onDone, onCancel }) {
 
 // ---------------------------------------------------------------- one card
 
-function Card({ sheet, row, status, decision, active, onPick, onMark, extra }) {
+function Remark({ remark, onSave }) {
+  const [text, setText] = useState(remark?.text || "");
+  useEffect(() => setText(remark?.text || ""), [remark?.text]);
+  const commitIt = () => { if (text.trim() !== (remark?.text || "")) onSave(text.trim()); };
+  return (
+    <div className="sf-remark">
+      <input value={text} maxLength={200} placeholder="One-line remark… (R)" aria-label="Remark"
+        onChange={(e) => setText(e.target.value)} onBlur={commitIt}
+        onKeyDown={(e) => {
+          if (e.key === "Enter") e.currentTarget.blur();
+          if (e.key === "Escape") { setText(remark?.text || ""); setTimeout(() => e.target.blur()); }
+        }} />
+      {remark?.by && text === remark.text && <span className="sf-by">— {remark.by}</span>}
+    </div>
+  );
+}
+
+function Card({ sheet, row, status, decision, decisionBy, remark, years, priority, active, onPick, onMark, onRemark, extra }) {
   const p = sheet.profiles[row.r];
   const ok = status === "filled";
   const sheetName = sheet.name_col >= 0 ? row.cells[sheet.name_col] : "";
@@ -241,20 +260,27 @@ function Card({ sheet, row, status, decision, active, onPick, onMark, extra }) {
       data-r={row.r} onMouseDown={onPick} role="group" aria-label={`Row ${row.r}`}>
       <div className="sf-top">
         <span>Row {row.r}</span>
+        {priority && <span className="sf-prio">★ Priority</span>}
         {ok ? (p.hints || []).map((h) => <span key={h} className="sf-hint">{h}</span>) : <span className={`sf-state ${status}`}>{STATUS_TEXT[status]}</span>}
       </div>
-      <div className="sf-name">{(ok && p.name) || sheetName || "Name not given"}</div>
+      <div className="sf-namerow">
+        <div className="sf-name">{(ok && p.name) || sheetName || "Name not given"}</div>
+        {years.years != null && (
+          <span className="sf-years" title={years.approx ? "Rough figure from the roles shown" : "Years since first job (internships not counted)"}>
+            {years.approx ? "~" : ""}{years.years < 1 ? "<1" : Math.round(years.years)} yrs
+          </span>
+        )}
+      </div>
       {ok ? (
         <>
           {p.headline && <div className="sf-headline">{p.headline}</div>}
+          <div className="sf-lastrow"><span className="sf-label">Last role</span> <span className="sf-last">{p.last_role || "Not listed"}</span></div>
           {p.about_short && <div className="sf-about">{p.about_short}</div>}
           <div className="sf-rule" />
           <div className="sf-label">Experience{p.experience_count > 3 ? ` (last 3 of ${p.experience_count})` : ""}</div>
           {p.experience?.length ? <ul className="sf-list">{p.experience.map((x, i) => <li key={i}>{x}</li>)}</ul> : <div className="sf-none">None listed</div>}
           <div className="sf-label">Education</div>
           {p.education?.length ? <ul className="sf-list">{p.education.map((x, i) => <li key={i}>{x}</li>)}</ul> : <div className="sf-none">None listed</div>}
-          <div className="sf-label">Last role</div>
-          <div className="sf-last">{p.last_role || "Not listed"}</div>
         </>
       ) : (
         <>
@@ -267,6 +293,8 @@ function Card({ sheet, row, status, decision, active, onPick, onMark, extra }) {
         {ok && p.connections != null && <span>{p.connections >= 500 ? "500+" : p.connections} connections</span>}
         {ok && p.location && <span>{p.location}</span>}
       </div>
+      <Remark remark={remark} onSave={onRemark} />
+      {decisionBy && decision && <div className="sf-markby">{decision === "Y" ? "Yes" : "No"} by {decisionBy}</div>}
       <div className="sf-yn">
         <button tabIndex={-1} className={decision === "Y" ? "on-y" : ""} onMouseDown={(e) => e.preventDefault()} onClick={() => onMark(decision === "Y" ? "" : "Y")}>Yes</button>
         <button tabIndex={-1} className={decision === "N" ? "on-n" : ""} onMouseDown={(e) => e.preventDefault()} onClick={() => onMark(decision === "N" ? "" : "N")}>No</button>
@@ -295,9 +323,33 @@ export default function StealthBoard() {
   const [limit, setLimit] = useState(PAGE);
   const [save, setSave] = useState("saved"); // saved | saving | error
   const [note, setNote] = useState("");
+  const [who, setWho] = useState("");
+  const [needWho, setNeedWho] = useState(0);
+  const [prio, setPrio] = useState("any"); // any | yes | no
+  const [tags, setTags] = useState([]); // highlight tags, any of
   const pending = useRef({});
   const timer = useRef({});
   const grid = useRef(null);
+
+  useEffect(() => { const w = store.get(WHO_STORE); if (TEAM.includes(w)) setWho(w); }, []);
+  const chooseWho = (w) => { setWho(w); store.set(WHO_STORE, w || null); };
+
+  // Unsaved changes for a sheet (memory, else this browser's backup; the old marks-only backup is read once).
+  function pendingFor(id) {
+    if (!pending.current[id]) {
+      let saved = null;
+      try { saved = JSON.parse(store.get(`stealth-pending2-${id}`) || "null"); } catch {}
+      if (!saved) {
+        let old = {};
+        try { old = JSON.parse(store.get(`stealth-pending-${id}`) || "{}"); } catch {}
+        store.set(`stealth-pending-${id}`, null);
+        saved = { by: "", m: old, t: {} };
+      }
+      pending.current[id] = { by: saved.by || "", m: saved.m || {}, t: saved.t || {} };
+    }
+    return pending.current[id];
+  }
+  const hasPending = (p) => !!p && (Object.keys(p.m || {}).length > 0 || Object.keys(p.t || {}).length > 0);
 
   // Passcode is off on the server for now (lib/stealth.js PASSCODE_ON); a stand-in value skips the gate.
   // If the server asks for one again (401), the passcode box comes back by itself.
@@ -325,15 +377,13 @@ export default function StealthBoard() {
     if (!quiet) setLoading(true);
     try {
       const d = await api(passcode, `/${id}`);
-      let local = {};
-      try { local = JSON.parse(store.get(`stealth-pending-${id}`) || "{}"); } catch {}
-      const mine = { ...local, ...(pending.current[id] || {}) }; // marks not yet saved win over the server copy
-      pending.current[id] = mine;
-      const decisions = { ...d.decisions };
-      for (const [r, v] of Object.entries(mine)) { if (v) decisions[r] = v; else delete decisions[r]; }
-      setSheet({ ...d, decisions });
+      const mine = pendingFor(id); // marks/remarks not yet saved win over the server copy
+      const decisions = { ...d.decisions }, decision_by = { ...(d.decision_by || {}) }, remarks = { ...(d.remarks || {}) };
+      for (const [r, v] of Object.entries(mine.m)) { if (v) { decisions[r] = v; decision_by[r] = mine.by; } else { delete decisions[r]; delete decision_by[r]; } }
+      for (const [r, t] of Object.entries(mine.t)) { if (t) remarks[r] = { text: t, by: mine.by }; else delete remarks[r]; }
+      setSheet({ ...d, decisions, decision_by, remarks });
       if (!quiet) { setFrozen(decisions); setActive(0); setLimit(PAGE); }
-      if (Object.keys(mine).length) scheduleSave(id);
+      if (hasPending(mine)) scheduleSave(id);
     } catch (ex) { fail(ex); } finally { setLoading(false); }
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [passcode, fail]);
@@ -347,23 +397,29 @@ export default function StealthBoard() {
   }, [loadInfo, loadSheet, pickId]);
 
   // ---- saving Yes/No: batched, retried, backed up in this browser until saved
-  // pending.current = { [sheetId]: { [row]: "Y" | "N" | "" } }, one timer per sheet.
+  // pending.current = { [sheetId]: { by, m: { [row]: "Y"|"N"|"" }, t: { [row]: "remark"|"" } } }, one timer per sheet.
+  const keep = (id) => {
+    const mine = pending.current[id];
+    store.set(`stealth-pending2-${id}`, mine && hasPending(mine) ? JSON.stringify(mine) : null);
+  };
   const flush = useCallback(async (id) => {
     clearTimeout(timer.current[id]);
-    const changes = { ...(pending.current[id] || {}) };
-    if (!Object.keys(changes).length) { setSave("saved"); return; }
+    const mine = pendingFor(id);
+    if (!hasPending(mine)) { setSave("saved"); return; }
+    if (!mine.by) { setSave("error"); return; }
+    const sent = { m: { ...mine.m }, t: { ...mine.t } };
     setSave("saving");
     try {
-      await api(passcode, `/${id}/decisions`, { method: "POST", body: { changes } });
-      const left = pending.current[id] || {};
-      for (const [r, v] of Object.entries(changes)) if (left[r] === v) delete left[r];
-      store.set(`stealth-pending-${id}`, Object.keys(left).length ? JSON.stringify(left) : null);
-      if (Object.keys(left).length) scheduleSave(id);
+      await api(passcode, `/${id}/decisions`, { method: "POST", body: { by: mine.by, changes: sent.m, remarks: sent.t } });
+      for (const [r, v] of Object.entries(sent.m)) if (mine.m[r] === v) delete mine.m[r];
+      for (const [r, v] of Object.entries(sent.t)) if (mine.t[r] === v) delete mine.t[r];
+      keep(id);
+      if (hasPending(mine)) scheduleSave(id);
       else setSave("saved");
     } catch (ex) {
       setSave("error");
       if (ex.status === 401) fail(ex);
-      if (ex.status === 404) { delete pending.current[id]; store.set(`stealth-pending-${id}`, null); setSave("saved"); }
+      if (ex.status === 404) { delete pending.current[id]; keep(id); setSave("saved"); }
     }
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [passcode, fail]);
@@ -371,28 +427,41 @@ export default function StealthBoard() {
     clearTimeout(timer.current[id]);
     timer.current[id] = setTimeout(() => flush(id), 1500);
   }, [flush]);
-  const unsaved = () => Object.values(pending.current).some((m) => Object.keys(m || {}).length);
+  const unsaved = () => Object.values(pending.current).some((m) => hasPending(m));
   useEffect(() => {
     const warn = (e) => { if (unsaved()) { e.preventDefault(); e.returnValue = ""; } };
     window.addEventListener("beforeunload", warn);
     return () => window.removeEventListener("beforeunload", warn);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  const setDecision = useCallback((r, v) => {
+  // Marks and remarks need a name: without one, the red "who is working" bar flashes instead.
+  const record = useCallback((r, kind, v) => {
     if (!sheet) return;
+    if (!who) { setNeedWho(Date.now()); return; }
     const id = sheet.id;
     setSheet((s) => {
       if (s?.id !== id) return s;
-      const decisions = { ...s.decisions };
-      if (v) decisions[r] = v; else delete decisions[r];
-      return { ...s, decisions };
+      if (kind === "m") {
+        const decisions = { ...s.decisions }, decision_by = { ...s.decision_by };
+        if (v) { decisions[r] = v; decision_by[r] = who; } else { delete decisions[r]; delete decision_by[r]; }
+        return { ...s, decisions, decision_by };
+      }
+      const remarks = { ...s.remarks };
+      if (v) remarks[r] = { text: v, by: who }; else delete remarks[r];
+      return { ...s, remarks };
     });
-    const mine = (pending.current[id] = pending.current[id] || {});
-    mine[r] = v;
-    store.set(`stealth-pending-${id}`, JSON.stringify(mine));
+    const mine = pendingFor(id);
+    if (mine.by && mine.by !== who && hasPending(mine)) flush(id); // earlier changes keep the earlier name
+    const next = pendingFor(id);
+    next.by = who;
+    next[kind][r] = v;
+    keep(id);
     setSave("saving");
     scheduleSave(id);
-  }, [sheet, scheduleSave]);
+  }, [sheet, who, scheduleSave, flush]);
+  const setDecision = useCallback((r, v) => record(r, "m", v), [record]);
+  const setRemark = useCallback((r, v) => record(r, "t", v), [record]);
 
   // ---- what is shown
   const statuses = useMemo(() => {
@@ -417,6 +486,20 @@ export default function StealthBoard() {
     const h = sheet.headers.map((x) => String(x));
     const i = h.findIndex((x) => /highlight/i.test(x));
     return i >= 0 ? i : h.findIndex((x) => /^(title|description)$/i.test(x.trim()));
+  }, [sheet]);
+  // Screening: years, Priority for Asha, and the founder-highlight tags (column found automatically).
+  const screen = useMemo(() => {
+    const years = {}, prio = {}, rowTags = {};
+    if (!sheet) return { years, prio, rowTags, hlCol: -1, options: [], nPrio: 0 };
+    const hlCol = highlightColumn(sheet);
+    let nPrio = 0;
+    for (const row of sheet.rows) {
+      years[row.r] = yearsOf(sheet, row);
+      prio[row.r] = priorityFor(sheet, row);
+      if (prio[row.r]) nPrio++;
+      rowTags[row.r] = hlCol >= 0 ? tagsOf(row.cells[hlCol]) : [];
+    }
+    return { years, prio, rowTags, hlCol, options: highlightOptions(sheet, hlCol), nPrio };
   }, [sheet]);
 
   // Download choices: each monthly batch (looked-up rows), the rows still waiting, or everything.
@@ -457,6 +540,9 @@ export default function StealthBoard() {
       if (mark === "unmarked" && d) return false;
       if (mark === "Y" && d !== "Y") return false;
       if (mark === "N" && d !== "N") return false;
+      if (prio === "yes" && !screen.prio[row.r]) return false;
+      if (prio === "no" && screen.prio[row.r]) return false;
+      if (tags.length && !tags.some((t) => screen.rowTags[row.r].includes(t))) return false;
       if (q) {
         const p = sheet.profiles[row.r];
         const hay = (row.cells.join(" ") + " " + (p ? [p.name, p.headline, p.last_role, ...(p.experience || []), ...(p.education || [])].join(" ") : "")).toLowerCase();
@@ -465,7 +551,7 @@ export default function StealthBoard() {
       return true;
     });
   // `frozen` (not live decisions) so marking a card doesn't make it jump out of the list
-  }, [sheet, statuses, show, mark, query, frozen]);
+  }, [sheet, statuses, show, mark, query, frozen, prio, tags, screen]);
 
   const refilter = (fn) => { fn(); setFrozen(sheet?.decisions || {}); setActive(0); setLimit(PAGE); };
 
@@ -496,9 +582,15 @@ export default function StealthBoard() {
         case "Home": return go(0);
         case "End": return go(shown.length - 1);
         case " ": e.preventDefault(); return setDecision(row.r, cur === "Y" ? "N" : "Y");
-        case "y": case "Y": setDecision(row.r, "Y"); return go(active + 1);
-        case "n": case "N": setDecision(row.r, "N"); return go(active + 1);
+        case "y": case "Y": setDecision(row.r, "Y"); return who ? go(active + 1) : e.preventDefault();
+        case "n": case "N": setDecision(row.r, "N"); return who ? go(active + 1) : e.preventDefault();
         case "Backspace": case "Delete": case "0": e.preventDefault(); return setDecision(row.r, "");
+        case "r": case "R": {
+          e.preventDefault();
+          if (!who) return setNeedWho(Date.now());
+          grid.current?.querySelector(".sf-card.active .sf-remark input")?.focus();
+          return;
+        }
         case "o": case "O": {
           const url = linkedinUrl(row.cells[sheet.linkedin_col]);
           if (url) window.open(url, "_blank", "noopener,noreferrer");
@@ -509,7 +601,7 @@ export default function StealthBoard() {
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [sheet, shown, active, limit, setDecision]);
+  }, [sheet, shown, active, limit, setDecision, who]);
 
   useEffect(() => {
     const el = grid.current?.querySelector(".sf-card.active");
@@ -546,7 +638,7 @@ export default function StealthBoard() {
       return s === "filled" ? "Looked up" : STATUS_TEXT[s] + (p?.message && s !== "waiting" ? ` (${p.message})` : "");
     };
     const pick = downloads.find((d) => d.key === dlKey) || downloads[0];
-    const built = buildDownload(sheet, label, pick.keep);
+    const built = buildDownload(sheet, label, pick.keep, { priority: (row) => screen.prio[row.r], years: (row) => screen.years[row.r] });
     const bytes = xlsxBytes({ sheetName: "Stealth founders", ...built });
     const blob = new Blob([bytes], { type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" });
     const a = document.createElement("a");
@@ -583,6 +675,12 @@ export default function StealthBoard() {
 
   return (
     <div className="sf">
+      <div key={needWho} className={`sf-who${who ? "" : " missing"}${needWho && !who ? " shake" : ""}`}>
+        <span>{who ? "Working as" : "Who is working? Choose your name before marking or writing remarks:"}</span>
+        <div className="ai-pills" style={{ margin: 0 }}>
+          {TEAM.map((n) => <button key={n} className={who === n ? "on" : ""} onClick={() => chooseWho(n)}>{n}</button>)}
+        </div>
+      </div>
       <div className="sf-bar">
         <div className="ai-pills" style={{ margin: 0 }}>
           {info.sheets.map((s) => (
@@ -652,18 +750,38 @@ export default function StealthBoard() {
               <option value="Y">Yes ({counts.Y})</option>
               <option value="N">No ({counts.N})</option>
             </select>
+            <select value={prio} onChange={(e) => { const v = e.target.value; refilter(() => setPrio(v)); }} aria-label="Priority for Asha">
+              <option value="any">Priority: any</option>
+              <option value="yes">★ Priority for Asha ({screen.nPrio})</option>
+              <option value="no">Not priority</option>
+            </select>
             <input type="search" placeholder="Search name, company, school…" value={query} onChange={(e) => { const v = e.target.value; refilter(() => setQuery(v)); }} />
           </div>
+          {screen.options.length > 0 && (
+            <div className="sf-tags">
+              <span className="muted">{String(sheet.headers[screen.hlCol] || "Highlights")}:</span>
+              {screen.options.map((o) => (
+                <button key={o.key} className={tags.includes(o.key) ? "on" : ""}
+                  onClick={() => refilter(() => setTags((cur) => (cur.includes(o.key) ? cur.filter((t) => t !== o.key) : [...cur, o.key])))}>
+                  {o.label} ({o.n})
+                </button>
+              ))}
+              {tags.length > 0 && <button className="sf-clear" onClick={() => refilter(() => setTags([]))}>Clear</button>}
+            </div>
+          )}
           <p className="sf-keys">
-            <kbd>←</kbd><kbd>→</kbd><kbd>↑</kbd><kbd>↓</kbd> move · <kbd>Space</kbd> Yes/No · <kbd>Y</kbd> / <kbd>N</kbd> mark and next · <kbd>Backspace</kbd> clear · <kbd>O</kbd> open LinkedIn
+            <kbd>←</kbd><kbd>→</kbd><kbd>↑</kbd><kbd>↓</kbd> move · <kbd>Space</kbd> Yes/No · <kbd>Y</kbd> / <kbd>N</kbd> mark and next · <kbd>Backspace</kbd> clear · <kbd>R</kbd> remark · <kbd>O</kbd> open LinkedIn
           </p>
           {!shown.length ? (
-            <div className="empty">{show === "filled" && counts.filled === 0 ? "Nothing looked up yet. The first profiles arrive with the next run (or press “Fill 1 now”)." : "Nothing matches."}</div>
+            <div className="empty">{show === "filled" && counts.filled === 0 ? "Nothing looked up yet. The first profiles arrive with the next run (or press “Run batch now”)." : "Nothing matches."}</div>
           ) : (
             <div className="sf-grid" ref={grid}>
               {visible.map((row, i) => (
                 <Card key={row.r} sheet={sheet} row={row} status={statuses[row.r]} decision={sheet.decisions[row.r] || ""}
+                  decisionBy={sheet.decision_by?.[row.r]} remark={sheet.remarks?.[row.r]}
+                  years={screen.years[row.r]} priority={screen.prio[row.r]}
                   active={i === active} onPick={() => setActive(i)} onMark={(v) => { setActive(i); setDecision(row.r, v); }}
+                  onRemark={(v) => setRemark(row.r, v)}
                   extra={extraCol >= 0 ? String(row.cells[extraCol] || "").slice(0, 220) : ""} />
               ))}
             </div>

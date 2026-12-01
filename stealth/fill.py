@@ -212,6 +212,25 @@ def short_about(about: str) -> str:
     return first if len(first) <= 160 else first[:157].rsplit(" ", 1)[0] + "..."
 
 
+INTERN = re.compile(r"intern|trainee|student|campus ambassador|volunteer|teaching assistant|research assistant", re.I)
+
+
+def work_years(exps: list[dict], edus: list[dict]) -> tuple[float | None, bool]:
+    """(years since the first real job, still studying?). Internships and student roles don't count."""
+    now = datetime.now(IST)
+    starts = []
+    for e in exps:
+        if INTERN.search(e["title"]):
+            continue
+        m = re.search(r"(?:([A-Za-z]{3})\w*\s+)?((?:19|20)\d{2})", e["start"] or "")
+        if m:
+            month = MONTHS.index(m.group(1).title()) + 1 if m.group(1) and m.group(1).title() in MONTHS else 1
+            starts.append(int(m.group(2)) + (month - 1) / 12)
+    years = round(max(0.0, now.year + (now.month - 1) / 12 - min(starts)), 1) if starts else None
+    student = any(e["year"] and int(e["year"]) > now.year for e in edus)
+    return years, student
+
+
 def map_profile(p: dict, url: str) -> dict:
     exps = experiences(p)
     edus = educations(p)
@@ -223,7 +242,10 @@ def map_profile(p: dict, url: str) -> dict:
     conns = to_int(_get(p, "connectionsCount", "connections_count", "connections"))
     about = str(_get(p, "about", "summary", "description") or "").strip()
     first = exps[0] if exps else None
+    years, student = work_years(exps, edus)
     return {
+        "years_exp": years,
+        "student": student,
         "status": "ok",
         "url": url,
         "name": str(name or "").strip(),

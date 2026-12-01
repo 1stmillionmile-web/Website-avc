@@ -16,7 +16,13 @@ export async function GET(req, { params }) {
       readJson(`sheets/${id}/decisions.json`, { decisions: {} }),
     ]);
     if (!rows) return json({ error: "This sheet was deleted." }, 404);
-    return gzipJson({ ...rows, profiles: profiles.profiles || {}, decisions: decisions.decisions || {} });
+    return gzipJson({
+      ...rows,
+      profiles: profiles.profiles || {},
+      decisions: decisions.decisions || {},
+      decision_by: decisions.decision_by || {},
+      remarks: decisions.remarks || {},
+    });
   } catch (e) {
     return errorResponse(e);
   }
