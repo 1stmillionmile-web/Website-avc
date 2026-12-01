@@ -1,5 +1,5 @@
 // Stealth Founders: list sheets (GET) and upload a new one (POST, gzipped JSON). Passcode required.
-import { guard, json, readJson, commit, pretty, newSheetId, readGzipJson, errorResponse, startFill, MAX_SHEETS } from "@/lib/stealth";
+import { guard, json, readJson, commit, pretty, newSheetId, readGzipJson, errorResponse, startFill, runningFills, MAX_SHEETS } from "@/lib/stealth";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 60;
@@ -11,16 +11,28 @@ export async function GET(req) {
   const stop = await guard(req);
   if (stop) return stop;
   try {
-    const [index, state, config] = await Promise.all([
+    const [index, state, config, running] = await Promise.all([
       readJson("sheets/index.json", { sheets: [] }),
       readJson("state.json", {}),
       readJson("config.json", {}),
+      runningFills().then((ids) => ids.length).catch(() => null), // null = can't tell (token lacks Actions read)
     ]);
+    const fc = state.firecrawl || {};
     return json({
       sheets: index.sheets || [],
       max_sheets: MAX_SHEETS,
-      state: { today: state.today, done_today: state.done_today || 0, month: state.month, done_month: state.done_month || 0, cycle: state.cycle || null, queue_left: state.queue_left, runs: (state.runs || []).slice(0, 8), last_error: state.last_error || null },
-      config: { per_day: config.per_day ?? 7, per_month: config.per_month ?? 199, actor: config.actor || "" },
+      running,
+      state: {
+        today: state.today, done_today: state.done_today || 0, month: state.month, done_month: state.done_month || 0,
+        cycle: state.cycle || null, queue_left: state.queue_left, runs: (state.runs || []).slice(0, 8), last_error: state.last_error || null,
+        firecrawl: { today: fc.today, done_today: fc.done_today || 0, credits_left: fc.credits_left ?? null },
+      },
+      config: {
+        providers: config.providers || ["apify"],
+        fc_per_day: config.firecrawl?.per_day ?? 20,
+        per_month: config.per_month ?? 199,
+        actor: config.actor || "",
+      },
     });
   } catch (e) {
     return errorResponse(e);

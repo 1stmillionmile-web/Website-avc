@@ -174,10 +174,13 @@ class RunTests(unittest.TestCase):
             fill.main()
 
     FC_PERSON = {"success": True, "data": {"alexandria": [{"provider": "blitzapi", "data": {"found": True, "person": {
-        "full_name": "Asha Test", "headline": "Founder", "connection_count": 700,
-        "experiences": [{"company_name": "Stealth", "job_title": "Founder", "start_date": "2026-03-01", "is_current": True},
-                        {"company_name": "PwC", "job_title": "Manager", "start_date": "2018-01-01", "end_date": "2026-02-01"}],
-        "education": [{"school_name": "IIT Bombay", "degree_name": "B.Tech", "end_date": "2017-05-01"}]}}}]}}
+        "full_name": "Asha Test", "headline": "Founder", "connections_count": 700, "about_me": "Building tools. More.",
+        "location": {"city": "Pune", "state_code": None, "country_code": "IN"},
+        "experiences": [{"company_name": "Stealth", "job_title": "Founder", "job_start_date": "2026-03-01", "job_end_date": None,
+                         "job_is_current": True, "job_duration_months": 9},
+                        {"company_name": "PwC", "job_title": "Manager", "job_start_date": "2018-01-01",
+                         "job_end_date": "2026-02-01", "job_is_current": False, "job_duration_months": 98}],
+        "education": [{"school_name": "IIT Bombay", "degree": "B.Tech", "start_date": "2013-07-01", "end_date": "2017-05-01"}]}}}]}}
     FC_MISS = {"success": True, "data": {"alexandria": [{"provider": "blitzapi", "data": {"found": False}}]}}
 
     def test_firecrawl_fills_with_daily_limit(self):
@@ -189,7 +192,10 @@ class RunTests(unittest.TestCase):
             self.assertEqual(sorted(prof), ["4", "5"])  # per_day 2: row 6 waits for tomorrow
             p = prof["4"]
             self.assertEqual((p["status"], p["source"], p["name"], p["connections"]), ("ok", "firecrawl", "Asha Test", 700))
-            self.assertEqual(p["experience"][1], "PwC (Manager, Jan 2018 - Feb 2026)")
+            self.assertEqual(p["experience"][0], "Stealth (Founder, Mar 2026 - Present · 9 mos)")
+            self.assertEqual(p["experience"][1], "PwC (Manager, Jan 2018 - Feb 2026 · 8 yrs 2 mos)")
+            self.assertEqual((p["location"], p["about_short"]), ("Pune, IN", "Building tools."))
+            self.assertGreater(p["years_exp"], 8)
             self.assertEqual(p["education"], ["IIT Bombay - B.Tech (2017)"])
             self.assertEqual(prof["5"]["status"], "not_found")
             self.run_fc(tmp, lambda u: self.fail("daily limit reached"))

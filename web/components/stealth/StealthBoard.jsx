@@ -659,7 +659,8 @@ export default function StealthBoard() {
   async function remove(id = sheet?.id) {
     const meta = info.sheets.find((s) => s.id === id);
     if (!meta) return;
-    if (!window.confirm(`Delete "${meta.name}"?\n\nIts LinkedIn data, Yes/No marks and remarks are removed for good. Download it first if you need it.`)) return;
+    const typed = window.prompt(`Delete "${meta.name}"?\n\nIts LinkedIn data, Yes/No marks and remarks are removed for good. Download it first if you need it.\n\nTo stop lookups without deleting, use "Stop run" instead.\n\nType DELETE to confirm:`);
+    if (String(typed || "").trim().toUpperCase() !== "DELETE") return;
     try {
       clearTimeout(timer.current[id]);
       delete pending.current[id];
@@ -690,11 +691,24 @@ export default function StealthBoard() {
     setTimeout(() => URL.revokeObjectURL(a.href), 4000);
   }
 
+  async function stopRun() {
+    setNote("");
+    if (!window.confirm("Stop the lookup run now?\n\nFounders already looked up stay saved; the rest stay waiting.")) return;
+    try {
+      const r = await api(passcode, "/stop", { method: "POST" });
+      setNote(r.stopped ? "Stopped. Founders already looked up are kept; the rest wait for the next run." : "No lookup run was running.");
+      setTimeout(() => { loadInfo(); if (pickId) loadSheet(pickId, true); }, 4000);
+    } catch (ex) {
+      setNote(/403|404/.test(ex.message) ? "Could not stop: the GitHub token needs Actions read/write on avc-stealth-data." : ex.message);
+    }
+  }
+
   async function fillNow() {
     setNote("");
     try {
       await api(passcode, "/fill", { method: "POST", body: { count: 0 } });
-      setNote("Started. If this month's batch has room, results show here in a few minutes (press Refresh).");
+      setNote("Started. Results show here in a few minutes (press Refresh).");
+      setTimeout(loadInfo, 5000);
     } catch (ex) {
       setNote(ex.status === 403 || /403|404/.test(ex.message) ? "Could not start: the GitHub token needs Actions read/write on avc-stealth-data." : ex.message);
     }
@@ -708,6 +722,11 @@ export default function StealthBoard() {
 
   const st = info.state || {};
   const perMonth = info.config?.per_month || 199;
+  const fcFirst = (info.config?.providers || [])[0] === "firecrawl";
+  const fcToday = st.firecrawl?.today === new Date(Date.now() + 19800000).toISOString().slice(0, 10) ? st.firecrawl.done_today : 0;
+  const fcCredits = st.firecrawl?.credits_left && typeof st.firecrawl.credits_left === "object"
+    ? Object.values(st.firecrawl.credits_left).filter((v) => typeof v === "number").reduce((a, b) => a + b, 0)
+    : st.firecrawl?.credits_left ?? null;
   const cycleEnd = st.cycle?.end ? dmy(st.cycle.end) : "";
   const lastRun = st.runs?.[0];
   const full = info.sheets.length >= info.max_sheets;
@@ -745,21 +764,31 @@ export default function StealthBoard() {
         <Upload passcode={passcode} perMonth={perMonth} onCancel={() => setUploading(false)}
           onDone={async (id, started) => {
             setUploading(false);
-            setNote(started ? "Uploaded. This month's batch has started on it (if Apify credit is left); results show in a few minutes." : "Uploaded. It will be looked up with the next monthly batch.");
+            setNote(started ? "Uploaded. Lookups have started on it; results show in a few minutes. Wrong sheet? Press Stop run." : "Uploaded. It will be looked up with the next run.");
             await loadInfo(); setPickId(id);
           }} />
       )}
 
       <div className="card sf-status">
         <span><b>{counts.filled}</b> looked up · <b>{counts.waiting}</b> waiting{counts.other ? <> · {counts.other} can&apos;t be looked up</> : null}</span>
-        <span>
-          Monthly batch: <b>{st.done_month || 0}</b> of {perMonth} used this month
-          {cycleEnd ? <> · next batch starts {cycleEnd}, when the Apify free credit renews</> : <> · a new batch starts when the Apify free credit renews</>}
-          {" "}· taken from the top of the oldest sheet
-        </span>
+        {fcFirst ? (
+          <span>
+            Firecrawl: <b>{fcToday}</b> of {info.config.fc_per_day} today · taken from the top of the oldest sheet
+            {fcCredits != null && <> · credits left: {fcCredits}</>}
+            {" "}· Apify is the backup ({st.done_month || 0} of {perMonth} this cycle{cycleEnd ? `, renews ${cycleEnd}` : ""})
+          </span>
+        ) : (
+          <span>
+            Monthly batch: <b>{st.done_month || 0}</b> of {perMonth} used this month
+            {cycleEnd ? <> · next batch starts {cycleEnd}, when the Apify free credit renews</> : <> · a new batch starts when the Apify free credit renews</>}
+            {" "}· taken from the top of the oldest sheet
+          </span>
+        )}
+        {info.running > 0 && <span className="sf-running">● A lookup run is in progress</span>}
         {lastRun && <span className="muted">Last run {time(lastRun.at)}: {lastRun.note}</span>}
         <span className="row">
-          <button onClick={fillNow} disabled={!info.sheets.length} title="Runs this month's batch now if any of the 199 are left">Run batch now</button>
+          <button onClick={fillNow} disabled={!info.sheets.length || info.running > 0} title="Look up the next founders now (within today's and this month's limits)">Run now</button>
+          <button className="sf-danger" onClick={stopRun} disabled={info.running === 0} title="Stop the lookup run that is going on now">Stop run</button>
           <button onClick={() => { loadInfo(); if (pickId) loadSheet(pickId, true); }}>Refresh</button>
           {sheet && (
             <span className="row" style={{ gap: 6 }}>
@@ -810,7 +839,7 @@ export default function StealthBoard() {
             <kbd>←</kbd><kbd>→</kbd><kbd>↑</kbd><kbd>↓</kbd> move · <kbd>Space</kbd> Yes/No · <kbd>Y</kbd> / <kbd>N</kbd> mark and next · <kbd>Backspace</kbd> clear · <kbd>R</kbd> remark · <kbd>O</kbd> open LinkedIn
           </p>
           {!shown.length ? (
-            <div className="empty">{show === "filled" && counts.filled === 0 ? "Nothing looked up yet. The first profiles arrive with the next run (or press “Run batch now”)." : "Nothing matches."}</div>
+            <div className="empty">{show === "filled" && counts.filled === 0 ? "Nothing looked up yet. The first profiles arrive with the next run (or press “Run now”)." : "Nothing matches."}</div>
           ) : (
             <div className="sf-grid" ref={grid}>
               {visible.map((row, i) => (

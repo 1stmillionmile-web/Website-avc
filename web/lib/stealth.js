@@ -172,6 +172,24 @@ export async function commit(message, build) {
   throw lastError;
 }
 
+// Lookup runs of the fill workflow that are queued or running right now.
+export async function runningFills() {
+  const ids = [];
+  for (const status of ["in_progress", "queued"]) {
+    const res = await gh(`actions/workflows/fill.yml/runs?status=${status}&per_page=20`);
+    for (const run of (await res.json()).workflow_runs || []) ids.push(run.id);
+  }
+  return ids;
+}
+
+// Stop them. Profiles already looked up stay saved (the job saves after every few, and its save step
+// still runs when cancelled). Rows not reached stay "waiting".
+export async function stopFills() {
+  const ids = await runningFills();
+  for (const id of ids) await gh(`actions/runs/${id}/cancel`, { method: "POST" });
+  return ids.length;
+}
+
 export async function startFill(count) {
   await gh("actions/workflows/fill.yml/dispatches", {
     method: "POST",

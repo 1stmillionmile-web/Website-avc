@@ -128,6 +128,15 @@ def _year(v) -> str:
     return years[-1] if years else ""
 
 
+def months_text(m) -> str:
+    """12 -> "1 yr", 19 -> "1 yr 7 mos" (LinkedIn style)."""
+    if not isinstance(m, (int, float)) or m <= 0:
+        return ""
+    y, mo = divmod(int(m), 12)
+    parts = ([f"{y} yr" + ("s" if y > 1 else "")] if y else []) + ([f"{mo} mo" + ("s" if mo > 1 else "")] if mo else [])
+    return " ".join(parts)
+
+
 def experiences(p: dict) -> list[dict]:
     items = _get(p, "experience", "experiences", "positions", "position", "work_experience", "jobs") or []
     out = []
@@ -138,11 +147,11 @@ def experiences(p: dict) -> list[dict]:
         if isinstance(company, dict):
             company = company.get("name")
         title = _get(e, "position", "title", "jobTitle", "job_title", "role")
-        start = _date_text(_get(e, "startDate", "start_date", "started_at", "jobStartedOn", "starts_at", "start", "date_from"))
-        end_raw = _get(e, "endDate", "end_date", "ended_at", "jobEndedOn", "ends_at", "end", "date_to")
-        current = any(e.get(k) is True for k in ("jobStillWorking", "current", "isCurrent", "is_current"))
+        start = _date_text(_get(e, "startDate", "start_date", "job_start_date", "started_at", "jobStartedOn", "starts_at", "start", "date_from"))
+        end_raw = _get(e, "endDate", "end_date", "job_end_date", "ended_at", "jobEndedOn", "ends_at", "end", "date_to")
+        current = any(e.get(k) is True for k in ("jobStillWorking", "current", "isCurrent", "is_current", "job_is_current"))
         end = _date_text(end_raw) or ("Present" if (current or start) else "")
-        duration = _get(e, "duration", "currentJobDuration") or ""
+        duration = _get(e, "duration", "currentJobDuration") or months_text(_get(e, "job_duration_months", "duration_months"))
         if not company and not title:
             continue
         out.append({"company": str(company or "").strip(), "title": str(title or "").strip(),
@@ -238,9 +247,10 @@ def map_profile(p: dict, url: str) -> dict:
         str(x) for x in (_get(p, "firstName", "first_name"), _get(p, "lastName", "last_name")) if x)
     loc = _get(p, "location.linkedinText", "location.default", "location", "addressWithCountry", "geoLocationName")
     if isinstance(loc, dict):
-        loc = ", ".join(str(v) for v in (loc.get("city"), loc.get("region") or loc.get("state"), loc.get("country")) if v)
+        loc = ", ".join(str(v) for v in (loc.get("city"), loc.get("region") or loc.get("state") or loc.get("state_code"),
+                                          loc.get("country") or loc.get("country_code")) if v)
     conns = to_int(_get(p, "connectionsCount", "connections_count", "connections", "connection_count"))
-    about = str(_get(p, "about", "summary", "description") or "").strip()
+    about = str(_get(p, "about", "about_me", "summary", "description") or "").strip()
     first = exps[0] if exps else None
     years, student = work_years(exps, edus)
     return {
