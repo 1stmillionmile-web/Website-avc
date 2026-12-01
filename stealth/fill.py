@@ -129,18 +129,18 @@ def _year(v) -> str:
 
 
 def experiences(p: dict) -> list[dict]:
-    items = _get(p, "experience", "experiences", "positions", "position") or []
+    items = _get(p, "experience", "experiences", "positions", "position", "work_experience", "jobs") or []
     out = []
     for e in items if isinstance(items, list) else []:
         if not isinstance(e, dict):
             continue
-        company = _get(e, "companyName", "company.name", "company", "organisation", "organization")
+        company = _get(e, "companyName", "company_name", "company.name", "company", "organisation", "organization", "employer")
         if isinstance(company, dict):
             company = company.get("name")
-        title = _get(e, "position", "title", "jobTitle", "role")
-        start = _date_text(_get(e, "startDate", "started_at", "jobStartedOn", "starts_at", "start"))
-        end_raw = _get(e, "endDate", "ended_at", "jobEndedOn", "ends_at", "end")
-        current = e.get("jobStillWorking") is True or e.get("current") is True or e.get("isCurrent") is True
+        title = _get(e, "position", "title", "jobTitle", "job_title", "role")
+        start = _date_text(_get(e, "startDate", "start_date", "started_at", "jobStartedOn", "starts_at", "start", "date_from"))
+        end_raw = _get(e, "endDate", "end_date", "ended_at", "jobEndedOn", "ends_at", "end", "date_to")
+        current = any(e.get(k) is True for k in ("jobStillWorking", "current", "isCurrent", "is_current"))
         end = _date_text(end_raw) or ("Present" if (current or start) else "")
         duration = _get(e, "duration", "currentJobDuration") or ""
         if not company and not title:
@@ -151,15 +151,15 @@ def experiences(p: dict) -> list[dict]:
 
 
 def educations(p: dict) -> list[dict]:
-    items = _get(p, "education", "educations", "schools") or []
+    items = _get(p, "education", "educations", "schools", "education_history") or []
     out = []
     for e in items if isinstance(items, list) else []:
         if not isinstance(e, dict):
             continue
-        school = _get(e, "schoolName", "school.name", "school", "title", "institution")
+        school = _get(e, "schoolName", "school_name", "school.name", "school", "title", "institution", "institute")
         if isinstance(school, dict):
             school = school.get("name")
-        degree = _get(e, "degree", "degreeName", "subtitle")
+        degree = _get(e, "degree", "degreeName", "degree_name", "subtitle")
         field = _get(e, "fieldOfStudy", "field", "field_of_study")
         year = _year(_get(e, "endDate", "ended_at", "ends_at", "end")) or _year(_get(e, "period", "dateRange", "caption"))
         if not school:
@@ -239,7 +239,7 @@ def map_profile(p: dict, url: str) -> dict:
     loc = _get(p, "location.linkedinText", "location.default", "location", "addressWithCountry", "geoLocationName")
     if isinstance(loc, dict):
         loc = ", ".join(str(v) for v in (loc.get("city"), loc.get("region") or loc.get("state"), loc.get("country")) if v)
-    conns = to_int(_get(p, "connectionsCount", "connections_count", "connections"))
+    conns = to_int(_get(p, "connectionsCount", "connections_count", "connections", "connection_count"))
     about = str(_get(p, "about", "summary", "description") or "").strip()
     first = exps[0] if exps else None
     years, student = work_years(exps, edus)
@@ -434,7 +434,7 @@ def queue(data: Path, cfg: dict, today: str) -> list[tuple[str, int, str]]:
     return out
 
 
-def process(data: Path, todo: list, found: dict | None, finished: bool, error: str, today: str, batch: str) -> list[dict]:
+def process(data: Path, todo: list, found: dict | None, finished: bool, error: str, today: str, batch: str, source: str = "apify") -> list[dict]:
     """Write one Apify run's results into profiles.json; returns the entries written."""
     stamp = datetime.now(IST).isoformat(timespec="seconds")
     results, written = [], []
@@ -459,6 +459,7 @@ def process(data: Path, todo: list, found: dict | None, finished: bool, error: s
         entry.update(filled_at=stamp, tried_on=today, attempts=prev.get("attempts", 0) + 1)
         if entry["status"] != "error":
             entry["batch"] = batch
+            entry["source"] = source
         book["profiles"][str(r)] = entry
         written.append(entry)
     ai_summaries(results)
@@ -475,6 +476,7 @@ def main() -> int:
     ap.add_argument("--data", required=True, help="checkout of the private data repo")
     ap.add_argument("--count", type=int, default=0, help="manual run: look up at most this many now")
     ap.add_argument("--no-wait", action="store_true", help="kept for old workflow files; does nothing")
+    ap.add_argument("--probe", default="", help="test one Firecrawl lookup for this LinkedIn URL; prints only the answer's shape")
     args = ap.parse_args()
     data = Path(args.data)
     cfg = {**DEFAULT_CONFIG, **read_json(data / "config.json", {})}
@@ -494,17 +496,41 @@ def main() -> int:
         log(note)
         return 0
 
+    if args.probe:
+        return probe_firecrawl(cfg, args.probe)
     if not queue(data, cfg, today):
         return finish("Nothing waiting: every row with a LinkedIn link is looked up.")
+
+    # Sources in order (config "providers"). A source that is missing, paused or out of credit is
+    # skipped and the next one is tried; a source that worked (or reached its daily limit) ends the run.
+    notes, all_errors, filled_all = [], [], 0
+    for source in cfg.get("providers") or ["apify"]:
+        if source == "firecrawl":
+            outcome, note, errors, filled = firecrawl_source(data, cfg, state, today, args.count)
+        elif source == "apify":
+            outcome, note, errors, filled = apify_source(data, cfg, state, today, args.count)
+        else:
+            outcome, note, errors, filled = "unavailable", f"Unknown source {source!r} in config.json.", [], 0
+        notes.append(f"{source}: {note}")
+        all_errors += errors
+        filled_all += filled
+        if outcome == "done":
+            break
+    state["filled_total"] = state.get("filled_total", 0) + filled_all
+    return finish(" | ".join(notes), filled=filled_all, errors=all_errors)
+
+
+def apify_source(data: Path, cfg: dict, state: dict, today: str, count: int):
+    """Look up rows with Apify. Returns (outcome "done" | "unavailable", note, errors, filled)."""
     token = os.environ.get("APIFY_TOKEN", "").strip()
     if not token:
-        return finish("Not run: add the APIFY_TOKEN secret to the data repo.", errors=["APIFY_TOKEN secret is missing"])
+        return "unavailable", "Not run: add the APIFY_TOKEN secret to the data repo.", ["APIFY_TOKEN secret is missing"], 0
 
     # The "month" is Apify's usage cycle, so a new batch starts the day the free credit renews.
     try:
         cycle = apify_cycle(token)
     except StopRun as exc:
-        return finish("Stopped: " + str(exc)[:200], errors=[str(exc)])
+        return "unavailable", "Stopped: " + str(exc)[:200], [str(exc)], 0
     key = cycle["start"] if cycle else today[:7]
     if state.get("month") != key:
         state.update(month=key, done_month=0)
@@ -515,16 +541,16 @@ def main() -> int:
         month_left = min(month_left, int(credit / float(cfg["price_usd_per_profile"])))
     if month_left <= 0:  # applies to manual runs too: protects the free plan
         when = f" on {cycle['end']}" if cycle and cycle.get("end") else " next month"
-        return finish(f"This month's batch is done ({state.get('done_month', 0)}). Next batch starts when Apify renews{when}.")
+        return "unavailable", f"This month's batch is done ({state.get('done_month', 0)}). Next batch starts when Apify renews{when}.", [], 0
     # Paused after a refusal: don't call the same actor again until the next Apify cycle (or until
     # tomorrow after a temporary failure). Changing "actor" in config.json lifts the pause at once.
     blocked = state.get("blocked") or {}
     if blocked.get("actor") == cfg["actor"] and blocked.get("until") in (key, today):
         when = "the next Apify cycle" if blocked.get("until") == key else "tomorrow"
-        return finish(f"Paused until {when}: {blocked.get('message', '')[:200]} No rows were changed.")
+        return "unavailable", f"Paused until {when}: {blocked.get('message', '')[:200]} No rows were changed.", [], 0
     state.pop("blocked", None)
 
-    room = min(args.count, month_left) if args.count > 0 else month_left
+    room = min(count, month_left) if count > 0 else month_left
     todo = queue(data, cfg, today)[:room]
 
     batch = key
@@ -550,17 +576,193 @@ def main() -> int:
             errors.append(why)
             state["blocked"] = {"actor": cfg["actor"], "until": key, "message": why}
             break
-        written = process(data, part, found, finished, "", today, batch)
+        written = process(data, part, found, finished, "", today, batch, "apify")
         looked = sum(1 for e in written if e["status"] != "error")  # only returned profiles are billed
         filled += sum(1 for e in written if e["status"] == "ok")
         looked_total += looked
         state["done_today"] = state.get("done_today", 0) + looked
         state["done_month"] = state.get("done_month", 0) + looked
         write_json(data / "state.json", state)  # progress survives a timeout
-    state["filled_total"] = state.get("filled_total", 0) + filled
-    note = (f"Done: {filled} filled, {looked_total - filled} not found, {len(todo) - looked_total} left for retry."
-            if not errors or looked_total else "Stopped: " + errors[0][:200])
-    return finish(note, filled=filled, errors=errors)
+    if errors and not looked_total:
+        return "unavailable", "Stopped: " + errors[0][:200], errors, 0
+    return "done", f"Done: {filled} filled, {looked_total - filled} not found, {len(todo) - looked_total} left for retry.", errors, filled
+
+
+# ---------------------------------------------------------------- Firecrawl (people lookup via a data provider)
+
+FC_DEFAULT = {
+    "endpoint": "https://api.firecrawl.dev/v2/scrape",
+    "credits_endpoint": "https://api.firecrawl.dev/v2/team/credit-usage",
+    "provider": "blitzapi", "capability": "people/enrich", "option": "person_linkedin_url",
+    "per_day": 20,  # lookups per day
+    "credits_per_profile": 1,  # what one lookup costs this account (a miss costs nothing)
+    "keep_credits": 5,  # never spend the last few credits
+}
+
+
+def fc_cfg(cfg: dict) -> dict:
+    return {**FC_DEFAULT, **(cfg.get("firecrawl") or {})}
+
+
+def fc_request(url: str, key: str, body=None, timeout: int = 120):
+    req = urllib.request.Request(url, method="POST" if body is not None else "GET",
+                                 data=json.dumps(body).encode("utf-8") if body is not None else None,
+                                 headers={"Content-Type": "application/json", "Authorization": f"Bearer {key}"})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        detail = exc.read().decode("utf-8", errors="replace")[:300]
+        if exc.code in (401, 403):
+            raise StopRun(f"Firecrawl refused the key (HTTP {exc.code}). Check the FIRECRAWL_KEY secret. {detail}") from exc
+        if exc.code == 402 or REFUSAL.search(detail):
+            raise StopRun(f"Firecrawl credits used up (HTTP {exc.code}). {detail}") from exc
+        raise FetchError(f"Firecrawl HTTP {exc.code}: {detail}") from exc
+    except (urllib.error.URLError, TimeoutError, ValueError) as exc:
+        raise FetchError(f"Firecrawl did not answer: {exc}") from exc
+
+
+def fc_credits(fc: dict, key: str):
+    """Credits left on the Firecrawl account, or None if Firecrawl doesn't say."""
+    try:
+        d = (fc_request(fc["credits_endpoint"], key, timeout=60) or {}).get("data") or {}
+    except FetchError as exc:
+        log(f"  could not read Firecrawl credits: {exc}")
+        return None
+    v = d.get("remainingCredits", d.get("remaining_credits"))
+    return v if isinstance(v, (int, float)) else None
+
+
+def fc_result(resp) -> dict:
+    """The provider's answer inside a Firecrawl response."""
+    d = (resp or {}).get("data") if isinstance(resp, dict) else None
+    alex = (d or {}).get("alexandria") if isinstance(d, dict) else None
+    first = alex[0] if isinstance(alex, list) and alex else (alex if isinstance(alex, dict) else (d or {}))
+    return first if isinstance(first, dict) else {}
+
+
+def fc_lookup(fc: dict, url: str, key: str) -> dict:
+    """One profile. Returns a person dict (with "url"), or {"error":..., "url":...} for a miss."""
+    body = {"alexandria": {"provider": fc["provider"], "capability": fc["capability"], "options": {fc["option"]: url}}}
+    return fc_parse(fc_request(fc["endpoint"], key, body), url)
+
+
+def fc_parse(raw, url: str) -> dict:
+    r = fc_result(raw)
+    err = r.get("error")
+    if err:
+        msg = err.get("message") if isinstance(err, dict) else str(err)
+        code = err.get("code", "") if isinstance(err, dict) else ""
+        if REFUSAL.search(f"{code} {msg}"):
+            raise StopRun(f"Firecrawl refused: {msg}")
+        return {"error": str(msg or "Not found")[:200], "url": url, "found": False}
+    d = r.get("data") if isinstance(r.get("data"), dict) else r
+    if d.get("found") is False:
+        return {"error": "Profile not found", "url": url, "found": False}
+    person = d.get("person") if isinstance(d.get("person"), dict) else d
+    return {**person, "url": url, "linkedinUrl": url}
+
+
+def firecrawl_source(data: Path, cfg: dict, state: dict, today: str, count: int):
+    """Look up rows with Firecrawl, up to per_day a day. Returns (outcome, note, errors, filled)."""
+    fc = fc_cfg(cfg)
+    key = os.environ.get("FIRECRAWL_KEY", "").strip()
+    if not key:
+        return "unavailable", "Not run: add the FIRECRAWL_KEY secret to the data repo.", [], 0
+    fs = state.setdefault("firecrawl", {})
+    if fs.get("today") != today:
+        fs.update(today=today, done_today=0)
+    blocked = fs.get("blocked") or {}
+    if blocked.get("until") in (today, today[:7]):
+        when = "next month" if blocked["until"] == today[:7] else "tomorrow"
+        return "unavailable", f"Paused until {when}: {blocked.get('message', '')[:200]}", [], 0
+    fs.pop("blocked", None)
+    try:
+        credits = fc_credits(fc, key)
+    except StopRun as exc:
+        fs["blocked"] = {"until": today, "message": str(exc)[:300]}
+        return "unavailable", "Stopped: " + str(exc)[:200], [str(exc)], 0
+    fs["credits_left"] = credits
+    room = int(fc["per_day"]) - fs.get("done_today", 0)
+    if credits is not None:
+        room = min(room, int((credits - fc["keep_credits"]) // max(1, fc["credits_per_profile"])))
+        if room <= 0 and fs.get("done_today", 0) < int(fc["per_day"]):
+            fs["blocked"] = {"until": today[:7], "message": f"only {credits} Firecrawl credits left"}
+            return "unavailable", f"Firecrawl credits used up ({credits} left).", [], 0
+    if room <= 0:
+        return "done", f"Daily limit reached ({fc['per_day']}).", [], 0
+    if count > 0:
+        room = min(room, count)
+    todo = queue(data, cfg, today)[:room]
+    log(f"Firecrawl: looking up {len(todo)} profile(s).")
+    filled = looked_total = 0
+    errors: list[str] = []
+    for i in range(0, len(todo), 10):  # save after every 10
+        part = todo[i:i + 10]
+        items, stop = [], None
+        for _, _, url in part:
+            try:
+                items.append(fc_lookup(fc, url, key))
+            except StopRun as exc:
+                stop = str(exc)
+                break
+            except FetchError as exc:
+                errors.append(str(exc))
+                fs["blocked"] = {"until": today, "message": str(exc)[:300]}
+                stop = ""
+                break
+        done_part = part[:len(items)]
+        if done_part:
+            urls = [u for _, _, u in done_part]
+            written = process(data, done_part, match_items(items, urls), True, "", today,
+                              state.get("month") or today[:7], "firecrawl")
+            looked = sum(1 for e in written if e["status"] != "error")
+            filled += sum(1 for e in written if e["status"] == "ok")
+            looked_total += looked
+            fs["done_today"] = fs.get("done_today", 0) + looked
+            state["done_today"] = state.get("done_today", 0) + looked
+            write_json(data / "state.json", state)
+        if stop is not None:
+            if stop:
+                errors.append(stop)
+                fs["blocked"] = {"until": today[:7], "message": stop[:300]}
+            break
+    if errors and not looked_total:
+        return "unavailable", "Stopped: " + errors[0][:200], errors, 0
+    return "done", f"Done: {filled} filled, {looked_total - filled} not found.", errors, filled
+
+
+def probe_firecrawl(cfg: dict, url: str) -> int:
+    """Test one lookup and print the SHAPE of the answer (keys and types, no values) and credits."""
+    fc = fc_cfg(cfg)
+    key = os.environ.get("FIRECRAWL_KEY", "").strip()
+    if not key:
+        log("FIRECRAWL_KEY is not set.")
+        return 1
+
+    def shape(v, depth=0):
+        if depth > 4:
+            return "…"
+        if isinstance(v, dict):
+            return {k: shape(x, depth + 1) for k, x in list(v.items())[:40]}
+        if isinstance(v, list):
+            return [shape(v[0], depth + 1), f"({len(v)} items)"] if v else []
+        return type(v).__name__
+    log(f"credits before: {fc_credits(fc, key)}")
+    body = {"alexandria": {"provider": fc["provider"], "capability": fc["capability"], "options": {fc["option"]: url}}}
+    raw = fc_request(fc["endpoint"], key, body)
+    log("response shape: " + json.dumps(shape(raw), indent=1)[:6000])
+    log(f"credits after: {fc_credits(fc, key)}")
+    try:
+        person = fc_parse(raw, url)
+        if person.get("error"):
+            log(f"lookup answer: {person['error']}")
+        else:
+            p = map_profile(person, url)
+            log("mapped (counts / present): " + json.dumps({k: (len(v) if isinstance(v, list) else bool(v)) for k, v in p.items()}))
+    except Exception as exc:  # noqa: BLE001
+        log(f"mapping failed: {exc}")
+    return 0
 
 
 if __name__ == "__main__":
