@@ -776,7 +776,10 @@ def probe_firecrawl(cfg: dict, url: str) -> int:
     log(f"credits before: {fc_credits(fc, key)}")
     body = {"alexandria": {"provider": fc["provider"], "capability": fc["capability"], "options": {fc["option"]: url}}}
     raw = fc_request(fc["endpoint"], key, body)
-    log("response shape: " + json.dumps(shape(raw), indent=1)[:6000])
+    log("response shape: " + json.dumps(shape(raw), indent=1)[:3000])
+    person = (fc_result(raw).get("data") or {}).get("person")
+    if isinstance(person, dict):
+        log("person shape: " + json.dumps(shape(person), indent=1)[:8000])
     log(f"credits after: {fc_credits(fc, key)}")
     try:
         person = fc_parse(raw, url)
