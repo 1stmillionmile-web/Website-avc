@@ -370,11 +370,13 @@ def is_error_item(it: dict) -> bool:
 REFUSAL = re.compile(r"free[- ]?(tier|plan|user|account)|limit|upgrade|quota|paid plan|insufficient|credit|exceed|subscri", re.I)
 
 
-def refusal(items: list[dict], urls: list[str], found: dict) -> str | None:
+def refusal(items: list[dict], urls: list[str], found: dict, empty_means_refusal: bool = True) -> str | None:
     """Why this whole run should be treated as the actor refusing (not as 'profiles not found'), else None.
 
     A refusal must never mark rows: otherwise a blocked actor (e.g. harvestapi after its 200 free
     profiles) would stamp every founder in the batch as "Profile not available".
+    empty_means_refusal=False for a batch of second tries (people another source already couldn't
+    find): there, nothing coming back is normal.
     """
     if any(u in found and not is_error_item(found[u]) for u in urls):
         return None  # at least one real profile came back: the actor works
@@ -382,7 +384,7 @@ def refusal(items: list[dict], urls: list[str], found: dict) -> str | None:
         msg = str(it.get("error") or it.get("errorMessage") or it.get("message") or "")
         if REFUSAL.search(msg):
             return f"Apify actor refused: {msg[:200]}"
-    if len(urls) >= 3:
+    if empty_means_refusal and len(urls) >= 3:
         return f"Apify returned no usable profile for any of {len(urls)} links (actor blocked or broken?)"
     return None
 
@@ -415,8 +417,19 @@ def ai_summaries(profiles: list[dict]) -> None:
 
 # ---------------------------------------------------------------- choosing rows
 
-def queue(data: Path, cfg: dict, today: str) -> list[tuple[str, int, str]]:
-    """(sheet id, row number, url) still to fill, oldest sheet first, top row first."""
+def tried_by(entry: dict) -> set:
+    """Sources that already looked this row up (old entries without a source were Apify)."""
+    if not entry:
+        return set()
+    return set(entry.get("tried_by") or [entry.get("looked_up_by") or entry.get("source") or "apify"])
+
+
+def queue(data: Path, cfg: dict, today: str, second_try_for: str = "") -> list[tuple[str, int, str]]:
+    """(sheet id, row number, url) still to fill, oldest sheet first, top row first.
+
+    second_try_for="apify": also rows another source marked "not found" that Apify hasn't tried yet
+    (a second opinion). Firecrawl never gets second tries, so nobody is looked up twice by one source.
+    """
     out = []
     for sheet in read_json(data / "sheets" / "index.json", {"sheets": []}).get("sheets", []):
         sid = sheet.get("id")
@@ -437,6 +450,10 @@ def queue(data: Path, cfg: dict, today: str) -> list[tuple[str, int, str]]:
                 if str(cell or "").strip().lower() != str(only.get("value", "")).strip().lower():
                     continue
             prev = done.get(str(row["r"]))
+            if (second_try_for and prev and prev.get("status") == "not_found"
+                    and second_try_for not in tried_by(prev)):
+                out.append((sid, row["r"], url))
+                continue
             if prev and (prev.get("status") != "error" or prev.get("attempts", 0) >= cfg["max_attempts"]
                          or prev.get("tried_on") == today):
                 continue
@@ -470,6 +487,10 @@ def process(data: Path, todo: list, found: dict | None, finished: bool, error: s
         if entry["status"] != "error":
             entry["batch"] = batch
             entry["source"] = source
+        if prev.get("status") == "not_found" and entry["status"] != "ok":
+            # a second try that found nothing either: keep the first answer, just note it was tried
+            entry = {**prev, "tried_on": today}
+        entry["tried_by"] = sorted(tried_by(prev) | {source})
         book["profiles"][str(r)] = entry
         written.append(entry)
     ai_summaries(results)
@@ -511,7 +532,8 @@ def main() -> int:
     # Anyone already looked up (in any sheet, even a deleted one) is filled from the saved result: no cost.
     reused = reuse_saved(data, cfg, today)
     saved_note = f"{reused} filled from saved results (no lookup). " if reused else ""
-    if not queue(data, cfg, today):
+    second_tries = "apify" in (cfg.get("providers") or ["apify"]) and queue(data, cfg, today, second_try_for="apify")
+    if not queue(data, cfg, today) and not second_tries:
         return finish(saved_note + "Nothing waiting: every row with a LinkedIn link is looked up.", filled=reused)
 
     # Sources in order (config "providers"). A source that is missing, paused or out of credit is
@@ -567,7 +589,12 @@ def apify_source(data: Path, cfg: dict, state: dict, today: str, count: int):
     state.pop("blocked", None)
 
     room = min(count, month_left) if count > 0 else month_left
-    todo = unique_rows(queue(data, cfg, today))[:room]
+    # Rows nobody has looked up first, then second tries for people another source couldn't find.
+    fresh = unique_rows(queue(data, cfg, today))
+    seen = {slug_of(u) for _, _, u in fresh}
+    seconds = [t for t in unique_rows(queue(data, cfg, today, second_try_for="apify")) if slug_of(t[2]) not in seen]
+    second_keys = {(s, r) for s, r, _ in seconds}
+    todo = (fresh + seconds)[:room]
 
     batch = key
     size = max(1, int(cfg["batch_size"]))
@@ -587,7 +614,7 @@ def apify_source(data: Path, cfg: dict, state: dict, today: str, count: int):
             errors.append(str(exc))
             state["blocked"] = {"actor": cfg["actor"], "until": today, "message": str(exc)[:300]}
             break
-        why = refusal(items, urls, found)
+        why = refusal(items, urls, found, empty_means_refusal=any((s, r) not in second_keys for s, r, _ in part))
         if why:  # actor refused (free limit, plan, broken): leave the rows alone until the next cycle
             errors.append(why)
             state["blocked"] = {"actor": cfg["actor"], "until": key, "message": why}
@@ -763,6 +790,8 @@ def firecrawl_source(data: Path, cfg: dict, state: dict, today: str, count: int)
     if count > 0:
         room = min(room, count)
     todo = unique_rows(queue(data, cfg, today))[:room]
+    if not todo:  # only second tries left: those are for the next source
+        return "unavailable", "Nothing new for Firecrawl.", [], 0
     log(f"Firecrawl: looking up {len(todo)} profile(s), about {len(todo) * fc['gap_seconds'] / 60:.0f} min.")
     filled = looked_total = 0
     errors: list[str] = []

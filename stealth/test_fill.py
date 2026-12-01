@@ -264,10 +264,38 @@ class RunTests(unittest.TestCase):
             (tmp / "sheets" / "s2").mkdir()
             (tmp / "sheets" / "s2" / "rows.json").write_text(json.dumps(rows))
             (tmp / "sheets" / "index.json").write_text(json.dumps({"sheets": [{"id": "s2", "name": "Again"}]}))
-            self.run_fc(tmp, lambda u: self.fail(f"looked up again: {u}"))
+            apify_asked = []
+            self.run_fc(tmp, lambda u: self.fail(f"looked up again: {u}"),
+                        apify=lambda cfg, urls, token: (apify_asked.extend(urls) or [], True))
+            self.assertEqual(sorted(u.split("/in/")[1] for u in apify_asked), ["gone-person", "third-person"])  # 2nd opinion only
             again = json.loads((tmp / "sheets" / "s2" / "profiles.json").read_text())["profiles"]
             self.assertEqual({k: v["status"] for k, v in again.items()}, {"4": "ok", "5": "not_found", "6": "not_found", "7": "ok"})
             self.assertIn("filled from saved results", self.state(tmp)["runs"][0]["note"])
+
+    def test_firecrawl_misses_get_one_apify_second_try(self):
+        with tempfile.TemporaryDirectory() as d:
+            tmp = Path(d)
+            self.make_repo(tmp)
+            (tmp / "config.json").write_text(json.dumps({"per_month": 199, "batch_size": 10, "firecrawl": {"per_day": 0}}))
+            # Firecrawl finds nobody but asha-test; Apify is "paused" (not called) this run.
+            self.run_fc(tmp, lambda u: self.FC_PERSON if "asha-test" in u else self.FC_MISS,
+                        apify=lambda cfg, urls, token: self.fail("Firecrawl had work: Apify must wait"))
+            prof = self.profiles(tmp)
+            self.assertEqual((prof["5"]["status"], prof["5"]["tried_by"]), ("not_found", ["firecrawl"]))
+            # Next run: Firecrawl has nothing new, Apify gets the two misses (and only them).
+            asked = []
+            def apify(cfg, urls, token):
+                asked.extend(urls)
+                return ([dict(HARVEST, publicIdentifier="gone-person", linkedinUrl="https://www.linkedin.com/in/gone-person")], True)
+            self.run_fc(tmp, lambda u: self.fail("Firecrawl must not retry its own misses"), apify=apify)
+            self.assertEqual(sorted(slug.split("/in/")[1] for slug in asked), ["gone-person", "third-person"])
+            prof = self.profiles(tmp)
+            self.assertEqual((prof["5"]["status"], prof["5"]["source"]), ("ok", "apify"))  # found on the 2nd try
+            self.assertEqual((prof["6"]["status"], prof["6"]["tried_by"]), ("not_found", ["apify", "firecrawl"]))
+            self.assertEqual(prof["4"]["source"], "firecrawl")  # untouched
+            # Third run: nobody left to try; neither source is called.
+            self.run_fc(tmp, lambda u: self.fail("no lookups left"), apify=lambda *a: self.fail("no lookups left"))
+            self.assertIn("Nothing waiting", self.state(tmp)["runs"][0]["note"])
 
     def no_rows_changed(self, tmp):
         self.assertFalse((tmp / "sheets" / "s1" / "profiles.json").exists())

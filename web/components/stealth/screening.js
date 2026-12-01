@@ -28,9 +28,15 @@ const TOP_SCHOOLS = [
   /\bETH zurich\b/i, /national university of singapore|\bNUS\b/i,
 ];
 
+// Short courses don't count as having studied there: executive education, online, summer, certificates…
+// (PGDM / PGP / PG Diploma at an IIM is the MBA, so it still counts.)
+const NOT_A_DEGREE = /executive|\bexec\b|online|summer|winter|certificat|course|short[- ]term|launch|specializ|bootcamp|workshop|cohort|nanodegree|\bMOOC\b|coursera|\bedx\b|nptel|\b(?:MDP|SMP|GMP|AMP|PLD|OPM|EEP)\b|management programme|leadership|senior management|3-tier|weeks?\b|\bPGD in\b|upgrad|great learning|simplilearn|emeritus|\bISWT\b/i;
+
+/** True if any one education entry is a top college AND a real degree (not a short course). */
 export function topSchool(text) {
-  const t = String(text || "");
-  return TOP_SCHOOLS.some((re) => re.test(t));
+  return String(text || "")
+    .split(/\s*\|\s*|\n|;/)
+    .some((entry) => TOP_SCHOOLS.some((re) => re.test(entry)) && !NOT_A_DEGREE.test(entry));
 }
 
 const INTERN = /intern|trainee|student|campus ambassador|volunteer|teaching assistant|research assistant/i;
@@ -56,11 +62,13 @@ export function isStudent(sheet, row) {
   return (p.education || []).some((l) => /\((\d{4})\)\s*$/.test(l) && Number(/\((\d{4})\)\s*$/.exec(l)[1]) > thisYear());
 }
 
-// Education text: LinkedIn education plus any education-like column in the sheet.
+// Education text: LinkedIn's education when it lists any (it names the programme, so short courses can be
+// told apart); only otherwise the sheet's education-like columns.
 function educationText(sheet, row) {
   const p = sheet.profiles[row.r];
+  if (p?.status === "ok" && (p.education || []).length) return p.education.join(" | ");
   const cols = sheet.headers.map((h, i) => (/education|college|university|school/i.test(String(h)) ? i : -1)).filter((i) => i >= 0);
-  return [...(p?.status === "ok" ? p.education || [] : []), ...cols.map((i) => row.cells[i] || "")].join(" | ");
+  return cols.map((i) => row.cells[i] || "").join(" | ");
 }
 
 export function priorityFor(sheet, row) {

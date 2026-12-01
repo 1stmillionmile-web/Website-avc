@@ -253,6 +253,7 @@ export function buildDownload(sheet, statusOf, keep = () => true, screen = {}) {
   const rows = sheet.rows.filter(keep).map((row, ri) => {
     const p = sheet.profiles[row.r];
     const ok = p?.status === "ok" ? { experience: [], education: [], hints: [], ...p } : null;
+    if (ok && !ok.name && sheet.name_col >= 0) ok.name = row.cells[sheet.name_col] || ""; // some profiles come back without a name
     const decision = sheet.decisions[row.r] || "";
     const remark = sheet.remarks?.[row.r];
     const yrs = screen.years ? screen.years(row) : null;
