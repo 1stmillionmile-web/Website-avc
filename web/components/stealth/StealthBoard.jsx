@@ -231,6 +231,44 @@ function Upload({ passcode, perMonth, onDone, onCancel }) {
   );
 }
 
+// ---------------------------------------------------------------- dropdown with tick boxes
+
+function MultiSelect({ label, options, chosen, onChange }) {
+  const [open, setOpen] = useState(false);
+  const box = useRef(null);
+  useEffect(() => {
+    if (!open) return;
+    const close = (e) => { if (!box.current?.contains(e.target)) setOpen(false); };
+    const esc = (e) => { if (e.key === "Escape") setOpen(false); };
+    document.addEventListener("mousedown", close);
+    document.addEventListener("keydown", esc);
+    return () => { document.removeEventListener("mousedown", close); document.removeEventListener("keydown", esc); };
+  }, [open]);
+  const toggle = (k) => onChange(chosen.includes(k) ? chosen.filter((t) => t !== k) : [...chosen, k]);
+  const summary = !chosen.length ? "any" : chosen.length === 1 ? options.find((o) => o.key === chosen[0])?.label : `${chosen.length} chosen`;
+  return (
+    <div className="sf-dd" ref={box}>
+      <button type="button" className={chosen.length ? "on" : ""} onClick={() => setOpen((o) => !o)} aria-expanded={open}>
+        {label}: {summary} ▾
+      </button>
+      {open && (
+        <div className="sf-dd-menu" role="listbox" aria-multiselectable="true">
+          {options.map((o) => (
+            <label key={o.key}>
+              <input type="checkbox" checked={chosen.includes(o.key)} onChange={() => toggle(o.key)} />
+              <span>{o.label}</span> <span className="muted">({o.n})</span>
+            </label>
+          ))}
+          <div className="sf-dd-foot">
+            <span className="muted">Shows founders with any of the ticked</span>
+            {chosen.length > 0 && <button type="button" onClick={() => onChange([])}>Clear</button>}
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
 // ---------------------------------------------------------------- one card
 
 function Remark({ remark, onSave }) {
@@ -744,11 +782,17 @@ export default function StealthBoard() {
       {sheet && !loading && (
         <>
           <div className="filters sf-filters">
-            <div className="ai-pills" style={{ margin: 0 }}>
-              {[["filled", `Looked up (${counts.filled})`], ["waiting", `Waiting (${counts.waiting})`], ["other", `Can't look up (${counts.other})`], ["all", `All (${counts.all})`]].map(([k, l]) => (
-                <button key={k} className={show === k ? "on" : ""} onClick={() => refilter(() => setShow(k))}>{l}</button>
-              ))}
-            </div>
+            <select value={show} onChange={(e) => { const v = e.target.value; refilter(() => setShow(v)); }} aria-label="Lookup status">
+              <option value="filled">Looked up ({counts.filled})</option>
+              <option value="waiting">Waiting ({counts.waiting})</option>
+              <option value="other">Can&apos;t look up ({counts.other})</option>
+              <option value="all">All ({counts.all})</option>
+            </select>
+            {screen.options.length > 0 && (
+              <MultiSelect label={String(sheet.headers[screen.hlCol] || "Highlights").replace(/\s*-\s*tracxn$/i, "")}
+                options={screen.options} chosen={tags}
+                onChange={(next) => refilter(() => setTags(next))} />
+            )}
             <select value={mark} onChange={(e) => { const v = e.target.value; refilter(() => setMark(v)); }}>
               <option value="any">Any mark</option>
               <option value="unmarked">Not marked yet</option>
@@ -762,18 +806,6 @@ export default function StealthBoard() {
             </select>
             <input type="search" placeholder="Search name, company, school…" value={query} onChange={(e) => { const v = e.target.value; refilter(() => setQuery(v)); }} />
           </div>
-          {screen.options.length > 0 && (
-            <div className="sf-tags">
-              <span className="muted">{String(sheet.headers[screen.hlCol] || "Highlights")}:</span>
-              {screen.options.map((o) => (
-                <button key={o.key} className={tags.includes(o.key) ? "on" : ""}
-                  onClick={() => refilter(() => setTags((cur) => (cur.includes(o.key) ? cur.filter((t) => t !== o.key) : [...cur, o.key])))}>
-                  {o.label} ({o.n})
-                </button>
-              ))}
-              {tags.length > 0 && <button className="sf-clear" onClick={() => refilter(() => setTags([]))}>Clear</button>}
-            </div>
-          )}
           <p className="sf-keys">
             <kbd>←</kbd><kbd>→</kbd><kbd>↑</kbd><kbd>↓</kbd> move · <kbd>Space</kbd> Yes/No · <kbd>Y</kbd> / <kbd>N</kbd> mark and next · <kbd>Backspace</kbd> clear · <kbd>R</kbd> remark · <kbd>O</kbd> open LinkedIn
           </p>

@@ -172,3 +172,11 @@ pre.log { background: #1f1e1d; color: #eee; padding: 12px; border-radius: var(--
 .sf-sheet.on button { color: #fff; }
 .sf-sheet.on .sf-sheet-x { color: #aab3c2; }
 .sf-sheet.on .sf-sheet-x:hover { color: #ff9b91; }
+.sf-dd { position: relative; }
+.sf-dd > button.on { background: #1c2336; color: #fff; border-color: #1c2336; }
+.sf-dd-menu { position: absolute; z-index: 20; top: calc(100% + 4px); left: 0; min-width: 260px; max-height: 320px; overflow: auto;
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 8px 24px rgba(0,0,0,.12); padding: 6px; }
+.sf-dd-menu label { display: flex; gap: 8px; align-items: center; padding: 5px 8px; border-radius: 6px; cursor: pointer; white-space: nowrap; }
+.sf-dd-menu label:hover { background: var(--side); }
+.sf-dd-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; border-top: 1px solid var(--line); margin-top: 4px; padding: 6px 8px 2px; font-size: 12px; }
+.sf-dd-foot button { padding: 2px 8px; font-size: 12px; }
