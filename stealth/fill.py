@@ -334,6 +334,27 @@ def is_error_item(it: dict) -> bool:
     return bool(it.get("error") or it.get("errorMessage")) and not _get(it, "headline", "experience", "positions")
 
 
+# Words an actor uses when it refuses because of its free-tier cap, credit or plan.
+REFUSAL = re.compile(r"free[- ]?(tier|plan|user|account)|limit|upgrade|quota|paid plan|insufficient|credit|exceed|subscri", re.I)
+
+
+def refusal(items: list[dict], urls: list[str], found: dict) -> str | None:
+    """Why this whole run should be treated as the actor refusing (not as 'profiles not found'), else None.
+
+    A refusal must never mark rows: otherwise a blocked actor (e.g. harvestapi after its 200 free
+    profiles) would stamp every founder in the batch as "Profile not available".
+    """
+    if any(u in found and not is_error_item(found[u]) for u in urls):
+        return None  # at least one real profile came back: the actor works
+    for it in items:
+        msg = str(it.get("error") or it.get("errorMessage") or it.get("message") or "")
+        if REFUSAL.search(msg):
+            return f"Apify actor refused: {msg[:200]}"
+    if len(urls) >= 3:
+        return f"Apify returned no usable profile for any of {len(urls)} links (actor blocked or broken?)"
+    return None
+
+
 # ---------------------------------------------------------------- Gemini summary of About
 
 def ai_summaries(profiles: list[dict]) -> None:
@@ -473,6 +494,14 @@ def main() -> int:
     if month_left <= 0:  # applies to manual runs too: protects the free plan
         when = f" on {cycle['end']}" if cycle and cycle.get("end") else " next month"
         return finish(f"This month's batch is done ({state.get('done_month', 0)}). Next batch starts when Apify renews{when}.")
+    # Paused after a refusal: don't call the same actor again until the next Apify cycle (or until
+    # tomorrow after a temporary failure). Changing "actor" in config.json lifts the pause at once.
+    blocked = state.get("blocked") or {}
+    if blocked.get("actor") == cfg["actor"] and blocked.get("until") in (key, today):
+        when = "the next Apify cycle" if blocked.get("until") == key else "tomorrow"
+        return finish(f"Paused until {when}: {blocked.get('message', '')[:200]} No rows were changed.")
+    state.pop("blocked", None)
+
     room = min(args.count, month_left) if args.count > 0 else month_left
     todo = queue(data, cfg, today)[:room]
 
@@ -486,22 +515,26 @@ def main() -> int:
         urls = [u for _, _, u in part]
         try:
             items, finished = run_actor(cfg, urls, token)
-            found, err = match_items(items, urls), ""
+            found = match_items(items, urls)
         except StopRun as exc:
             errors.append(str(exc))
             break
-        except FetchError as exc:
-            found, finished, err = None, False, str(exc)
-            errors.append(err)
-        written = process(data, part, found, finished, err, today, batch)
+        except FetchError as exc:  # Apify down or run failed: leave the rows alone, try again tomorrow
+            errors.append(str(exc))
+            state["blocked"] = {"actor": cfg["actor"], "until": today, "message": str(exc)[:300]}
+            break
+        why = refusal(items, urls, found)
+        if why:  # actor refused (free limit, plan, broken): leave the rows alone until the next cycle
+            errors.append(why)
+            state["blocked"] = {"actor": cfg["actor"], "until": key, "message": why}
+            break
+        written = process(data, part, found, finished, "", today, batch)
         looked = sum(1 for e in written if e["status"] != "error")  # only returned profiles are billed
         filled += sum(1 for e in written if e["status"] == "ok")
         looked_total += looked
         state["done_today"] = state.get("done_today", 0) + looked
         state["done_month"] = state.get("done_month", 0) + looked
         write_json(data / "state.json", state)  # progress survives a timeout
-        if found is None:
-            break  # Apify trouble: stop this run, rows are retried next time
     state["filled_total"] = state.get("filled_total", 0) + filled
     note = (f"Done: {filled} filled, {looked_total - filled} not found, {len(todo) - looked_total} left for retry."
             if not errors or looked_total else "Stopped: " + errors[0][:200])

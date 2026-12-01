@@ -142,20 +142,76 @@ class RunTests(unittest.TestCase):
             self.run_main(tmp, count=1)
             self.assertEqual(list(self.profiles(tmp)), ["4"])
 
-    def test_temporary_error_is_retried_another_day(self):
+    def no_rows_changed(self, tmp):
+        self.assertFalse((tmp / "sheets" / "s1" / "profiles.json").exists())
+        self.assertEqual([r for _, r, _ in fill.queue(tmp, fill.DEFAULT_CONFIG, "2099-01-01")], [4, 5, 6])
+        self.assertEqual(self.state(tmp)["done_month"], 0)
+
+    def test_apify_down_leaves_rows_and_retries_tomorrow(self):
         with tempfile.TemporaryDirectory() as d:
             tmp = Path(d)
             self.make_repo(tmp)
             def busy(cfg, urls, token):
-                raise fill.FetchError("busy")
+                raise fill.FetchError("Apify run ended FAILED with no results")
             self.run_main(tmp, actor=busy)
+            self.no_rows_changed(tmp)
+            self.run_main(tmp, actor=lambda *a: self.fail("paused for today"))
+            self.assertIn("Paused until tomorrow", self.state(tmp)["runs"][0]["note"])
+            st = self.state(tmp)
+            st["blocked"]["until"] = "2000-01-01"  # it is now "tomorrow"
+            (tmp / "state.json").write_text(json.dumps(st))
+            self.run_main(tmp)
+            self.assertEqual(self.profiles(tmp)["4"]["status"], "ok")
+            self.assertNotIn("blocked", self.state(tmp))
+
+    def test_free_limit_refusal_changes_nothing_and_pauses_for_the_cycle(self):
+        # What harvestapi may do after its 200 free profiles: error items instead of profiles.
+        msg = "Free plan users are limited to 200 profiles in total. Please upgrade to a paid plan."
+        for items in ([{"error": msg}], [{"error": msg, "query": u} for u in ["a", "b", "c"]], [{"message": msg}]):
+            with tempfile.TemporaryDirectory() as d:
+                tmp = Path(d)
+                self.make_repo(tmp)
+                self.run_main(tmp, actor=lambda cfg, urls, token, it=items: (it, True))
+                self.no_rows_changed(tmp)
+                st = self.state(tmp)
+                self.assertIn("refused", st["last_error"]["message"])
+                self.assertEqual(st["blocked"]["until"], CYCLE["start"])
+                self.run_main(tmp, actor=lambda *a: self.fail("must not call the refusing actor again"))
+                self.assertIn("Paused until the next Apify cycle", self.state(tmp)["runs"][0]["note"])
+                self.assertIn("No rows were changed", self.state(tmp)["runs"][0]["note"])
+                self.run_main(tmp, cycle=dict(CYCLE, start="2027-01-03"))  # credit renewed: tries again
+                self.assertEqual(self.profiles(tmp)["4"]["status"], "ok")
+
+    def test_empty_answer_for_many_links_is_a_refusal(self):
+        with tempfile.TemporaryDirectory() as d:
+            tmp = Path(d)
+            self.make_repo(tmp)
+            self.run_main(tmp, actor=lambda cfg, urls, token: ([], True))  # 3 links, nothing back
+            self.no_rows_changed(tmp)
+            self.assertIn("no usable profile", self.state(tmp)["last_error"]["message"])
+
+    def test_switching_actor_lifts_the_pause(self):
+        with tempfile.TemporaryDirectory() as d:
+            tmp = Path(d)
+            self.make_repo(tmp)
+            self.run_main(tmp, actor=lambda cfg, urls, token: ([], True))
+            (tmp / "config.json").write_text(json.dumps({"per_month": 199, "actor": "up2data/linkedin-profile-scraper"}))
+            self.run_main(tmp)
+            self.assertEqual(self.profiles(tmp)["4"]["status"], "ok")
+
+    def test_real_not_found_still_recorded(self):
+        with tempfile.TemporaryDirectory() as d:
+            tmp = Path(d)
+            self.make_repo(tmp)
+            self.run_main(tmp)  # asha-test comes back; the other two genuinely don't
             prof = self.profiles(tmp)
-            self.assertEqual(prof["4"]["status"], "error")
-            self.assertNotIn("batch", prof["4"])
-            self.assertEqual(self.state(tmp)["done_month"], 0)  # nothing billed
-            today = prof["4"]["tried_on"]
-            self.assertEqual([r for _, r, _ in fill.queue(tmp, fill.DEFAULT_CONFIG, "2099-01-01")], [4, 5, 6])
-            self.assertEqual([r for _, r, _ in fill.queue(tmp, fill.DEFAULT_CONFIG, today)], [])
+            self.assertEqual((prof["4"]["status"], prof["5"]["status"], prof["6"]["status"]), ("ok", "not_found", "not_found"))
+            self.assertNotIn("blocked", self.state(tmp))
+        with tempfile.TemporaryDirectory() as d:  # a single private profile is "not found", not a refusal
+            tmp = Path(d)
+            self.make_repo(tmp)
+            self.run_main(tmp, count=1, actor=lambda cfg, urls, token: ([{"error": "Profile is private"}], True))
+            self.assertEqual(self.profiles(tmp)["4"]["status"], "not_found")
 
     def test_run_cut_short_retries_missing(self):
         with tempfile.TemporaryDirectory() as d:
