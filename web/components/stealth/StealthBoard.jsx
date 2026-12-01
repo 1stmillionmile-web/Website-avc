@@ -773,7 +773,7 @@ export default function StealthBoard() {
         <span><b>{counts.filled}</b> looked up · <b>{counts.waiting}</b> waiting{counts.other ? <> · {counts.other} can&apos;t be looked up</> : null}</span>
         {fcFirst ? (
           <span>
-            Firecrawl: <b>{fcToday}</b> of {info.config.fc_per_day} today · taken from the top of the oldest sheet
+            Firecrawl: <b>{fcToday}</b>{info.config.fc_per_day > 0 ? ` of ${info.config.fc_per_day}` : ""} looked up today · as many as the credits allow, from the top of the oldest sheet; carries on when credits renew
             {fcCredits != null && <> · credits left: {fcCredits}</>}
             {" "}· Apify is the backup ({st.done_month || 0} of {perMonth} this cycle{cycleEnd ? `, renews ${cycleEnd}` : ""})
           </span>

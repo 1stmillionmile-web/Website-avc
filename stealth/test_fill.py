@@ -170,8 +170,10 @@ class RunTests(unittest.TestCase):
              mock.patch.object(fill, "run_actor", side_effect=apify), \
              mock.patch.object(fill, "apify_cycle", return_value=CYCLE), \
              mock.patch.dict("os.environ", {"APIFY_TOKEN": "x", "FIRECRAWL_KEY": "fc-x", "GEMINI_API_KEY": ""}), \
-             mock.patch.object(sys, "argv", ["fill.py", "--data", str(tmp)]):
+             mock.patch.object(fill.time, "sleep", side_effect=self.slept.append),              mock.patch.object(sys, "argv", ["fill.py", "--data", str(tmp)]):
             fill.main()
+
+    slept = []
 
     FC_PERSON = {"success": True, "data": {"alexandria": [{"provider": "blitzapi", "data": {"found": True, "person": {
         "full_name": "Asha Test", "headline": "Founder", "connections_count": 700, "about_me": "Building tools. More.",
@@ -219,7 +221,53 @@ class RunTests(unittest.TestCase):
                 return fill.StopRun('Firecrawl credits used up (HTTP 402). {"code":"insufficient_credits"}')
             self.run_fc(tmp, refuse, apify=lambda cfg, urls, token: ([], True))  # apify also empty -> refusal
             self.no_rows_changed(tmp)
-            self.assertEqual(self.state(tmp)["firecrawl"]["blocked"]["until"], self.state(tmp)["firecrawl"]["today"][:7])
+            self.assertNotIn("blocked", self.state(tmp)["firecrawl"])  # no month-long pause: next run checks credits again
+            calls = []
+            self.run_fc(tmp, lambda u: calls.append(u) or self.FC_MISS, apify=lambda cfg, urls, token: ([], True))
+            self.assertTrue(calls)  # tried again straight away
+
+    def test_rate_limit_is_waited_out(self):
+        with tempfile.TemporaryDirectory() as d:
+            tmp = Path(d)
+            self.make_repo(tmp)
+            (tmp / "config.json").write_text(json.dumps({"per_month": 199, "firecrawl": {"per_day": 0}}))
+            hits = {"n": 0}
+            def answer(u):
+                hits["n"] += 1
+                if hits["n"] == 2:  # the 2nd request is over the per-minute limit
+                    return fill.RateLimited(58, "Rate limit exceeded. retry after 56s")
+                return self.FC_PERSON if "asha-test" in u else self.FC_MISS
+            self.slept.clear()
+            self.run_fc(tmp, answer)
+            prof = self.profiles(tmp)
+            self.assertEqual(sorted(prof), ["4", "5", "6"])  # all done, none skipped
+            self.assertIn(58, self.slept)  # waited as Firecrawl asked
+            self.assertNotIn("blocked", self.state(tmp)["firecrawl"])
+
+    def test_same_person_never_looked_up_twice(self):
+        with tempfile.TemporaryDirectory() as d:
+            tmp = Path(d)
+            self.make_repo(tmp)
+            (tmp / "config.json").write_text(json.dumps({"per_month": 199, "firecrawl": {"per_day": 0}}))
+            path = tmp / "sheets" / "s1" / "rows.json"
+            rows = json.loads(path.read_text())
+            rows["rows"].append({"r": 7, "cells": ["Asha again", "linkedin.com/in/asha-test/?utm=x"]})  # duplicate
+            path.write_text(json.dumps(rows))
+            calls = []
+            self.run_fc(tmp, lambda u: calls.append(u) or (self.FC_PERSON if "asha-test" in u else self.FC_MISS))
+            self.assertEqual(sum("asha-test" in u for u in calls), 1)  # looked up once
+            prof = self.profiles(tmp)
+            self.assertEqual((prof["7"]["status"], prof["7"]["source"], prof["7"]["name"]), ("ok", "saved", "Asha Test"))
+            # Delete the sheet and upload it again: everyone comes from the saved results, nothing is looked up.
+            import shutil
+            shutil.rmtree(tmp / "sheets" / "s1")
+            (tmp / "sheets" / "s2").mkdir()
+            (tmp / "sheets" / "s2" / "rows.json").write_text(json.dumps(rows))
+            (tmp / "sheets" / "index.json").write_text(json.dumps({"sheets": [{"id": "s2", "name": "Again"}]}))
+            self.run_fc(tmp, lambda u: self.fail(f"looked up again: {u}"))
+            again = json.loads((tmp / "sheets" / "s2" / "profiles.json").read_text())["profiles"]
+            self.assertEqual({k: v["status"] for k, v in again.items()}, {"4": "ok", "5": "not_found", "6": "not_found", "7": "ok"})
+            self.assertIn("filled from saved results", self.state(tmp)["runs"][0]["note"])
 
     def no_rows_changed(self, tmp):
         self.assertFalse((tmp / "sheets" / "s1" / "profiles.json").exists())

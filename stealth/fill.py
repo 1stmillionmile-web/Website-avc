@@ -508,8 +508,11 @@ def main() -> int:
 
     if args.probe:
         return probe_firecrawl(cfg, args.probe)
+    # Anyone already looked up (in any sheet, even a deleted one) is filled from the saved result: no cost.
+    reused = reuse_saved(data, cfg, today)
+    saved_note = f"{reused} filled from saved results (no lookup). " if reused else ""
     if not queue(data, cfg, today):
-        return finish("Nothing waiting: every row with a LinkedIn link is looked up.")
+        return finish(saved_note + "Nothing waiting: every row with a LinkedIn link is looked up.", filled=reused)
 
     # Sources in order (config "providers"). A source that is missing, paused or out of credit is
     # skipped and the next one is tried; a source that worked (or reached its daily limit) ends the run.
@@ -526,8 +529,11 @@ def main() -> int:
         filled_all += filled
         if outcome == "done":
             break
+    after = reuse_saved(data, cfg, today)  # the same person listed twice: second copy from the first lookup
+    if reused + after:
+        notes.insert(0, f"{reused + after} filled from saved results (no lookup)")
     state["filled_total"] = state.get("filled_total", 0) + filled_all
-    return finish(" | ".join(notes), filled=filled_all, errors=all_errors)
+    return finish(" | ".join(notes), filled=filled_all + reused + after, errors=all_errors)
 
 
 def apify_source(data: Path, cfg: dict, state: dict, today: str, count: int):
@@ -561,7 +567,7 @@ def apify_source(data: Path, cfg: dict, state: dict, today: str, count: int):
     state.pop("blocked", None)
 
     room = min(count, month_left) if count > 0 else month_left
-    todo = queue(data, cfg, today)[:room]
+    todo = unique_rows(queue(data, cfg, today))[:room]
 
     batch = key
     size = max(1, int(cfg["batch_size"]))
@@ -604,10 +610,18 @@ FC_DEFAULT = {
     "endpoint": "https://api.firecrawl.dev/v2/scrape",
     "credits_endpoint": "https://api.firecrawl.dev/v2/team/credit-usage",
     "provider": "blitzapi", "capability": "people/enrich", "option": "person_linkedin_url",
-    "per_day": 20,  # lookups per day
+    "per_day": 0,  # 0 = no daily cap: use whatever credits there are
     "credits_per_profile": 1,  # what one lookup costs this account (a miss costs nothing)
     "keep_credits": 5,  # never spend the last few credits
+    "gap_seconds": 6.5,  # free plan allows ~10 requests a minute: stay just under it
+    "max_waits": 6,  # times to wait out a rate limit for one lookup before stopping for this run
 }
+
+
+class RateLimited(RuntimeError):
+    def __init__(self, wait: float, message: str):
+        super().__init__(message)
+        self.wait = wait
 
 
 def fc_keys() -> list[tuple[str, str]]:
@@ -620,6 +634,18 @@ def fc_cfg(cfg: dict) -> dict:
     return {**FC_DEFAULT, **(cfg.get("firecrawl") or {})}
 
 
+def _retry_after(detail: str, headers) -> float:
+    try:
+        v = float((headers or {}).get("Retry-After") or 0)
+    except (TypeError, ValueError):
+        v = 0
+    m = re.search(r"retry after (\d+)\s*s", detail or "", re.I)
+    return max(v, float(m.group(1)) if m else 0, 5.0) + 2
+
+
+NO_CREDITS = re.compile(r"insufficient[_ ]credits|credits? (?:are |is )?(?:used up|exhausted)|not enough credits|payment required", re.I)
+
+
 def fc_request(url: str, key: str, body=None, timeout: int = 120):
     req = urllib.request.Request(url, method="POST" if body is not None else "GET",
                                  data=json.dumps(body).encode("utf-8") if body is not None else None,
@@ -629,19 +655,33 @@ def fc_request(url: str, key: str, body=None, timeout: int = 120):
             return json.loads(resp.read().decode("utf-8"))
     except urllib.error.HTTPError as exc:
         detail = exc.read().decode("utf-8", errors="replace")[:300]
+        if exc.code == 429:  # too many requests a minute: wait, not "out of credits"
+            raise RateLimited(_retry_after(detail, exc.headers), f"Firecrawl rate limit (HTTP 429). {detail}") from exc
         if exc.code in (401, 403):
             raise StopRun(f"Firecrawl refused the key (HTTP {exc.code}). Check the FIRECRAWL_KEY secret. {detail}") from exc
-        if exc.code == 402 or REFUSAL.search(detail):
+        if exc.code == 402 or NO_CREDITS.search(detail):
             raise StopRun(f"Firecrawl credits used up (HTTP {exc.code}). {detail}") from exc
         raise FetchError(f"Firecrawl HTTP {exc.code}: {detail}") from exc
     except (urllib.error.URLError, TimeoutError, ValueError) as exc:
         raise FetchError(f"Firecrawl did not answer: {exc}") from exc
 
 
+def fc_patient(call, fc: dict):
+    """Run a Firecrawl call, waiting out rate limits (up to max_waits times)."""
+    for attempt in range(int(fc["max_waits"]) + 1):
+        try:
+            return call()
+        except RateLimited as exc:
+            if attempt >= int(fc["max_waits"]):
+                raise FetchError(f"Firecrawl kept rate-limiting: {exc}") from exc
+            log(f"  rate limit: waiting {exc.wait:.0f}s")
+            time.sleep(exc.wait)
+
+
 def fc_credits(fc: dict, key: str):
     """Credits left on the Firecrawl account, or None if Firecrawl doesn't say."""
     try:
-        d = (fc_request(fc["credits_endpoint"], key, timeout=60) or {}).get("data") or {}
+        d = (fc_patient(lambda: fc_request(fc["credits_endpoint"], key, timeout=60), fc) or {}).get("data") or {}
     except FetchError as exc:
         log(f"  could not read Firecrawl credits: {exc}")
         return None
@@ -660,7 +700,7 @@ def fc_result(resp) -> dict:
 def fc_lookup(fc: dict, url: str, key: str) -> dict:
     """One profile. Returns a person dict (with "url"), or {"error":..., "url":...} for a miss."""
     body = {"alexandria": {"provider": fc["provider"], "capability": fc["capability"], "options": {fc["option"]: url}}}
-    return fc_parse(fc_request(fc["endpoint"], key, body), url)
+    return fc_parse(fc_patient(lambda: fc_request(fc["endpoint"], key, body), fc), url)
 
 
 def fc_parse(raw, url: str) -> dict:
@@ -669,8 +709,10 @@ def fc_parse(raw, url: str) -> dict:
     if err:
         msg = err.get("message") if isinstance(err, dict) else str(err)
         code = err.get("code", "") if isinstance(err, dict) else ""
-        if REFUSAL.search(f"{code} {msg}"):
-            raise StopRun(f"Firecrawl refused: {msg}")
+        if NO_CREDITS.search(f"{code} {msg}"):
+            raise StopRun(f"Firecrawl credits used up: {msg}")
+        if re.search(r"rate[_ ]?limit", f"{code} {msg}", re.I):
+            raise FetchError(f"Firecrawl rate limit: {msg}")
         return {"error": str(msg or "Not found")[:200], "url": url, "found": False}
     d = r.get("data") if isinstance(r.get("data"), dict) else r
     if d.get("found") is False:
@@ -680,7 +722,11 @@ def fc_parse(raw, url: str) -> dict:
 
 
 def firecrawl_source(data: Path, cfg: dict, state: dict, today: str, count: int):
-    """Look up rows with Firecrawl, up to per_day a day. Returns (outcome, note, errors, filled)."""
+    """Look up as many rows as the Firecrawl credits allow (optionally capped per day).
+
+    Out of credits is not a long pause: every run checks the credits again, so lookups carry on the
+    day the account renews. Returns (outcome, note, errors, filled).
+    """
     fc = fc_cfg(cfg)
     keys = fc_keys()
     if not keys:
@@ -689,10 +735,9 @@ def firecrawl_source(data: Path, cfg: dict, state: dict, today: str, count: int)
     if fs.get("today") != today:
         fs.update(today=today, done_today=0)
     blocked = fs.get("blocked") or {}
-    if blocked.get("until") in (today, today[:7]) and blocked.get("keys") == len(keys):
-        when = "next month" if blocked["until"] == today[:7] else "tomorrow"
-        return "unavailable", f"Paused until {when}: {blocked.get('message', '')[:200]}", [], 0
-    fs.pop("blocked", None)  # a new key was added, or the pause is over
+    if blocked.get("until") == today and blocked.get("keys") == len(keys):  # only same-day pauses (Firecrawl down)
+        return "unavailable", f"Paused until tomorrow: {blocked.get('message', '')[:200]}", [], 0
+    fs.pop("blocked", None)
     # Several Firecrawl accounts can be used (FIRECRAWL_KEY, FIRECRAWL_KEY2, ...): keep those with credits left.
     usable, credits_by_key, bad = [], {}, []
     for name, key in keys:
@@ -703,23 +748,25 @@ def firecrawl_source(data: Path, cfg: dict, state: dict, today: str, count: int)
             continue
         credits_by_key[name] = credits
         if credits is None or credits > fc["keep_credits"]:
-            usable.append((name, key, credits))
+            usable.append([name, key, credits])
+        time.sleep(1)
     fs["credits_left"] = credits_by_key
     if not usable:
-        msg = "; ".join(bad) or f"no Firecrawl credits left ({credits_by_key})"
-        fs["blocked"] = {"until": today[:7] if not bad else today, "message": msg[:300], "keys": len(keys)}
-        return "unavailable", f"Firecrawl not usable: {msg[:200]}", bad, 0
-    room = int(fc["per_day"]) - fs.get("done_today", 0)
+        msg = "; ".join(bad) or f"no Firecrawl credits left ({credits_by_key}); carries on when they renew"
+        return "unavailable", f"Firecrawl not usable now: {msg[:200]}", bad, 0
+    per_day = int(fc["per_day"] or 0)
+    room = per_day - fs.get("done_today", 0) if per_day > 0 else 10 ** 6
     if all(c is not None for _, _, c in usable):
         room = min(room, sum(int((c - fc["keep_credits"]) // max(1, fc["credits_per_profile"])) for _, _, c in usable))
     if room <= 0:
-        return "done", f"Daily limit reached ({fc['per_day']}).", [], 0
+        return "done", f"Daily limit reached ({per_day}).", [], 0
     if count > 0:
         room = min(room, count)
-    todo = queue(data, cfg, today)[:room]
-    log(f"Firecrawl: looking up {len(todo)} profile(s).")
+    todo = unique_rows(queue(data, cfg, today))[:room]
+    log(f"Firecrawl: looking up {len(todo)} profile(s), about {len(todo) * fc['gap_seconds'] / 60:.0f} min.")
     filled = looked_total = 0
     errors: list[str] = []
+    batch = today[:7]
     for i in range(0, len(todo), 10):  # save after every 10
         part = todo[i:i + 10]
         items, stop = [], None
@@ -739,14 +786,14 @@ def firecrawl_source(data: Path, cfg: dict, state: dict, today: str, count: int)
                 break
             except FetchError as exc:
                 errors.append(str(exc))
-                fs["blocked"] = {"until": today, "message": str(exc)[:300]}
+                fs["blocked"] = {"until": today, "message": str(exc)[:300], "keys": len(keys)}
                 stop = ""
                 break
+            time.sleep(float(fc["gap_seconds"]))
         done_part = part[:len(items)]
         if done_part:
             urls = [u for _, _, u in done_part]
-            written = process(data, done_part, match_items(items, urls), True, "", today,
-                              state.get("month") or today[:7], "firecrawl")
+            written = process(data, done_part, match_items(items, urls), True, "", today, batch, "firecrawl")
             looked = sum(1 for e in written if e["status"] != "error")
             filled += sum(1 for e in written if e["status"] == "ok")
             looked_total += looked
@@ -756,11 +803,58 @@ def firecrawl_source(data: Path, cfg: dict, state: dict, today: str, count: int)
         if stop is not None:
             if stop:
                 errors.append(stop)
-                fs["blocked"] = {"until": today[:7], "message": stop[:300], "keys": len(keys)}
             break
     if errors and not looked_total:
         return "unavailable", "Stopped: " + errors[0][:200], errors, 0
     return "done", f"Done: {filled} filled, {looked_total - filled} not found.", errors, filled
+
+
+# ---------------------------------------------------------------- never look the same person up twice
+
+def unique_rows(todo: list) -> list:
+    """One entry per LinkedIn profile: a person listed twice is looked up once (the other copy is
+    filled from the saved result by reuse_saved)."""
+    seen, out = set(), []
+    for sid, r, url in todo:
+        s = slug_of(url)
+        if s not in seen:
+            seen.add(s)
+            out.append((sid, r, url))
+    return out
+
+
+def saved_results(data: Path) -> dict:
+    """slug -> final result (found or not found) from cache.json plus every sheet's profiles."""
+    cache = read_json(data / "cache.json", {}).get("profiles", {})
+    for sheet in read_json(data / "sheets" / "index.json", {"sheets": []}).get("sheets", []):
+        for e in read_json(data / "sheets" / str(sheet.get("id")) / "profiles.json", {"profiles": {}}).get("profiles", {}).values():
+            s = slug_of(e.get("url", ""))
+            if s and e.get("status") in ("ok", "not_found") and e.get("source") != "saved":
+                if s not in cache or e.get("filled_at", "") > cache[s].get("filled_at", ""):
+                    cache[s] = e
+    return cache
+
+
+def reuse_saved(data: Path, cfg: dict, today: str) -> int:
+    """Fill waiting rows whose LinkedIn profile was already looked up (any sheet, or a deleted one),
+    without spending anything. Also keeps cache.json (the memory that survives sheet deletes) current."""
+    cache = saved_results(data)
+    if cache:
+        write_json(data / "cache.json", {"profiles": cache, "updated_at": datetime.now(IST).isoformat(timespec="seconds")})
+    by_sheet: dict[str, dict] = {}
+    n = 0
+    for sid, r, url in queue(data, cfg, "0000-00-00"):  # every waiting row, retries included
+        hit = cache.get(slug_of(url))
+        if not hit:
+            continue
+        book = by_sheet.setdefault(sid, read_json(data / "sheets" / sid / "profiles.json", {"profiles": {}}))
+        book["profiles"][str(r)] = {**hit, "url": url, "source": "saved", "looked_up_by": hit.get("source", ""),
+                                    "reused_on": today}
+        n += 1
+    for sid, book in by_sheet.items():
+        book["updated_at"] = datetime.now(IST).isoformat(timespec="seconds")
+        write_json(data / "sheets" / sid / "profiles.json", book)
+    return n
 
 
 def probe_firecrawl(cfg: dict, url: str) -> int:

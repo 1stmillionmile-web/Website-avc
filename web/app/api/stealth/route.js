@@ -29,7 +29,7 @@ export async function GET(req) {
       },
       config: {
         providers: config.providers || ["apify"],
-        fc_per_day: config.firecrawl?.per_day ?? 20,
+        fc_per_day: config.firecrawl?.per_day ?? 0,
         per_month: config.per_month ?? 199,
         actor: config.actor || "",
       },
