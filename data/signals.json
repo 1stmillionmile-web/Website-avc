@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "aa2e35c078bd",
+      "date": "2026-12-01",
+      "published": "2026-12-01T13:57:00+00:00",
+      "title": "AI-Powered proptech estaie selected for Google for Startups Accelerator following series of international accolades",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNU3MzTUlSaU1lQzdvek4ycHVUaUtHWTZyTDJoVHk2bkxqekhrSk9fZW1KZnlJTDNvSFFwbWFtYjd1ZW9aNnd0Mkx3N0dPXzFEZnNRY2ZIMXBNU1ppVGhodXlqV004UkNBNWJTcjF0Q2xCcHRGZnN2WE9VaDRIZzZiSjZ3b1R3aXczUHVRQVUyMm12Q1pNOTdxbHItNVlhWjJrdTFyQzJkcmlPTU51cHNBS1hmc2NkVXRWRkZLa1pzRDdscVk4MWFtUmpuT0NyZkRVUngtOENmOHd6cHVkTjZuUHIwT3d4M0swTE1LdUFlT19uZWNJcDZ5NjQwel85bjVlaTFSek0tQXE?oc=5",
+      "source": "Google for Startups Accelerator India",
+      "publisher": "Zawya",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
+      "id": "d6f9272b7dd3",
+      "date": "2026-12-01",
+      "published": "2026-12-01T09:37:01+00:00",
+      "title": "Capria Ventures Secures Commitment from Startup India Fund of Funds 2.0 of DPIIT Managed by SIDBI, for its INR 800 Crore India Fund III",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOLVJpSG42U25IcTZnX1FNMmFmMXdmUDZuSk5hYl9ESWRYX3BLMHUzSEhkSDhuT05mWVI5VHR0SnYySFRVWkd2RTAyZllMZUoxZUdkTUxfdVZ1eXRYYllGRGpNUzVYb0RaNXctTEMwQXVVaEZHUlZvVXBCbTExQVdyLUdWd1JaSmowSHIzWVQtRENVQ2hEa2F4SE1JYnZOUUdHQUFwR3Q5bGFGVUFCSUY1RFRRdUNXbnRpNVZYQWJhR0VaeVI5aFRvWWV2OU9Ec1EyZDFKNUlSYWMzOWFWbEcyNnByRXB0NlVBU0ZoU0EyaWJlN1NuUzQzVkhsWlkzaVJQVnI3MDA1OXhCbTU0djVr0gGTAkFVX3lxTE5Scjc3VU5POW9USkJ4WW80NjhENl8xdHl5RHhKcWx2akdzNFcxTnYzTHpwTzdTTTE2RU52bzVWSG1YRHByZmt3YnhPWmtDc0dBRHFLaHdRUUd2UWVHblFHdHBHek5CTGRPeXhUMURPQndMR3EyYksxX25aMGRXbHBkM1doV3d0bHljbTVpdzk0S0YtOU5LXzdRR1lTQ2JRemJFbXAzb0JfaHdXUjJUYThGZHVVTExrbWg4Ymhzdy1GbDFfRUZWRGdYOU0wekR6MEJveDF2Z1dFd0FtS2VpX1ZybjdUMzVOTEFNYk1FSXRmUXpvOE5jSld3eFN5OU5GWEw3XzU3cTdKNW81OXdTelJ6Vy1J?oc=5",
+      "source": "DPIIT National Startup Awards",
+      "publisher": "The Tribune",
+      "region": "india",
+      "sectors": [],
+      "kind": "grant"
+    },
+    {
+      "id": "af5c0b2ecc9b",
+      "date": "2026-12-01",
+      "published": "2026-12-01T05:02:05+00:00",
+      "title": "\"To Win In India, AI Models Must Be Extremely Affordable,\" Says Peak XV's Rajan Anandan",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeS10XzRXeGV5OUNFWWR2eWdVMFBFNXBCRlA5bjI2c05SMGFFMjFzUlVMRE9tTzl6T2laUF85aWtseDRKaUdOUmhTOWZwY0hSNXlFSWpWa0lrVk9zWC1ubmZJOTYxbUVEUlhzRjd1OXpld1gwTGJzamp4NTRTTjBacTNxLW05T1hiVkdEZ1poRmFnWGxUS0w3STZEbkVZYmd6R2R4N2RKNXJCeTl4NElxS2RuZDUxTWVvbnJJRmlpNzdEdw?oc=5",
+      "source": "Peak XV Surge",
+      "publisher": "BW Disrupt",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
       "id": "2c1d20f1bafd",
       "date": "2026-11-30",
       "published": "2026-11-30T07:02:00+00:00",
@@ -22,6 +58,18 @@
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOHlMX0JlcmE1SUp2UWs1ckVjN1NLTjJuakFGN1YzVm9jU2VTMnB4TU5jRlM2c1FSNVZ3NHZ6QVRpaFpXVUxoT2lTWVI3ZnR0amtjaWtBdHhjUUhlcmxvUW0wYmxkMEdBZFpoRXlLX0g4aWhxOHdZcXVIbEpSUFkzWVNCbnctTkZtelYtOVQxWlFtemtJS0s4YzJRZlE5UkhwMkF3Y09maElqNHB4akxBRDdpemx5VHFvbzh5RXhCbHNDV0xQN2tlZDFB0gHPAUFVX3lxTFBaVm1WV2NvbTJ0QXJIMHRaUjdvdW9pNDYzU19tT3M4VDBVc3JtN0QtZHEtRXdLanNoOUkxMGZRTTFkdE5ia1ZDZy1QZ1RacXpyTHEwRTBGQ2h3TDRoNW54MnJob2NXeWY0VkNwV0pfWUZlbHVMdWZHX3J2NEh5WlVGaUtVdTlFSE9qR0dsbzV3T3BTZnh4Sl9ydzYxOExtWERNREtrd253eEVIem01c1J0dWNkWHRncjdOalZpdXFYVUxFRlpxbDBnOFN4YmlLTQ?oc=5",
       "source": "Peak XV Surge",
       "publisher": "Business Standard",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
+      "id": "1cdae20d3ab2",
+      "date": "2026-11-28",
+      "published": "2026-11-28T08:00:00+00:00",
+      "title": "Surat: SGCCI and i-Hub Gujarat organized 'Startup Demo Day 4.0', three startups presented business ideas",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxObXRmU3JRdV9VT1VDTFhfZGt5Y2xMbF9GTFF4OW1ldGs2enJCaWNFNHlkYm13SEdRT2xTQ29qTTI4U3ZlWFJjRjJLVl83YjlhNnBqUWtKZy12N01SbzNBVEFyS0o0ZGNUYzRHS1phdDU4WUEySVVybkp0bDhZRHppMGhLQllfR2ZwVmdOcWtfUm5acE1mNllnYnM5cjFrcEFXZmVsb19wSzlDTFNCclhjZlFMeHp2YVVoTGRnN2hkRDducjQ5cG5OV2I3STdMU2t6V2lkbTJvQldXRDVVZEdFdno3b3J5Y0daWTE0MThHZEM4cFByNUw3aGdTUFR3RDBoaVY3VlNKSEZaWENpYlFoc0QwdFFkZnVV?oc=5",
+      "source": "Demo days India",
+      "publisher": "Dailyhunt",
       "region": "india",
       "sectors": [],
       "kind": "accelerator"

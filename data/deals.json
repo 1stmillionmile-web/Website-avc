@@ -2,6 +2,344 @@
   "schema": 1,
   "deals": [
     {
+      "id": "ixana-2026-12-01",
+      "date": "2026-12-01",
+      "startup": "Ixana",
+      "website": "",
+      "sector": "Deeptech",
+      "industry": "Semiconductor wireless communication chips",
+      "stage": "Undisclosed",
+      "amount": "$16 Mn",
+      "amount_inr_cr": 140.8,
+      "investors": [],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Inc42",
+      "source_url": "https://inc42.com/buzz/ixana-nets-16-mn-to-build-a-new-wireless-layer-for-wearables/",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/ixana-nets-16-mn-to-build-a-new-wireless-layer-for-wearables/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/ixana-raises-16m-to-power-the-next-generation-of-ai-wearables"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-02"
+    },
+    {
+      "id": "soket-ai-2026-12-01",
+      "date": "2026-12-01",
+      "startup": "Soket AI",
+      "website": "",
+      "sector": "Deeptech",
+      "industry": "Frontier AI foundation models",
+      "stage": "Seed",
+      "amount": "$27 Mn",
+      "amount_inr_cr": 237.6,
+      "investors": [
+        "IndiaAI Mission",
+        "Bajaj Finance",
+        "Pennant Technologies",
+        "Finvolve"
+      ],
+      "lead_investor": "IndiaAI Mission",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Inc42",
+      "source_url": "https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model/",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model/"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/news/soket-ai-raises-27-mn-seed-round-12856725"
+        },
+        {
+          "name": "BW Disrupt",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMENhS1lWYUh0RW5qZGVuUm5iYk1UNllscW5PeGNxNng2NC1WSllVcVJMTHhHLXhtdW0yOVV4QUd0UnRIZU5KaEhYTzA2cmZmSnFGT0l5Rl96U1dmSU90Q19zSlhlNU1wMm1teDg5X1JGRDhwcm4ydkxIV2JwOEhxcHBQeG0ySFhOaVdIdk43Nk5MQW5NOGxmYTRHSzVJUVdwRW15S1dndzVnMFd5ZWw4Zg?oc=5"
+        },
+        {
+          "name": "Deccan Herald",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcTdXZElfLV8xeDdtU2VOdlZwSVYzRnZ1SU51aE5RNThYVVJxOVgxS0lpWmc5N0JqUTlpd1dJb1huZHJxTDlVUk1TMUhONlNnTlM2S2FtLVh0MkFUdTY5M0hBMEVQY205R293TmFhSDI2MzVyUC1QZXZHbF9ObUZ6NHd2MnhBY3pfeEtvbng2RjZFWGtzdnlCRHRoLUM?oc=5"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/soketai-raises-27-million-seed-round-govt-india-ai-mission"
+        },
+        {
+          "name": "Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMTluZ2owdUhEWEJvdHJUa0t6UzBiTURvN3RjRUlldkxTWFI3MDNKY3JhTjVhQXFacFFtZUdQaDBOdGlnUjFDOVVuaVFvWXNzNUhTX1Q2TnVGLXpaOWtCbGJOYnhfcEtkWDlvTXZwUE1UakxjUXpiX0pqckZEUXJ0UUxrd0gxM1p5aGxGWW96ZHFSNV9nUG9JeGJyclBuOWRPa3ZLZUM3NzZfWnB1QVBINFpaX2R3TDdIVWRyOGdsOTBjdnFFbS1kd1dlSGNjdm50X2RlTnA3VWhSSk1CYWR4N3hXSGRGZnkwdnpsaXY0M20zQlVtMmJCcHJUcWXSAfwBQVVfeXFMTzE5bmdqMHVIRFhCb3RyVGtLelMwYk1Ebzd0Y0VJZXZMU1hSNzAzSmNyYU41YUFxWnBRbWVHUGgwTnRpZ1IxQzlVbmlRb1lzczVIU19UNk51Ri16WjlrQmxiTmJ4X3BLZFg5b012cFBNVGpMY1F6Yl9KanJGRFFydFFMa3dIMTNaeWhsRllvemRxUjVfZ1BvSXhicnJQbjlkT2t2S2VDNzc2X1pwdUFQSDRaWl9kd0w3SFVkcjhnbDkwY3ZxRW0tZHdXZUhjY3ZudF9kZU5wN1VoUkpNQmFkeDd4V0hkRmZ5MHZ6bGl2NDNtM0JVbTJiQnByVHFl?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-02"
+    },
+    {
+      "id": "ambak-2026-12-01",
+      "date": "2026-12-01",
+      "startup": "Ambak",
+      "website": "",
+      "sector": "Financial Services",
+      "industry": "Home loan marketplace",
+      "stage": "Series A",
+      "amount": "$15 Mn",
+      "amount_inr_cr": 132.0,
+      "investors": [
+        "Z47",
+        "Quona Capital",
+        "Peak XV Partners",
+        "AdvantEdge VC",
+        "DeVC"
+      ],
+      "lead_investor": "Z47, Quona Capital",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Inc42",
+      "source_url": "https://inc42.com/buzz/home-loan-marketplace-ambak-raises-15-mn-to-expand-into-five-new-cities-home-loan-marketplace-ambak-has-raised-15-mn-in-a-series-a-round-co-led-by-z47-and-quona-capital/",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/home-loan-marketplace-ambak-raises-15-mn-to-expand-into-five-new-cities-home-loan-marketplace-ambak-has-raised-15-mn-in-a-series-a-round-co-led-by-z47-and-quona-capital/"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/news/home-loan-distribution-startup-ambak-raises-15-mn-led-by-z47-and-quona-capital-12855227"
+        },
+        {
+          "name": "https://ascendants.in/",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNkZ5c0RPaUdDN252ejlYREwxY1RRSnJzQk1BU0hDVzVCMEtNd0xHQ3ZqMmVGc0NyWFJSNVljMlNPbHhScVN5M3dqdWY2M2lvZFotY0xzN1NKTkRRZkNUQ1V1R0NyYldRSG9FOXNBOThjbHBPWnRlZ2tIVndMdDd3cGlNakFLd1F4M25WQm43TzFtT0h5VVdDdnhuQQ?oc=5"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZHBiY3VraU5GMU5zRmFOWWt4emt3UTgwY0Q3dlpPLUo2SGw1RndrWGN6bHBZM1dYM0dSWFY2U1pKcGNyVjR4ZnU5Snd6VGVZV2lnOXlrUzZ6LWVkVzVubGJjclZfTlBweGxaeHRVNHFldHg1X0w5MzQ3ZmJ6V0VCNVp1Si14OGs1RjY2SXdXbU5ra1FEbElXOGNNVEVNZXpCRUhvWXJMUFpETmtLdnBDRFJ4ONIBswFBVV95cUxQZHBiY3VraU5GMU5zRmFOWWt4emt3UTgwY0Q3dlpPLUo2SGw1RndrWGN6bHBZM1dYM0dSWFY2U1pKcGNyVjR4ZnU5Snd6VGVZV2lnOXlrUzZ6LWVkVzVubGJjclZfTlBweGxaeHRVNHFldHg1X0w5MzQ3ZmJ6V0VCNVp1Si14OGs1RjY2SXdXbU5ra1FEbElXOGNNVEVNZXpCRUhvWXJMUFpETmtLdnBDRFJ4OA?oc=5"
+        },
+        {
+          "name": "DealStreetAsia",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zNjhtYVZwNUxId3dyR2Q4Ukg1UHhVVTdTNzBVSkJCNzZ2YlB4Y1NqYkVxb2d0WkN4UzVpNDVjREdZZGNXdGtTNW5DZWJIcVA5dExFdUlRS1RGOFZOQ0Z4V3F4S1Z3b1lUODRaMGpB?oc=5"
+        },
+        {
+          "name": "Entrepreneur India",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVmRHRTNidVZrWEtMRmliMm9PZmdscGJuTXlrcGVmUnpDM2lXSVRneUdzWTFwZVd2RUQ2YTBDVG85alNzWERHemxhdmNELXY0azRLRDJTaFMxZFpSUm9pOWxRbGlUTlhmN1hhUWo1OU0wQ2JSTXdVWk0xQl9WRy12ZDFPZnlhTFhUREtzTVk4MjRTcnlGN0NRWjVBaw?oc=5"
+        },
+        {
+          "name": "Digg",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBUWl85MUFOSWM3WTF5VHpNdFhnbzRPMjZObHoxek12cWpKSHRJbHA5eXljS2JoZDNhSjdBMUloSGMtWHho?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-02"
+    },
+    {
+      "id": "neuralgarage-2026-12-01",
+      "date": "2026-12-01",
+      "startup": "NeuralGarage",
+      "website": "",
+      "sector": "Deeptech",
+      "industry": "Generative AI video models",
+      "stage": "Series A",
+      "amount": "$3 Mn",
+      "amount_inr_cr": 26.4,
+      "investors": [
+        "Navam Capital",
+        "Exfinity Ventures"
+      ],
+      "lead_investor": "Navam Capital",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Inc42",
+      "source_url": "https://inc42.com/buzz/neuralgarage-raises-3-mn-to-take-its-ai-video-models-to-global-studios/",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/neuralgarage-raises-3-mn-to-take-its-ai-video-models-to-global-studios/"
+        },
+        {
+          "name": "Indian Startup Times",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVWRLelBmMlE0TmlqSm5ZS09sX0o4aHdudThpTHJUXzhpbnBQdG95Tjl5LXp2YzR0V0E2SGY4bEdTcFRydWpPVjB3RWZaeUk3dVRiNG00LUVVbG83R1pPUDBSdU1NZWlKYy1nY25hWTN1LVQtN0lXWmJoOVRHaFUyeXRJUFZTTFdTd1VyUUdPRVlWLVpvOEt0NUJZdXdFVWhhalhnczFVRG9vVEdPc0lyLWRGczZvd2xTbnJmVXRpa3g1ZHdLUFYzXzI1N3BzZw?oc=5"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/navam-capital-leads-3-mn-series-a-round-in-neuralgarage-12855751"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaTNUWFQxMU03NnplQTNxb1p5enBmbWFzaVQ3anM5TTAtUEFhOER4MDFxX21fLTlBRU9rVzZtRG9aRk1TcHJmNElzUXdOYWNJMnNyNU9BakxjWVRISFNfRk9IQUVlR1Bibnp0YkxqTHZvX0xwQlVWMVh2NVZ3Y3RDM2pvZWdOc0Jpb1dkMmI2YmVlV2J6LVo0WS1R0gGaAUFVX3lxTE1pM1RYVDExTTc2emVBM3FvWnl6cGZtYXNpVDdqczlNMC1QQWE4RHgwMXFfbV8tOUFFT2tXNm1Eb1pGTVNwcmY0SXNRd05hY0kyc3I1T0FqTGNZVEhIU19GT0hBRWVHUGJuenRiTGpMdm9fTHBCVVYxWHY1VndjdEMzam9lZ05zQmlvV2QyYjZiZWVXYnotWjRZLVE?oc=5"
+        },
+        {
+          "name": "ET Entrepreneur",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMG5FUDNwMWRvWWh4RXBISm1aaGpiOUxUWjI2SkdrdUtSbE5yaF8zWTN5YjE5NHhDUWw2WjdLc2stbG1aVjZZc3lIS09yb2s1WU1tMEhKamszVFZGS09hTlpYRzM2TWlqRFhvR0RBZGVfcHJHaXg1NG14bTRkVDhic2xMcGFUQi1HQlJ1bEpETV9EQWtEeG16NTIzYkVXOFR4Z085ejFKVjJwdnMzX3ptVE5UaUhNQXJVWnVpRUE0ME1CLUN1RUdBaDdnTHpXMVdnVnVNT3RsV3BOcDFOXzlQVGRONnk3eXBfRWdTMjA2NNIB7wFBVV95cUxQMG5FUDNwMWRvWWh4RXBISm1aaGpiOUxUWjI2SkdrdUtSbE5yaF8zWTN5YjE5NHhDUWw2WjdLc2stbG1aVjZZc3lIS09yb2s1WU1tMEhKamszVFZGS09hTlpYRzM2TWlqRFhvR0RBZGVfcHJHaXg1NG14bTRkVDhic2xMcGFUQi1HQlJ1bEpETV9EQWtEeG16NTIzYkVXOFR4Z085ejFKVjJwdnMzX3ptVE5UaUhNQXJVWnVpRUE0ME1CLUN1RUdBaDdnTHpXMVdnVnVNT3RsV3BOcDFOXzlQVGRONnk3eXBfRWdTMjA2NA?oc=5"
+        },
+        {
+          "name": "Passionate In Marketing",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOOGNfRW9kUmxWQldFWmRtOWg5RkdVVmlBeVNUSWE5eUpORWNfODN2OW5yWmtZRmV1eHFPb2EzMHJEeFB1YVVKYTRCa2VKSjdoYnNuc2puT1ZXeGtKcE9VMlFXQ1lIX1JDNmxXWFVYWHRtRl9OQlRoYVk1THVuWHZlX2J1UmZBVHRObE1tcTByVkp0dWpxbEM4aHdFeUZmQmtiNGNMMU9NTkwwUHVZQ3RxYTVjdUNCcUJvdGZaa0ZDS05Dd1JPaG5YU1h1UGRrdGxkajhldjNlMDVhNjRkUnU3TlhYVUxZV3FnRmJNMXJFbXYtVHZyWFVKc2JBTlZoZ2dSenlrc2xXNHQxaTg?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-02"
+    },
+    {
+      "id": "qua-2026-12-01",
+      "date": "2026-12-01",
+      "startup": "QUA",
+      "website": "",
+      "sector": "Consumer",
+      "industry": "Premium contemporary fashion",
+      "stage": "Seed",
+      "amount": "₹7 Cr",
+      "amount_inr_cr": 7.0,
+      "investors": [
+        "Spotlight Strategic Partners",
+        "ITI Growth Opportunities Fund",
+        "Aarti Gill"
+      ],
+      "lead_investor": "Spotlight Strategic Partners",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Entrackr",
+      "source_url": "https://entrackr.com/snippets/qua-raises-rs-7-cr-in-seed-round-led-by-spotlight-strategic-partners-12856291",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/qua-raises-rs-7-cr-in-seed-round-led-by-spotlight-strategic-partners-12856291"
+        },
+        {
+          "name": "Siliconindia",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdktiVUhCQVNXdVVlaUt5aEdXWFotcl9LUmhfaTdPQ0hYV1pNTXBMS3daVUY1aUxRNU1kUHNTdTJaeHNuRHA2MEZfMnhhNWk4VWZ6bjd6OUZkUGtPd3JrX01FNHdtVzdNSFBONzV0a18zV0pDNU9VVWozWmdaamN5eGt3cTlLSndJeHQ4TnN6bDZXeXJNY2dtWXdkcFZYenZLaGlROU1VeHQxa2JhQmpjOGdZV3RvVnBqODVkaERSOE80WVJfWjcwQ01RV3VMbFNHYnJ4dHRuRGdqZw?oc=5"
+        },
+        {
+          "name": "Indian Startup Times",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ2RTdnM2UmZHak00eFJXWTJuLTljZEw2Y3p5blpIeGFDVEtUeGp6azRLV1pxVGFscThXSnNXUEluZ3lXMkdoRl91SGZHbnNXQnlIMkM3Y1ZrVHVHRlY5bjhqbHpKc1JDSEtDbG9UeFQ2NlRpNVptR3BFOTA2X1Qwekp6a3dSVTM0MzhMV2VsRDJQY2NYcFVlMjdIbTBDbjYyUGZ0Q2pBLVYwZTZSalprNy1GTkd2R05TdzVjbzIxUTY2V21tQVJ6V2l3?oc=5"
+        },
+        {
+          "name": "ET Retail",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPaWxxRnM1bk11Wkp3dmM5Tlg3d3lzSzFkcGlyNEZHNVdtUlZHeUZ1NDhuT0NjdjNabVMxc29GLVpvamo4aFQ0RGJXYllyYWtwVWxiNHpoVTB2UFBXM3JQZ0VNbHNTTndTQ2tmTXRUZ1BKSWxaRGFLd2ZwMW1OU2ZuZi1jekJvc0UybWVCTlVkQTRCSk5fRDFRRmNyMDVCNW5PWjAtUXVkRE0wWF94VU53c19CeXJ3X2MzczJzVDJJcGthX3d5LVF6ZEZDdlBwVUh0TW1XMi1QU3VyeW9TWnJ5RVllSVBtSU1ET0JOUlVELWM4emRORlNhTWM4dHjSAfwBQVVfeXFMT2lscUZzNW5NdVpKd3ZjOU5YN3d5c0sxZHBpcjRGRzVXbVJWR3lGdTQ4bk9DY3YzWm1TMXNvRi1ab2pqOGhUNERiV2JZcmFrcFVsYjR6aFUwdlBQVzNyUGdFTWxzU053U0NrZk10VGdQSklsWkRhS3dmcDFtTlNmbmYtY3pCb3NFMm1lQk5VZEE0QkpOX0QxUUZjcjA1QjVuT1owLVF1ZERNMFhfeFVOd3NfQnlyd19jM3Myc1QySXBrYV93eS1RemRGQ3ZQcFVIdE1tVzItUFN1cnlvU1pyeUVZZUlQbUlNRE9CTlJVRC1jOHpkTkZTYU1jOHR4?oc=5"
+        },
+        {
+          "name": "Indian Retailer",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdU1GRVBhSXlpNzhXbUFoYVVYVkFkXzViZGVQZEsxdWl0aWlDSERQTEJlUlNuUk45alhXVXd6UEFCMGRPWEJ0TWU5bW1WaWlsYndXeGcwX2hHanpkNzYtdjNxQW1kaWhLMUZiM1Y3RWFPNTNTb2hYWEo1eFBRT293QjIzVzZrTG5LSW50UmFra3diOXJqbkRxcVBHWmhrdk5iZUVGdUFFdw?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-02"
+    },
+    {
+      "id": "away-ai-2026-12-01",
+      "date": "2026-12-01",
+      "startup": "Away AI",
+      "website": "",
+      "sector": "Consumer",
+      "industry": "AI travel booking platform",
+      "stage": "Seed",
+      "amount": "$1.1 Mn",
+      "amount_inr_cr": 9.68,
+      "investors": [
+        "IndiaQuotient"
+      ],
+      "lead_investor": "IndiaQuotient",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Entrackr",
+      "source_url": "https://entrackr.com/snippets/away-ai-raises-11-mn-seed-round-led-by-indiaquotient-12855630",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/away-ai-raises-11-mn-seed-round-led-by-indiaquotient-12855630"
+        },
+        {
+          "name": "Tech in Asia",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55Yko4T0ZiaGpkLURWYk5yUFM2c096dnl5NmwtZ1RZZXN2dUE0WnJJYkNUeklmWl9lLUZGdnptcXVac0FPUEZUeHBNNFJaUnM3SDBTMVRoTGNsWHNvMGNzNDlSOFE3RU9KcUE1ckU5NDNzdEp5Y3pPNzV3R2Q?oc=5"
+        },
+        {
+          "name": "Dealroom",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdWdjcWpwdDZjb3JSWlFQczFRR19qMnotY1FXZmUyWVNxWFZRME5mRF8zMGZuY0hsV1JrS2NuTlJONDJQX3RuUUtXOEpwUGZRYm96c0dSbVlQMXZqT1NJcVY3bWpOc2NTS01vM1g4OTdFbnVlb1BNdlZKdWdWZThramcza1AzSjZPbDhZR1JNajBESms1ZlZjaWFJSk9QbGFrRW9N?oc=5"
+        },
+        {
+          "name": "PhocusWire",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYm1Ub09CRUxHQXBSTl9FU1QwaDdMXzNZa3NjTU9wQU10VE5RTFp0U0JuNnIzOGFXanJTaEVRZFUzcERDeE9GWWMwdV95eFlhUmtod0pSbFMwVUlOcm96Sk1XQ0drNHV5WEtBdHIxUWYxc0pncV9KbnE5N1NWTW1Vd0R2V0hwSjJtbEp3?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-02"
+    },
+    {
+      "id": "freyr-energy-2026-12-01",
+      "date": "2026-12-01",
+      "startup": "Freyr Energy",
+      "website": "",
+      "sector": "Sustainability",
+      "industry": "Rooftop solar energy solutions",
+      "stage": "Undisclosed",
+      "amount": "$10M",
+      "amount_inr_cr": 88.0,
+      "investors": [
+        "Mirova"
+      ],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "YourStory",
+      "source_url": "https://yourstory.com/2026/12/freyr-energy-secures-usd-10m-from-mirova",
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/freyr-energy-secures-usd-10m-from-mirova"
+        },
+        {
+          "name": "Indian Startup Times",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZWlmaEhndjNGc3lZbFZod0N2bmNwUWFUbkE0c2psZXJYOFNaNS1wVUM1T2tSMkdEeHRrS0pYemExa1VMVk9BN1p1OEtHSUZwbnpYZlNhRU5LRjJJT2NKZC1fbTZoa096QkItNUlDX003NkUza1R3WXVzNXB1VjJJWDY4MlZEM2d1cVRDUlNkY0ZCUktwc3BrMWhwMlZNekkxbXlvYXV2S3VCdGJHVEhBNnpDekVRWXNTY04yTjE3cDVsNTZsaHJWWUtVWWg1NWFrcE55cA?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-02"
+    },
+    {
+      "id": "staera-semiconductor-2026-11-30",
+      "date": "2026-11-30",
+      "startup": "Staera Semiconductor",
+      "website": "",
+      "sector": "Deeptech",
+      "industry": "Semiconductor chip design",
+      "stage": "Pre-seed",
+      "amount": "$4.6M",
+      "amount_inr_cr": 40.48,
+      "investors": [],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Wisevoter",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVVFCMndvb25PZE5pZDI3V05qOENSLVRETFhhS2JJUjVaWURJdkw3Q1Q0TlZqcWhySTJFZjV2SmRKeHpHT0dCVTFmZXlyOXYzOWRFbWZBRGRmWEdPU01lSG5xREJ1Y0ktYmQ0OVdRcEFMSnVWZ19KaGlOeGxqUkRfcWdnMW5fczFnd2NVUzdkM3N0WWRl?oc=5",
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVVFCMndvb25PZE5pZDI3V05qOENSLVRETFhhS2JJUjVaWURJdkw3Q1Q0TlZqcWhySTJFZjV2SmRKeHpHT0dCVTFmZXlyOXYzOWRFbWZBRGRmWEdPU01lSG5xREJ1Y0ktYmQ0OVdRcEFMSnVWZ19KaGlOeGxqUkRfcWdnMW5fczFnd2NVUzdkM3N0WWRl?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-02"
+    },
+    {
       "id": "furrmate-2026-11-30",
       "date": "2026-11-30",
       "startup": "FURRMATE",
@@ -27,6 +365,18 @@
         {
           "name": "Indian Retailer",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa1hYc04zVzVJOUhXVlF2Z1NraXowVW5JU1pGMTNuZnJhd2h4UDR5cDA1d1VNOUdsa3pFS2dsSXE1a1JGWnNobldzVFhlcVI1VGMzUEU1MldocUs1b3p4RUFqb011dk1MdHZNdnQ3TkxodGZtVVN4TFQ5Y3NNS2NUV0hQZDhLNjktbk9UQW1TdzlxanF0Vm5DdEw1dWY4SFhaeDRadWFRM1BSd2k0NDZEWWllbC0xQUpzT1E?oc=5"
+        },
+        {
+          "name": "Indian Startup Times",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWndvVVFBUDN6T3VHTE8zdktqbnNHS29LeUFEOU1NRDc0amRIanJnNmFrMVBGS0loMFZpTkZzV1M2T0pSS2lSbnZueWxPOTgzM3FoWWtvOHQxSXhOQ3FaaFVhWlEzWkZVVXFNMnI2YXJWUnpmQVpjQWNHZ1FDZHUtVEIweURJdmcybW8wNmZMZWJCWlVDT2FfMFVVTkZqYnBWcFNSRzRnM0FXdnRKaFZUUjNOdW8xeFBrSnFnUUhEb3dGdklsVjY2NkYxTEE?oc=5"
+        },
+        {
+          "name": "D2c Insider Pulse",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUEF0am9UUUl4aUtkUVV5YndnbUxvcXhFbXYxZ2xURHZJNW5TbTNNN2lHQkhnTEplLUJzdzdDR0RRSFdqNmlNVXR6dEJTMUl3WC02QzhCZjN1NkRtZ3JaQnlzOFlJX1RjZnhYeTQ1YTVPd3FfY3VDeVZGbnRkTVdURFFJLVF4Vm5BWm8tNVRId3pSU3BUcWtydjVURWdzelpTUWluc0JlSXpLbTBtaEV1RE9rRjlLUFRMQW94Y0xPNGJFbDJLTUE?oc=5"
+        },
+        {
+          "name": "NextBigWhat",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ0lEZFN0cFBYQnVUZ1FEMkd2YlhRcEpYLVFqSi1xMVdncS1QWlNLbHpZaktueG9WXzgwSU1Bd2dJRmNjcXVZSDZVQjV3aXFEeEZtNE1QbjhyT19qeHoyV3I5QnhKbUdaeEgxU1hlSjc5cmxNeVQwSllrTHliR3VMZXlET01jdW1jT1Vybi1OdHk3SzVrS3lSRUZwbkhhQUFGQmQzTGRQTlRwcmdibnU3QmJVVWZ4T0d5YnoyWg?oc=5"
         }
       ],
       "check": false,
@@ -44,11 +394,12 @@
       "amount_inr_cr": 660.0,
       "investors": [
         "Peak XV",
-        "Abu Dhabi Investment Authority"
+        "Abu Dhabi Investment Authority",
+        "ADIA"
       ],
       "lead_investor": "Peak XV",
-      "founders": "",
-      "valuation": "",
+      "founders": "Neeraj Khandelwal, Devakumar Thammisetty",
+      "valuation": "$400 Million",
       "country": "India",
       "region": "india",
       "source": "Ventureburn",
@@ -73,6 +424,18 @@
         {
           "name": "https://ascendants.in/",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMGxLTDZTelFWWXBjeVFQamhiN01tOWF5WXpvZDhCd0c4NFd2X2tEM29ZeDJ5T0hsb2JDa0M3M05KeWlBX19oaE52Y2VuMUt4el9HS3JfZ2VHc0JzYXJ1clktR0xOaU1ldkd0VlZhRDE1djFoSDAtMlRUQ2RZX0RRUzZVZDJKRWhCOFpsaDBpcVFLTUFDV3ZTUlVNbW41Nms?oc=5"
+        },
+        {
+          "name": "CIOL",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS0ZNc3lmbGhmdjFSSkE4eFdSU1B0NHFpLWQ0Sy1aTnBTVWI0bzI2T0o3QTVuNDNkc05QN2RSYWdpcHNNUmNHQl9rVWZGWUZSLURUakowTk50YTUwd3J2V1JqcDBmd1dmXzdIUnhwSWxhV3VNVHpmYUtMN0JWc25ILXFvRExaWnNaZGtPZFVBVTgyZndMMTdlc3RjM0hBUDZWZFFiU0ttd3Z3RF9VRGkxYzh30gGyAUFVX3lxTFBLRk1zeWZsaGZ2MVJKQTh4V1JTUHQ0cWktZDRLLVpOcFNVYjRvMjZPSjdBNW40M2RzTlA3ZFJhZ2lwc01SY0dCX2tVZkZZRlItRFRqSjBOTnRhNTB3cnZXUmpwMGZ3V2ZfN0hSeHBJbGFXdU1UemZhS0w3QlZzbkgtcW9ETFpac1pka09kVUFVODJmd0wxN2VzdGMzSEFQNlZkUWJTS213dndEX1VEaTFjOHc?oc=5"
+        },
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNXNoOGVyajREMldRaTAtdFd1dUxwbllLTUlTNVVlYllZRmNHQ3dmOEJaSnNqUGNyb2J5czRGR1NvUS1leTBJRkg3ZGc0clBtdFo1U3cta1ZyOWdNMFhhNjlRT2doLVZybnpvWEFxcnkxNWwzb1VKQXMyc1dUNWVsMVp4VkZPelFNWTgtd0Fmc0R4WXg4dUk3U1FJdnUwY2ViMWQ2Wnp6OWlZY1RsRkJSbjYxR3FZN0l3dVk3SWZzSQ?oc=5"
+        },
+        {
+          "name": "Instagram",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuRHNzSE95NlUybGpWQnFzYWd6dDc1VlFTSWoxbVJMUHBmNWZxRXBlZUNfTlAwUUdmc0xnQjc1NzIwX24waFNSc0x2cGlCVkhmNHFzVXR3?oc=5"
         }
       ],
       "check": false,
@@ -170,6 +533,14 @@
         {
           "name": "https://ascendants.in/",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX0VHMmh0NzhyYjBSTkUzaFRWWVM4OTRJOGtteTlXd0ZuMkxEenBvNUFidC04TGU4emN3TFFaUmoyRmRTbkNhbXBjOG1JTTlieW5LNmNRQTFqRF9pRDZURlgwTFR0b1EzQTFBQWV6SDZTazVMclRKZThlUVVIaXZyd1FnSzREelEza3RHalA3aXBabTBoRFVKZjNSSWtjZ1BO?oc=5"
+        },
+        {
+          "name": "ET Entrepreneur",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeGZTeW1VTm5rekE4ZkJDbi1fMFoxajNRTzNJOHc0QlJBaUxBQkRpTUhReXA0SXdNVFQ2QlhISy1xTGxLdHJ0UzZpN0VGekE0ODh5RHNIR1NtSi05RUhUTXFIOVVXeU1fXzhKWEtKdkw1UU9SSEhxNzJRT0xDNlc3ZUUtbTBzcFpaRGxEWHB3Y2tVLU9VUkFhZ0NUWHZIUExDN0xSZlpja3R0ZUZPbTMzVkU1NFNoanVSRFUzaGhhZXRVQ0JaSXltRzlxVGs0TF810gHQAUFVX3lxTE14ZlN5bVVObmt6QThmQkNuLV8wWjFqM1FPM0k4dzRCUkFpTEFCRGlNSFF5cDRJd01UVDZCWEhLLXFMbEt0cnRTNmk3RUZ6QTQ4OHlEc0hHU21KLTlFSFRNcUg5VVd5TV9fOEpYS0p2TDVRT1JISHE3MlFPTEM2VzdlRS1tMHNwWlpEbERYcHdja1UtT1VSQWFnQ1RYdkhQTEM3TFJmWmNrdHRlRk9tMzNWRTU0U2hqdVJEVTNoaGFldFVDQlpJeW1HOXFUazRMXzU?oc=5"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcjRJd0hGNU9qcHo3TVZmWDV1QnlJZVJsUTZRc2IyY3NnY0xhRzlZell3MHlwRWFFbmYxbWh5ZXJpQUc3cUdDSVhiT3RPdnBxdHBpa3o0M1F0Sk5LU0VWSm1fMVliVzZ4dUdMRVg1Vzh3bm9GV2QtT1d1OXd4U0hndFYwdTNDbGhRVUR2MU5vSXUwaUF0aU4tU2p3TkNLOHczbHp2d2RQQVlHT3Z3RGNQdDVERXA3aEtyVHFETUZhVWJxYlhRSFZkWWJ2VkRHQnhUWmVCVWI2dXB6eWwx0gHiAUFVX3lxTE0tOVk0eXd4WWdvTEFqUlEzZzRMWFB2SnRaZjgxQnlRanh6RDNTTkV3VlRMZ0Y5RGkzRXZoaWdYOVpPMlZPdXlaVkxkYWwtblNxOUp3VElyUkY2M3FpLWtZakJfQXBjNUNuVlZPTXQtaW52cmc5dVg4VzBVM2VtU3NyeEg1Wlc0SmNjbXl1bHppVXR4WGVTSk93YWRmVlpOTFJmaDFtWTBpSmF0QWgtVGRXR01IYzZoMkxOS1pHSjBHNnFNeGhsZUkwYm1YSU5Pd3ZwUF9vWTN6Q0ZPM2xhVFNZS1E?oc=5"
         }
       ],
       "check": false,
