@@ -2,7 +2,7 @@
 // the Excel download all use them.
 
 // Who works on this tab. Marks and remarks are saved with the chosen name.
-export const TEAM = ["Vatsal", "Avisha", "Arpita", "Aditi", "Amit"];
+export const TEAM = ["Vatsal", "Avisha", "Arpita", "Aditi", "Amit", "Yogesh"];
 
 // "Priority for Asha" = studied at one of these AND more than PRIORITY_MIN_YEARS of work AND not a student.
 export const PRIORITY_MIN_YEARS = 5;
