@@ -266,6 +266,7 @@ def map_profile(p: dict, url: str) -> dict:
         "about_raw": about,
         "about_short": short_about(about),
         "experience": [exp_line(e) for e in exps[:3]],
+        "experience_more": [exp_line(e) for e in exps[3:30]],  # older roles, for the card's "Show more"
         "experience_count": len(exps),
         "education": [edu_line(e) for e in edus[:3]],
         "last_role": ", ".join(x for x in (first["title"], first["company"]) if x) if first else "",

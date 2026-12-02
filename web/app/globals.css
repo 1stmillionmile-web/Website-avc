@@ -181,3 +181,4 @@ pre.log { background: #1f1e1d; color: #eee; padding: 12px; border-radius: var(--
 .sf-dd-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; border-top: 1px solid var(--line); margin-top: 4px; padding: 6px 8px 2px; font-size: 12px; }
 .sf-dd-foot button { padding: 2px 8px; font-size: 12px; }
 .sf-running { color: #8a5a00; font-weight: 600; }
+.sf-more { margin-top: 3px; font-size: 12.5px; } .sf-more summary { cursor: pointer; color: #e2ea6a; list-style: none; } .sf-more summary::before { content: "▸ "; } .sf-more[open] summary::before { content: "▾ "; } .sf-more summary:hover { text-decoration: underline; }

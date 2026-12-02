@@ -45,7 +45,8 @@ class MapTests(unittest.TestCase):
         self.assertEqual(p["name"], "Asha Test")
         self.assertEqual(p["connections"], 812)
         self.assertEqual(p["location"], "Bengaluru, Karnataka, India")
-        self.assertEqual(len(p["experience"]), 3)  # last 3 only
+        self.assertEqual(len(p["experience"]), 3)  # last 3 on the card
+        self.assertEqual(p["experience_more"], ["Old Co (Intern)"])  # the rest behind "Show more"
         self.assertEqual(p["experience"][0], "Stealth Startup (Co-Founder, Mar 2026 - Present · 9 mos)")
         self.assertEqual(p["experience"][1], "PwC (Product Manager, Jan 2020 - Feb 2026 · 6 yrs 2 mos)")
         self.assertEqual(p["education"], ["IIT Bombay - B.Tech, Mechanical (2017)"])

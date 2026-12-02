@@ -317,6 +317,12 @@ function Card({ sheet, row, status, decision, decisionBy, remark, years, priorit
           <div className="sf-rule" />
           <div className="sf-label">Experience{p.experience_count > 3 ? ` (last 3 of ${p.experience_count})` : ""}</div>
           {p.experience?.length ? <ul className="sf-list">{p.experience.map((x, i) => <li key={i}>{x}</li>)}</ul> : <div className="sf-none">None listed</div>}
+          {p.experience_more?.length > 0 && (
+            <details className="sf-more" onMouseDown={(e) => e.stopPropagation()}>
+              <summary>Show {p.experience_more.length} more role{p.experience_more.length > 1 ? "s" : ""}</summary>
+              <ul className="sf-list">{p.experience_more.map((x, i) => <li key={i}>{x}</li>)}</ul>
+            </details>
+          )}
           <div className="sf-label">Education</div>
           {p.education?.length ? <ul className="sf-list">{p.education.map((x, i) => <li key={i}>{x}</li>)}</ul> : <div className="sf-none">None listed</div>}
         </>
