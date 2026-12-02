@@ -10,8 +10,10 @@ export const dynamic = "force-dynamic";
 export const maxDuration = 60;
 
 const BASE = "https://generativelanguage.googleapis.com/v1beta";
-const MODELS = [process.env.GEMINI_MODEL, "gemini-flash-latest", "gemini-3.6-flash", "gemini-flash-lite-latest"].filter(Boolean);
-const BUDGET_MS = 45000;
+// Each model gets one try (busy = HTTP 503/429 -> next model), then one more round if time is left.
+const MODELS = [process.env.GEMINI_MODEL, "gemini-flash-latest", "gemini-flash-lite-latest", "gemini-3.6-flash"].filter(Boolean);
+const BUDGET_MS = 50000;
+const PER_MODEL_MS = 14000;
 
 const CHOICES = Object.keys(FIELDS).filter((f) => f !== "linkedin");
 
@@ -47,11 +49,12 @@ export async function POST(req) {
 
   const started = Date.now();
   const problems = [];
-  for (const model of [...new Set(MODELS)]) {
+  const order = [...new Set(MODELS)];
+  for (const model of [...order, ...order]) {
     const left = BUDGET_MS - (Date.now() - started);
     if (left < 3000) break;
     const ctrl = new AbortController();
-    const t = setTimeout(() => ctrl.abort(), left);
+    const t = setTimeout(() => ctrl.abort(), Math.min(left, PER_MODEL_MS)); // one slow model can't use up all the time
     try {
       const res = await fetch(`${BASE}/models/${encodeURIComponent(model)}:generateContent`, {
         method: "POST",
