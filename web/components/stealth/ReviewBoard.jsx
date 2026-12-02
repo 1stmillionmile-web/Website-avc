@@ -6,11 +6,12 @@
 // columns it hasn't seen before.
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { readXlsx, readCsv, guessLayout, xlsxBytes, gzipSync, strToU8, strFromU8, linkedinUrl, colLetter } from "./sheetfile";
-import { highlightOptions, tagsOf } from "./screening";
+import { highlightOptions, tagsOf, yearsOf } from "./screening";
 import { api, store, Card, MultiSelect } from "./StealthBoard";
 import { SENIORS, FIELDS, FINAL_COLUMN, mapColumns, applyAiRoles, pickOf, profileFromRow, sectorKey, sectorsOf, sectorOptions } from "./review";
-// This tab only presents the sheet: no Priority, no worked-out years, no screening hints. Years show
-// only when the sheet has a years column; everything else is the sheet's own text.
+// This tab only presents the sheet: no Priority and no screening hints. Years show only when they are
+// exact: the sheet's own figure, or worked out from full LinkedIn dates (first degree + first real job).
+// A rough figure is left blank.
 
 const BASE = "/api/review";
 const KEY_STORE = "stealth-passcode";
@@ -392,10 +393,17 @@ export default function ReviewBoard() {
     if (!sheet) return { years, rowTags, rowSectors, options: [], sectorOpts: [], firstNames: [] };
     const names = new Map();
     for (const row of sheet.rows) {
-      // Years only as the sheet states them; nothing is worked out here.
+      // Years: the sheet's figure when it is exact; else worked out from LinkedIn dates only when those are
+      // complete (yearsOf marks rough figures approx); else blank.
       const ycell = cols.years >= 0 ? String(row.cells[cols.years] || "").trim() : "";
-      const ym = /\d+(?:\.\d+)?/.exec(ycell);
-      years[row.r] = ym ? { years: Number(ym[0]), approx: /approx|~|about|\+/i.test(ycell) } : { years: null, approx: false };
+      const ym = /^\D{0,3}(\d+(?:\.\d+)?)/.exec(ycell);
+      const rough = /approx|~|about|\+|estimat|roughly|not verifiable|\?/i.test(ycell);
+      if (ym && !rough) years[row.r] = { years: Number(ym[1]), approx: false };
+      else {
+        const y = sheet.profiles[row.r] ? yearsOf(sheet, row) : { years: null, approx: true };
+        // yearsOf falls back to a years column when dates are missing: only trust a result from dates.
+        years[row.r] = y.years != null && !y.approx ? y : { years: null, approx: false };
+      }
       rowTags[row.r] = cols.highlights >= 0 ? tagsOf(row.cells[cols.highlights]) : [];
       rowSectors[row.r] = cols.sector >= 0 ? sectorsOf(row.cells[cols.sector]).map(sectorKey) : [];
       const by = cols.firstBy >= 0 ? String(row.cells[cols.firstBy] || "").trim() : "";
