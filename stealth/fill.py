@@ -402,6 +402,10 @@ def ai_summaries(profiles: list[dict]) -> None:
     sys.path.insert(0, str(here.parent / "pipeline"))
     try:
         import ai  # the site's existing free-Gemini helper
+        # Summaries are nice to have: don't let a busy Gemini hold up the lookups (the news pipeline keeps
+        # its own longer waits; this only applies inside this job). On timeout the first sentence is kept.
+        ai.AI_TIME_BUDGET = 75
+        ai.WAITS = (5, 10)
         settings = read_json(here.parent / "pipeline" / "config" / "settings.json", {})
         system = ("You summarise the 'About' text of public LinkedIn profiles for a venture-capital screener. "
                   "For each item return at most 18 words: what the person does or builds, and any standout fact. "
