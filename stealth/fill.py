@@ -921,6 +921,10 @@ def probe_firecrawl(cfg: dict, url: str) -> int:
         else:
             p = map_profile(person, url)
             log("mapped (counts / present): " + json.dumps({k: (len(v) if isinstance(v, list) else bool(v)) for k, v in p.items()}))
+            first = p.get("about_short", "")
+            ai_summaries([p])
+            log(f"About summary: Gemini {'OK' if p.get('about_by') else 'NOT used'} "
+                f"({p.get('about_by', 'no key or no About')}) | before: {len(first)} chars, after: {len(p.get('about_short', ''))} chars")
     except Exception as exc:  # noqa: BLE001
         log(f"mapping failed: {exc}")
     return 0
