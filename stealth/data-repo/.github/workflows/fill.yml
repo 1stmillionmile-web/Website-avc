@@ -30,7 +30,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
+      # ref: main = the newest data when this run starts. Without it, a run that waited in the queue
+      # starts from the data as it was when it was queued and looks up people another run already did.
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Get the code (public repo)
         uses: actions/checkout@v4
@@ -54,6 +58,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull -q --rebase origin main  # newest results, so nobody is looked up twice
           if [[ "$PROBE" =~ ^https://(www\.)?linkedin\.com/in/[A-Za-z0-9_%-]+/?$ ]]; then
             python code/stealth/fill.py --data . --probe "$PROBE"; exit 0
           fi

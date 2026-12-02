@@ -1,4 +1,8 @@
-"""Stealth founders: fill LinkedIn profiles into the sheets saved in the private data repo, one monthly batch.
+"""Stealth founders: fill LinkedIn profiles into the sheets saved in the private data repo.
+
+Sources are listed in config.json "providers". Now only Firecrawl (people/enrich, 1 credit per found profile,
+1,000 free credits a month). The Apify code below is kept but not used unless "apify" is added back there.
+The rest of this note describes the older Apify-only setup.
 
 Runs inside the private data repo's GitHub Actions (see stealth/data-repo/.github/workflows/fill.yml):
 twice a day and right after an upload. Each month it looks up to `per_month` rows (top of the oldest

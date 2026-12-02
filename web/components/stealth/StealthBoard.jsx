@@ -87,7 +87,7 @@ function Setup({ missing }) {
 
 // ---------------------------------------------------------------- upload
 
-function Upload({ passcode, perMonth, onDone, onCancel }) {
+function Upload({ passcode, perMonth, apifyOn, onDone, onCancel }) {
   const [file, setFile] = useState(null); // { name, tabs: [{name, rows}] }
   const [tab, setTab] = useState(0);
   const [header, setHeader] = useState(1); // 1-based
@@ -219,7 +219,9 @@ function Upload({ passcode, perMonth, onDone, onCancel }) {
           </label>
           <p className="sf-summary">
             {data.length} rows · {withLink.length} with a LinkedIn link · <b>{toFill.length} to look up</b>
-            {toFill.length > 0 && <> · {toFill.length <= perMonth ? "all in one monthly batch" : `about ${Math.ceil(toFill.length / Math.max(1, perMonth))} monthly batches of ${perMonth}`}</>}
+            {toFill.length > 0 && (apifyOn
+              ? <> · {toFill.length <= perMonth ? "all in one monthly batch" : `about ${Math.ceil(toFill.length / Math.max(1, perMonth))} monthly batches of ${perMonth}`}</>
+              : <> · looked up with Firecrawl (about 1 credit each; anyone already looked up is free)</>)}
           </p>
           <div className="row">
             <button className="primary" disabled={busy || linkCol < 0 || !data.length} onClick={send}>{busy ? "Uploading…" : "Upload"}</button>
@@ -750,6 +752,7 @@ export default function StealthBoard() {
   const st = info.state || {};
   const perMonth = info.config?.per_month || 199;
   const fcFirst = (info.config?.providers || [])[0] === "firecrawl";
+  const apifyOn = (info.config?.providers || []).includes("apify"); // Apify is kept in the code but can be switched off in config.json
   const fcToday = st.firecrawl?.today === new Date(Date.now() + 19800000).toISOString().slice(0, 10) ? st.firecrawl.done_today : 0;
   const fcCredits = st.firecrawl?.credits_left && typeof st.firecrawl.credits_left === "object"
     ? Object.values(st.firecrawl.credits_left).filter((v) => typeof v === "number").reduce((a, b) => a + b, 0)
@@ -788,7 +791,7 @@ export default function StealthBoard() {
       {full && !uploading && <p className="muted sf-small">Two sheets is the limit. To upload a third, download and delete one.</p>}
 
       {uploading && (
-        <Upload passcode={passcode} perMonth={perMonth} onCancel={() => setUploading(false)}
+        <Upload passcode={passcode} perMonth={perMonth} apifyOn={apifyOn} onCancel={() => setUploading(false)}
           onDone={async (id, started) => {
             setUploading(false);
             setNote(started ? "Uploaded. Lookups have started on it; results show in a few minutes. Wrong sheet? Press Stop run." : "Uploaded. It will be looked up with the next run.");
@@ -802,7 +805,7 @@ export default function StealthBoard() {
           <span>
             Firecrawl: <b>{fcToday}</b>{info.config.fc_per_day > 0 ? ` of ${info.config.fc_per_day}` : ""} looked up today · as many as the credits allow, from the top of the oldest sheet; carries on when credits renew
             {fcCredits != null && <> · credits left: {fcCredits}</>}
-            {" "}· Apify is the backup ({st.done_month || 0} of {perMonth} this cycle{cycleEnd ? `, renews ${cycleEnd}` : ""})
+            {apifyOn && <>{" "}· Apify is the backup ({st.done_month || 0} of {perMonth} this cycle{cycleEnd ? `, renews ${cycleEnd}` : ""})</>}
           </span>
         ) : (
           <span>
@@ -814,7 +817,7 @@ export default function StealthBoard() {
         {info.running > 0 && <span className="sf-running">● A lookup run is in progress</span>}
         {lastRun && <span className="muted">Last run {time(lastRun.at)}: {lastRun.note}</span>}
         <span className="row">
-          <button onClick={fillNow} disabled={!info.sheets.length || info.running > 0} title="Look up the next founders now (within today's and this month's limits)">Run now</button>
+          <button onClick={fillNow} disabled={!info.sheets.length || info.running > 0} title="Look up the founders still waiting now (as far as the Firecrawl credits allow)">Run now</button>
           <button className="sf-danger" onClick={stopRun} disabled={info.running === 0} title="Stop the lookup run that is going on now">Stop run</button>
           <button onClick={() => { loadInfo(); if (pickId) loadSheet(pickId, true); }}>Refresh</button>
           {sheet && (

@@ -12,8 +12,7 @@
   "max_charge_usd_per_profile": 0.006,
   "run_wait_minutes": 12,
   "providers": [
-    "firecrawl",
-    "apify"
+    "firecrawl"
   ],
   "firecrawl": {
     "per_day": 0,
