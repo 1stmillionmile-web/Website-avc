@@ -440,6 +440,27 @@ export default function StealthBoard() {
     return () => document.removeEventListener("visibilitychange", again);
   }, [loadInfo, loadSheet, pickId]);
 
+  // While a lookup run is going, check every 30 s: the job saves every 10 lookups, so new cards appear
+  // in sheet order (the run goes top to bottom, so they land below the ones already there). A quiet
+  // reload keeps the scroll position, filters and the selected card. One last check when the run ends.
+  const running = info?.running || 0;
+  const wasRunning = useRef(false);
+  useEffect(() => {
+    if (running > 0) {
+      wasRunning.current = true;
+      const t = setInterval(() => {
+        if (document.visibilityState !== "visible") return;
+        loadInfo();
+        if (pickId) loadSheet(pickId, true);
+      }, 30000);
+      return () => clearInterval(t);
+    }
+    if (wasRunning.current) {
+      wasRunning.current = false;
+      if (pickId) loadSheet(pickId, true);
+    }
+  }, [running, loadInfo, loadSheet, pickId]);
+
   // ---- saving Yes/No: batched, retried, backed up in this browser until saved
   // pending.current = { [sheetId]: { by, m: { [row]: "Y"|"N"|"" }, t: { [row]: "remark"|"" } } }, one timer per sheet.
   const keep = (id) => {

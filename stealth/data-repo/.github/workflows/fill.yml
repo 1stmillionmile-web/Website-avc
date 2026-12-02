@@ -49,8 +49,11 @@ jobs:
           FIRECRAWL_KEY: ${{ secrets.FIRECRAWL_KEY }}
           FIRECRAWL_KEY2: ${{ secrets.FIRECRAWL_KEY2 }}
           PROBE: ${{ github.event_name == 'workflow_dispatch' && inputs.probe || '' }}
+          FILL_PUSH: "1"  # save progress every 10 lookups so the website fills in while it runs
           COUNT: ${{ github.event_name == 'workflow_dispatch' && inputs.count || '' }}
         run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [[ "$PROBE" =~ ^https://(www\.)?linkedin\.com/in/[A-Za-z0-9_%-]+/?$ ]]; then
             python code/stealth/fill.py --data . --probe "$PROBE"; exit 0
           fi

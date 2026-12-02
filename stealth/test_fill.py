@@ -298,6 +298,33 @@ class RunTests(unittest.TestCase):
             self.run_fc(tmp, lambda u: self.fail("no lookups left"), apify=lambda *a: self.fail("no lookups left"))
             self.assertIn("Nothing waiting", self.state(tmp)["runs"][0]["note"])
 
+    def test_progress_is_pushed_every_10(self):
+        import shutil, subprocess
+        if not shutil.which("git"):
+            self.skipTest("git not installed")
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            remote, tmp = root / "remote.git", root / "work"
+            git = lambda *a, cwd=root: subprocess.run(["git", *a], cwd=cwd, capture_output=True, text=True, check=True)
+            git("init", "-q", "--bare", "-b", "main", str(remote))
+            git("clone", "-q", str(remote), str(tmp))
+            for k, v in (("user.name", "t"), ("user.email", "t@t")):
+                git("config", k, v, cwd=tmp)
+            git("checkout", "-q", "-b", "main", cwd=tmp)  # like the GitHub job: work on main
+            self.make_repo(tmp)
+            rows = json.loads((tmp / "sheets" / "s1" / "rows.json").read_text())
+            rows["rows"] = [{"r": 10 + i, "cells": [f"P{i}", f"https://www.linkedin.com/in/person-{i}"]} for i in range(23)]
+            (tmp / "sheets" / "s1" / "rows.json").write_text(json.dumps(rows))
+            (tmp / "config.json").write_text(json.dumps({"per_month": 199, "firecrawl": {"per_day": 0}}))
+            git("add", "-A", cwd=tmp); git("commit", "-qm", "start", cwd=tmp); git("push", "-q", "origin", "HEAD:main", cwd=tmp)
+            git("branch", "--set-upstream-to=origin/main", cwd=tmp)
+            with mock.patch.dict("os.environ", {"FILL_PUSH": "1"}):
+                self.run_fc(tmp, lambda u: self.FC_MISS)
+            log = subprocess.run(["git", "--git-dir", str(remote), "log", "--format=%s", "main"], capture_output=True, text=True).stdout
+            progress = [l for l in log.splitlines() if l.startswith("fill: progress")]
+            self.assertEqual(len(progress), 3, log)  # after 10, 20 and 23 lookups
+            self.assertIn("Firecrawl 10 of 23", log)
+
     def no_rows_changed(self, tmp):
         self.assertFalse((tmp / "sheets" / "s1" / "profiles.json").exists())
         self.assertEqual([r for _, r, _ in fill.queue(tmp, fill.DEFAULT_CONFIG, "2099-01-01")], [4, 5, 6])

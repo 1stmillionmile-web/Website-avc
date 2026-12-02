@@ -23,6 +23,7 @@ import argparse
 import json
 import os
 import re
+import subprocess
 import sys
 import time
 import urllib.error
@@ -532,6 +533,8 @@ def main() -> int:
         return probe_firecrawl(cfg, args.probe)
     # Anyone already looked up (in any sheet, even a deleted one) is filled from the saved result: no cost.
     reused = reuse_saved(data, cfg, today)
+    if reused:
+        checkpoint(data, f"{reused} from saved results")
     saved_note = f"{reused} filled from saved results (no lookup). " if reused else ""
     second_tries = "apify" in (cfg.get("providers") or ["apify"]) and queue(data, cfg, today, second_try_for="apify")
     if not queue(data, cfg, today) and not second_tries:
@@ -627,6 +630,7 @@ def apify_source(data: Path, cfg: dict, state: dict, today: str, count: int):
         state["done_today"] = state.get("done_today", 0) + looked
         state["done_month"] = state.get("done_month", 0) + looked
         write_json(data / "state.json", state)  # progress survives a timeout
+        checkpoint(data, f"Apify {looked_total} looked up")
     if errors and not looked_total:
         return "unavailable", "Stopped: " + errors[0][:200], errors, 0
     return "done", f"Done: {filled} filled, {looked_total - filled} not found, {len(todo) - looked_total} left for retry.", errors, filled
@@ -830,6 +834,7 @@ def firecrawl_source(data: Path, cfg: dict, state: dict, today: str, count: int)
             fs["done_today"] = fs.get("done_today", 0) + looked
             state["done_today"] = state.get("done_today", 0) + looked
             write_json(data / "state.json", state)
+            checkpoint(data, f"Firecrawl {looked_total} of {len(todo)}")  # every 10: cards show up while it runs
         if stop is not None:
             if stop:
                 errors.append(stop)
@@ -840,6 +845,28 @@ def firecrawl_source(data: Path, cfg: dict, state: dict, today: str, count: int)
 
 
 # ---------------------------------------------------------------- never look the same person up twice
+
+def checkpoint(data: Path, note: str) -> None:
+    """Save progress to the data repo now (commit + push), so the website shows new cards while the job
+    is still running. Only in the GitHub job (FILL_PUSH=1); a failure here is harmless: the job's last
+    step saves everything at the end anyway."""
+    if os.environ.get("FILL_PUSH") != "1":
+        return
+    def git(*args):
+        return subprocess.run(["git", "-C", str(data), *args], capture_output=True, text=True, timeout=120)
+    paths = ["state.json", "sheets"] + (["cache.json"] if (data / "cache.json").exists() else [])
+    git("add", *paths)
+    if git("diff", "--cached", "--quiet").returncode == 0:
+        return  # nothing new
+    git("commit", "-q", "-m", f"fill: progress ({note})")
+    for _ in range(3):
+        if git("pull", "-q", "--rebase", "--autostash").returncode == 0 and git("push", "-q").returncode == 0:
+            log(f"  saved progress ({note})")
+            return
+        git("rebase", "--abort")
+        time.sleep(3)
+    log("  could not save progress now; it will be saved at the end")
+
 
 def unique_rows(todo: list) -> list:
     """One entry per LinkedIn profile: a person listed twice is looked up once (the other copy is
