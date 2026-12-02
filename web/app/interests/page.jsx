@@ -33,7 +33,10 @@ export default function InterestsPage() {
       industry: d.industry || "",
       startup: d.startup,
       raised: d.amount ? `Raised ${money(d.amount)}` : "Amount not disclosed",
-      backers: [...new Set(backers)].join(", "),
+      // "Z47, Quona Capital" may come as one entry and again as separate ones: split, then drop repeats.
+      backers: [...new Map(backers.flatMap((b) => String(b).split(","))
+        .map((b) => b.trim()).filter(Boolean)
+        .map((b) => [b.toLowerCase().replace(/\s+/g, " "), b])).values()].join(", "),
       valuation: d.valuation ? `Valuation ${money(d.valuation)}` : "",
       story: storyLink(d),
     };
