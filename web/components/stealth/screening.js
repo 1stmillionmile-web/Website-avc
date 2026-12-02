@@ -42,13 +42,60 @@ export function topSchool(text) {
 const INTERN = /intern|trainee|student|campus ambassador|volunteer|teaching assistant|research assistant/i;
 const thisYear = () => new Date().getFullYear();
 
-// Years of work: from the LinkedIn lookup, else a rough figure from the listed roles, else the sheet.
+// ---- Years of work experience = from the start of the career AFTER graduation:
+// career start = the later of (first degree's pass-out year) and (first real job, not an internship).
+// Jobs or companies started while still in college don't count; school and short courses aren't degrees.
+const MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
+const SCHOOL_LEVEL = /high school|higher secondary|senior secondary|secondary school|\b(?:10th|12th|xth|xiith|ssc|hsc|cbse|icse|isc)\b|class (?:x|xii|10|12)\b|vidyalaya|public school|junior college|pre-university|\bpuc\b/i;
+const DEGREE = /bachelor|master|\bb\.?\s?tech|\bm\.?\s?tech|\bb\.?\s?e\b|\bm\.?\s?e\b|\bmba\b|\bpgdm\b|\bpgp\b|ph\.?\s?d|doctor|\bb\.?\s?sc|\bm\.?\s?sc|\bb\.?\s?com|\bm\.?\s?com|\bb\.?\s?a\b|\bm\.?\s?a\b|\bbba\b|\bbca\b|\bmca\b|\bllb\b|\bmbbs\b|\bms\b|integrated|graduat|degree|undergrad|diploma|b\.?\s?des|b\.?\s?arch/i;
+const asYear = (y, m = 0) => y + m / 12;
+const nowYear = () => { const d = new Date(); return asYear(d.getFullYear(), d.getMonth()); };
+
+// (?<![\w.]) so "M.B.A." doesn't count as a "B.A".
+const FIRST_DEGREE = /bachelor|(?<![\w.])b\.?\s?tech|(?<![\w.])b\.?\s?e\b|(?<![\w.])b\.?\s?sc|(?<![\w.])b\.?\s?com|(?<![\w.])b\.?\s?a\b|\bbba\b|\bbca\b|(?<![\w.])b\.?\s?des|(?<![\w.])b\.?\s?arch|integrated|dual degree|engineer.?s degree|diploma|\bmbbs\b|\bllb\b|undergrad/i;
+// Professional certificates are not degrees (they don't mark the start of a career).
+const CERTIFICATE = /\b(?:cisa|cism|cissp|itil|pmp|cfa|frm|acca|ccna|ccnp|aws certified|six sigma|scrum)\b/i;
+const yearOf = (l) => { const m = /\((\d{4})\)\s*$/.exec(l); return m ? Number(m[1]) : null; };
+
+/** Pass-out year of the FIRST degree (June of that year), or null. A master's/MBA taken after years of work
+ * is not the start of the career, so it only counts when no bachelor's is listed and no job came before it. */
+function graduation(p, job) {
+  const higher = (p.education || []).filter((l) => !(SCHOOL_LEVEL.test(l) && !DEGREE.test(l)) && !NOT_A_DEGREE.test(l) && !CERTIFICATE.test(l));
+  const first = higher.filter((l) => FIRST_DEGREE.test(l)).map(yearOf).filter((y) => y != null);
+  if (first.length) return asYear(Math.min(...first), 5);
+  const other = higher.map(yearOf).filter((y) => y != null);
+  if (!other.length) return null;
+  const g = asYear(Math.min(...other), 5);
+  return job != null && job < g - 1 ? null : g; // worked before this degree: it was a later degree
+}
+
+/** Earliest start of a real job (no internships / student roles) from "Company (Title, Mon YYYY - End · dur)". */
+function firstJob(p) {
+  const starts = [];
+  for (const line of [...(p.experience || []), ...(p.experience_more || [])]) {
+    const m = /\(([^]*?),?\s*(?:([A-Z][a-z]{2}) )?((?:19|20)\d{2}) - /.exec(line);
+    if (!m || INTERN.test(m[1])) continue;
+    const mon = m[2] ? MONTHS.indexOf(m[2].toLowerCase()) : 0;
+    starts.push(asYear(Number(m[3]), Math.max(0, mon)));
+  }
+  // Older lookups kept only the last 3 roles: their saved years_exp still knows the earliest job.
+  if (typeof p.years_exp === "number" && p.filled_at) {
+    const d = new Date(p.filled_at);
+    starts.push(asYear(d.getFullYear(), d.getMonth()) - p.years_exp);
+  }
+  return starts.length ? Math.min(...starts) : null;
+}
+
+// Years of work: from the LinkedIn lookup (career start after graduation), else the sheet's own figure.
 export function yearsOf(sheet, row) {
   const p = sheet.profiles[row.r];
   if (p?.status === "ok") {
-    if (typeof p.years_exp === "number") return { years: p.years_exp, approx: false };
-    const years = (p.experience || []).filter((l) => !INTERN.test(l)).flatMap((l) => (l.match(/\b(?:19|20)\d{2}\b/g) || []).map(Number));
-    if (years.length) return { years: Math.max(0, thisYear() - Math.min(...years)), approx: true };
+    const job = firstJob(p), grad = graduation(p, job);
+    const start = grad != null && job != null ? Math.max(grad, job) : grad ?? job;
+    if (start != null) {
+      const approx = !(p.experience_more || p.experience_count <= 3) && grad == null;
+      return { years: Math.max(0, Math.round((nowYear() - start) * 10) / 10), approx };
+    }
   }
   const col = sheet.headers.findIndex((h) => /years? of (?:work )?experience|work experience \(years\)|^experience \(years\)$/i.test(String(h)));
   const m = col >= 0 ? /\d+(?:\.\d+)?/.exec(String(row.cells[col] || "")) : null;
