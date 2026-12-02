@@ -3,7 +3,7 @@
 // Body: { columns: [{ header, samples: [string] }] } -> { roles: { "<header>": "<field>" }, model }
 // Vercel env var: GEMINI_API_KEY (same key as the data pipeline). Without it the caller falls back to
 // showing new columns under "More from the sheet".
-import { guard, json } from "@/lib/stealth";
+import { guard, json, geminiKey } from "@/lib/stealth";
 import { FIELDS } from "@/components/stealth/review";
 
 export const dynamic = "force-dynamic";
@@ -18,7 +18,7 @@ const CHOICES = Object.keys(FIELDS).filter((f) => f !== "linkedin");
 export async function POST(req) {
   const stop = await guard(req);
   if (stop) return stop;
-  const key = String(process.env.GEMINI_API_KEY || "").trim().replace(/^["']+|["']+$/g, "");
+  const key = geminiKey();
   if (!key) return json({ error: "AI matching is not set up (GEMINI_API_KEY is missing in Vercel)." }, 503);
   let body;
   try {

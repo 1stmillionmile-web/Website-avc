@@ -1,7 +1,7 @@
 // Final Review: list review sheets (GET) and upload one (POST, gzipped JSON).
 // No LinkedIn lookups here: cards come from the uploaded sheet. Founders already looked up on the
 // Stealth tab also get their saved older roles (cache.json in the data repo), which costs nothing.
-import { guard, json, readJson, commit, pretty, newSheetId, readGzipJson, errorResponse } from "@/lib/stealth";
+import { guard, json, readJson, commit, pretty, newSheetId, readGzipJson, errorResponse, geminiKey } from "@/lib/stealth";
 import { MAX_REVIEW_SHEETS, FIELDS, slugOf } from "@/components/stealth/review";
 
 export const dynamic = "force-dynamic";
@@ -16,7 +16,7 @@ export async function GET(req) {
   if (stop) return stop;
   try {
     const index = await readJson("review/index.json", { sheets: [] });
-    return json({ sheets: index.sheets || [], max_sheets: MAX_REVIEW_SHEETS, ai: !!process.env.GEMINI_API_KEY });
+    return json({ sheets: index.sheets || [], max_sheets: MAX_REVIEW_SHEETS, ai: !!geminiKey() });
   } catch (e) {
     return errorResponse(e);
   }

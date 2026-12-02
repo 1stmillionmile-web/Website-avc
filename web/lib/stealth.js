@@ -199,6 +199,17 @@ export async function startFill(count) {
 
 export const pretty = (obj) => JSON.stringify(obj, null, 1) + "\n";
 
+// The Gemini key in Vercel, whatever it was named (GEMINI_API_KEY, gemini_API_key2, GOOGLE_API_KEY...).
+export function geminiKey() {
+  const names = Object.keys(process.env).filter((k) => /gemini/i.test(k) ? /key/i.test(k) : /^google_(ai_|generative_ai_)?api_key$/i.test(k))
+    .sort((a, b) => (a.toUpperCase() === "GEMINI_API_KEY" ? -1 : b.toUpperCase() === "GEMINI_API_KEY" ? 1 : a.localeCompare(b)));
+  for (const k of names) {
+    const v = String(process.env[k] || "").trim().replace(/^["']+|["']+$/g, "").trim();
+    if (v) return v;
+  }
+  return "";
+}
+
 export function errorResponse(e) {
   console.error("stealth:", e?.message || e);
   return json({ error: e?.message ? String(e.message).slice(0, 300) : "Something went wrong." }, 500);
