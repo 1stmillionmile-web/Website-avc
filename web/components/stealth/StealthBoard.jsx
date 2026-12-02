@@ -13,7 +13,7 @@ const PICK_STORE = "stealth-sheet";
 const PAGE = 48;
 const MAX_UPLOAD = 4 * 1024 * 1024; // gzipped bytes; Vercel accepts 4.5 MB
 
-const store = {
+export const store = {
   get: (k) => { try { return localStorage.getItem(k); } catch { return null; } },
   set: (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch {} },
 };
@@ -22,14 +22,15 @@ class ApiError extends Error {
   constructor(status, message, extra) { super(message); this.status = status; this.extra = extra; }
 }
 
-async function api(key, path, { method = "GET", body, gzip = false } = {}) {
+// base: "/api/stealth" (this tab) or "/api/review" (Final Review tab).
+export async function api(key, path, { method = "GET", body, gzip = false, base = "/api/stealth" } = {}) {
   const headers = { "x-stealth-key": key };
   let payload;
   if (body !== undefined) {
     if (gzip) { payload = gzipSync(strToU8(JSON.stringify(body))); headers["Content-Type"] = "application/octet-stream"; }
     else { payload = JSON.stringify(body); headers["Content-Type"] = "application/json"; }
   }
-  const res = await fetch(`/api/stealth${path}`, { method, headers, body: payload, cache: "no-store" });
+  const res = await fetch(`${base}${path}`, { method, headers, body: payload, cache: "no-store" });
   const type = res.headers.get("content-type") || "";
   if (type.includes("octet-stream") && res.ok) return JSON.parse(strFromU8(gunzipSync(new Uint8Array(await res.arrayBuffer()))));
   let data = {};
@@ -235,7 +236,7 @@ function Upload({ passcode, perMonth, apifyOn, onDone, onCancel }) {
 
 // ---------------------------------------------------------------- dropdown with tick boxes
 
-function MultiSelect({ label, options, chosen, onChange }) {
+export function MultiSelect({ label, options, chosen, onChange }) {
   const [open, setOpen] = useState(false);
   const box = useRef(null);
   useEffect(() => {
@@ -290,7 +291,9 @@ function Remark({ remark, onSave }) {
   );
 }
 
-function Card({ sheet, row, status, decision, decisionBy, remark, years, priority, active, onPick, onMark, onRemark, extra }) {
+// pick: extra block above the remark (Final Review shows the first-round pick there);
+// markPrefix: "Final" makes the line under the buttons read "Final: Yes by …".
+export function Card({ sheet, row, status, decision, decisionBy, remark, years, priority, active, onPick, onMark, onRemark, extra, pick, markPrefix }) {
   const p = sheet.profiles[row.r];
   const ok = status === "filled";
   const sheetName = sheet.name_col >= 0 ? row.cells[sheet.name_col] : "";
@@ -339,8 +342,9 @@ function Card({ sheet, row, status, decision, decisionBy, remark, years, priorit
         {ok && p.connections != null && <span>{p.connections >= 500 ? "500+" : p.connections} connections</span>}
         {ok && p.location && <span>{p.location}</span>}
       </div>
+      {pick}
       <Remark remark={remark} onSave={onRemark} />
-      {decisionBy && decision && <div className="sf-markby">{decision === "Y" ? "Yes" : "No"} by {decisionBy}</div>}
+      {decisionBy && decision && <div className="sf-markby">{markPrefix ? `${markPrefix}: ` : ""}{decision === "Y" ? "Yes" : "No"} by {decisionBy}</div>}
       <div className="sf-yn">
         <button tabIndex={-1} className={decision === "Y" ? "on-y" : ""} onMouseDown={(e) => e.preventDefault()} onClick={() => onMark(decision === "Y" ? "" : "Y")}>Yes</button>
         <button tabIndex={-1} className={decision === "N" ? "on-n" : ""} onMouseDown={(e) => e.preventDefault()} onClick={() => onMark(decision === "N" ? "" : "N")}>No</button>
