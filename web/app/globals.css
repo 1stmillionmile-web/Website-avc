@@ -172,6 +172,9 @@ pre.log { background: #1f1e1d; color: #eee; padding: 12px; border-radius: var(--
 .sf-pick-remark { color: #d9dde6; font-style: italic; margin-top: 3px; }
 .sf-pick-tags { color: #c9cfdb; margin-top: 3px; font-size: 12px; }
 .sf-pick .sf-more { margin-top: 4px; }
+.sf-sector { background: #3d5a80; color: #e8f1ff; border-radius: 99px; padding: 0 9px; font-weight: 700; letter-spacing: .01em; }
+.sf-sectors { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 4px 0 10px; font-weight: 700; }
+.sf-sectors .muted { font-weight: 400; font-size: 13px; }
 .sf-newcols { border-radius: 8px; padding: 10px 12px; background: #f6efe3; color: #4a3b22; line-height: 1.5; }
 .sf-newcols.done { background: #e6f3ec; color: #1f4a35; }
 .sf-newcols.failed { background: #f8ece6; color: #5a3424; }

@@ -52,7 +52,8 @@ const KNOWN = [
   ["highlights", /highlight/i],
   ["priority", /^priority for asha$/i],
   ["companies", /^last companies$/i],
-  ["sector", /^likely sector classification$|^sector$/i],
+  ["sector", /^likely sector classification$/i],
+  ["sector", /sector|industry|vertical/i],
 ];
 // Seen before and not needed on the card (so they don't count as "new columns").
 const KNOWN_IGNORE = /^(linkedin ids?|profile links?|linkedin status|looked up on|screening hints|asha poc|news run|priority screening|remark by|sno\.?|s\.? ?no\.?|photo url|emails?|description|title|company name|arpita to check|column [a-z]+)$/i;
@@ -130,6 +131,41 @@ export function profileFromRow(cells, map) {
     location: one(get("location")),
     connections: Number.isFinite(conn) ? conn : null,
   };
+}
+
+// ---- Sectors: each team member looks after a few. One cell can list several ("Fintech, SaaS").
+// The same sector written differently ("FinTech", "Fin-tech", "fintech ", "Health & Wellness" vs
+// "Health and wellness") counts as one: compared without case, spaces, dashes or "&"/"and".
+export const sectorKey = (s) => String(s || "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "");
+const NOT_A_SECTOR = /^(n\/?a|na|none|nil|-|not available|not determinable|not determined|undetermined|not clear|unclear|unknown|tbd|others?|\?)$/i;
+
+/** Sector names in one cell. "Fintech / Insurtech" is two sectors (the founder shows under both);
+ * "Fintech (lending)" is Fintech; "Not determinable" is none. */
+export function sectorsOf(cell) {
+  const out = [];
+  for (const raw of String(cell ?? "").replace(/\([^)]*\)/g, " ").split(/[,;|/\n]|\s+\+\s+/)) {
+    const s = raw.replace(/\s+/g, " ").trim();
+    if (s && !NOT_A_SECTOR.test(s) && sectorKey(s) && !out.some((o) => sectorKey(o) === sectorKey(s))) out.push(s);
+  }
+  return out;
+}
+
+/** [{ key, label, n }] for the sector dropdown, most common first; label = the most used spelling. */
+export function sectorOptions(rows, col) {
+  if (col < 0) return [];
+  const count = new Map(), spell = new Map();
+  for (const row of rows) {
+    for (const s of new Set(sectorsOf(row.cells[col]))) {
+      const k = sectorKey(s);
+      count.set(k, (count.get(k) || 0) + 1);
+      const sp = spell.get(k) || new Map();
+      sp.set(s, (sp.get(s) || 0) + 1);
+      spell.set(k, sp);
+    }
+  }
+  return [...count.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([key, n]) => ({
+    key, n, label: [...spell.get(key).entries()].sort((a, b) => b[1] - a[1])[0][0],
+  }));
 }
 
 /** LinkedIn slug, same rule as stealth/fill.py slug_of (lower case, decoded, no trailing slash). */

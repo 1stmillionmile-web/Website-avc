@@ -292,8 +292,9 @@ function Remark({ remark, onSave }) {
 }
 
 // pick: extra block above the remark (Final Review shows the first-round pick there);
-// markPrefix: "Final" makes the line under the buttons read "Final: Yes by …".
-export function Card({ sheet, row, status, decision, decisionBy, remark, years, priority, active, onPick, onMark, onRemark, extra, pick, markPrefix }) {
+// markPrefix: "Final" makes the line under the buttons read "Final: Yes by …"; topTag: shown at the top
+// (Final Review shows the sector there).
+export function Card({ sheet, row, status, decision, decisionBy, remark, years, priority, active, onPick, onMark, onRemark, extra, pick, markPrefix, topTag }) {
   const p = sheet.profiles[row.r];
   const ok = status === "filled";
   const sheetName = sheet.name_col >= 0 ? row.cells[sheet.name_col] : "";
@@ -303,8 +304,9 @@ export function Card({ sheet, row, status, decision, decisionBy, remark, years, 
       data-r={row.r} onMouseDown={onPick} role="group" aria-label={`Row ${row.r}`}>
       <div className="sf-top">
         <span>Row {row.r}</span>
+        {topTag && <span className="sf-sector">{topTag}</span>}
         {priority && <span className="sf-prio">★ Priority</span>}
-        {ok ? (p.hints || []).map((h) => <span key={h} className="sf-hint">{h}</span>) : <span className={`sf-state ${status}`}>{STATUS_TEXT[status]}</span>}
+        {ok ? (topTag ? null : (p.hints || []).map((h) => <span key={h} className="sf-hint">{h}</span>)) : <span className={`sf-state ${status}`}>{STATUS_TEXT[status]}</span>}
       </div>
       <div className="sf-namerow">
         <div className="sf-name">{(ok && p.name) || sheetName || "Name not given"}</div>

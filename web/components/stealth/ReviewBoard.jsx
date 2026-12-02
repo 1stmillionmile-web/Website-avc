@@ -6,9 +6,11 @@
 // columns it hasn't seen before.
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { readXlsx, readCsv, guessLayout, xlsxBytes, gzipSync, strToU8, strFromU8, linkedinUrl, colLetter } from "./sheetfile";
-import { priorityFor, yearsOf, highlightOptions, tagsOf } from "./screening";
+import { highlightOptions, tagsOf } from "./screening";
 import { api, store, Card, MultiSelect } from "./StealthBoard";
-import { SENIORS, FIELDS, FINAL_COLUMN, mapColumns, applyAiRoles, pickOf, profileFromRow } from "./review";
+import { SENIORS, FIELDS, FINAL_COLUMN, mapColumns, applyAiRoles, pickOf, profileFromRow, sectorKey, sectorsOf, sectorOptions } from "./review";
+// This tab only presents the sheet: no Priority, no worked-out years, no screening hints. Years show
+// only when the sheet has a years column; everything else is the sheet's own text.
 
 const BASE = "/api/review";
 const KEY_STORE = "stealth-passcode";
@@ -236,7 +238,7 @@ export default function ReviewBoard() {
   const [note, setNote] = useState("");
   const [who, setWho] = useState("");
   const [needWho, setNeedWho] = useState(0);
-  const [prio, setPrio] = useState("any");
+  const [sectors, setSectors] = useState([]); // sector keys this reviewer looks after (remembered per name)
   const [tags, setTags] = useState([]);
   const [dlKey, setDlKey] = useState("all");
   const pending = useRef({});
@@ -245,6 +247,12 @@ export default function ReviewBoard() {
 
   useEffect(() => { const w = store.get(WHO_STORE); if (SENIORS.includes(w)) setWho(w); }, []);
   const chooseWho = (w) => { setWho(w); store.set(WHO_STORE, w || null); };
+  // Each reviewer's sectors are remembered in this browser under their name.
+  useEffect(() => {
+    let saved = [];
+    try { saved = JSON.parse(store.get(`review-sectors-${who || "anyone"}`) || "[]"); } catch {}
+    setSectors(Array.isArray(saved) ? saved : []);
+  }, [who]);
   useEffect(() => { setPasscode(store.get(KEY_STORE) || "open"); setPickId(store.get(PICK_STORE)); }, []);
 
   function pendingFor(id) {
@@ -366,37 +374,48 @@ export default function ReviewBoard() {
     if (!sheet) return null;
     const roles = sheet.roles || [];
     const at = (f) => roles.indexOf(f);
+    let sector = at("sector");
+    if (sector < 0) sector = sheet.headers.findIndex((h) => /sector|industry|vertical/i.test(String(h)));
     return {
       firstBy: at("first_by"),
       firstRemarks: roles.map((f, i) => (f === "first_remark" ? i : -1)).filter((i) => i >= 0),
       highlights: at("highlights"),
-      priority: at("priority"),
       years: at("years"),
-      more: roles.map((f, i) => (["other", "companies", "sector"].includes(f) ? i : -1)).filter((i) => i >= 0),
+      sector,
+      // "Priority for Asha" from the sheet is shown as plain text here, like any other column.
+      more: roles.map((f, i) => (["other", "companies", "priority", "sector"].includes(f) && i !== sector ? i : -1)).filter((i) => i >= 0),
     };
   }, [sheet]);
 
   const screen = useMemo(() => {
-    const years = {}, prioMap = {}, rowTags = {};
-    if (!sheet) return { years, prio: prioMap, rowTags, options: [], nPrio: 0, firstNames: [] };
-    let nPrio = 0;
+    const years = {}, rowTags = {}, rowSectors = {};
+    if (!sheet) return { years, rowTags, rowSectors, options: [], sectorOpts: [], firstNames: [] };
     const names = new Map();
     for (const row of sheet.rows) {
-      const ycell = cols.years >= 0 ? String(row.cells[cols.years] || "") : "";
+      // Years only as the sheet states them; nothing is worked out here.
+      const ycell = cols.years >= 0 ? String(row.cells[cols.years] || "").trim() : "";
       const ym = /\d+(?:\.\d+)?/.exec(ycell);
-      years[row.r] = ym ? { years: Number(ym[0]), approx: /approx|~|about|\+/i.test(ycell) } : yearsOf(sheet, row);
-      prioMap[row.r] = cols.priority >= 0 ? /^\s*(1|y|yes|true|★)/i.test(String(row.cells[cols.priority] || "")) : priorityFor(sheet, row);
-      if (prioMap[row.r]) nPrio++;
+      years[row.r] = ym ? { years: Number(ym[0]), approx: /approx|~|about|\+/i.test(ycell) } : { years: null, approx: false };
       rowTags[row.r] = cols.highlights >= 0 ? tagsOf(row.cells[cols.highlights]) : [];
+      rowSectors[row.r] = cols.sector >= 0 ? sectorsOf(row.cells[cols.sector]).map(sectorKey) : [];
       const by = cols.firstBy >= 0 ? String(row.cells[cols.firstBy] || "").trim() : "";
       if (by) names.set(by, (names.get(by) || 0) + 1);
     }
+    const sectorOpts = sectorOptions(sheet.rows, cols.sector);
+    const blank = sheet.rows.filter((row) => !rowSectors[row.r].length).length;
+    if (cols.sector >= 0 && blank) sectorOpts.push({ key: "__none", label: "No sector given", n: blank });
     return {
-      years, prio: prioMap, rowTags, nPrio,
+      years, rowTags, rowSectors, sectorOpts,
       options: highlightOptions(sheet, cols.highlights),
       firstNames: [...names.entries()].sort((a, b) => b[1] - a[1]),
     };
   }, [sheet, cols]);
+  const chooseSectors = (next) => {
+    refilter(() => setSectors(next));
+    store.set(`review-sectors-${who || "anyone"}`, next.length ? JSON.stringify(next) : null);
+  };
+  // Sectors saved earlier that this sheet doesn't have don't hide everything.
+  const activeSectors = sectors.filter((k) => screen.sectorOpts.some((o) => o.key === k));
 
   const counts = useMemo(() => {
     const c = { all: 0, Y: 0, N: 0, open: 0 };
@@ -418,8 +437,10 @@ export default function ReviewBoard() {
       if (mark === "Y" && d !== "Y") return false;
       if (mark === "N" && d !== "N") return false;
       if (firstBy !== "any" && String(row.cells[cols.firstBy] || "").trim() !== firstBy) return false;
-      if (prio === "yes" && !screen.prio[row.r]) return false;
-      if (prio === "no" && screen.prio[row.r]) return false;
+      if (activeSectors.length) {
+        const mine = screen.rowSectors[row.r];
+        if (!activeSectors.some((k) => (k === "__none" ? !mine.length : mine.includes(k)))) return false;
+      }
       if (tags.length && !tags.some((t) => screen.rowTags[row.r].includes(t))) return false;
       if (q) {
         const p = sheet.profiles[row.r];
@@ -429,7 +450,8 @@ export default function ReviewBoard() {
       return true;
     });
   // `frozen` (not live decisions) so marking a card doesn't make it jump out of the list
-  }, [sheet, cols, query, frozen, mark, firstBy, prio, tags, screen]);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [sheet, cols, query, frozen, mark, firstBy, sectors, tags, screen]);
 
   const refilter = (fn) => { fn(); setFrozen(sheet?.decisions || {}); setActive(0); setLimit(PAGE); };
 
@@ -647,6 +669,17 @@ export default function ReviewBoard() {
 
       {sheet && !loading && (
         <>
+          {screen.sectorOpts.length > 0 && (
+            <div className="sf-sectors">
+              <span>{who ? `${who}’s sectors` : "Sectors"}:</span>
+              <MultiSelect label="Sector" options={screen.sectorOpts} chosen={activeSectors} onChange={chooseSectors} />
+              <span className="muted">
+                {activeSectors.length
+                  ? `${shown.length} founder${shown.length === 1 ? "" : "s"} in ${activeSectors.length === 1 ? "this sector" : `these ${activeSectors.length} sectors`} (remembered for ${who || "this browser"})`
+                  : "All sectors shown. Tick the ones you look after; you can pick several."}
+              </span>
+            </div>
+          )}
           <div className="filters sf-filters">
             <select value={mark} onChange={(e) => { const v = e.target.value; refilter(() => setMark(v)); }} aria-label="Final mark">
               <option value="any">Final: any ({counts.all})</option>
@@ -664,11 +697,6 @@ export default function ReviewBoard() {
               <MultiSelect label={String(sheet.headers[cols.highlights] || "Highlights").replace(/\s*-\s*tracxn$/i, "")}
                 options={screen.options} chosen={tags} onChange={(next) => refilter(() => setTags(next))} />
             )}
-            <select value={prio} onChange={(e) => { const v = e.target.value; refilter(() => setPrio(v)); }} aria-label="Priority for Asha">
-              <option value="any">Priority: any</option>
-              <option value="yes">★ Priority for Asha ({screen.nPrio})</option>
-              <option value="no">Not priority</option>
-            </select>
             <input type="search" placeholder="Search name, company, school…" value={query} onChange={(e) => { const v = e.target.value; refilter(() => setQuery(v)); }} />
           </div>
           <p className="sf-keys">
@@ -681,7 +709,8 @@ export default function ReviewBoard() {
               {visible.map((row, i) => (
                 <Card key={row.r} sheet={sheet} row={row} status={sheet.profiles[row.r] ? "filled" : "nolink"}
                   decision={sheet.decisions[row.r] || ""} decisionBy={sheet.decision_by?.[row.r]} remark={sheet.remarks?.[row.r]}
-                  years={screen.years[row.r]} priority={screen.prio[row.r]} markPrefix="Final"
+                  years={screen.years[row.r]} priority={false} markPrefix="Final"
+                  topTag={cols.sector >= 0 ? String(row.cells[cols.sector] || "").trim() || "No sector given" : ""}
                   active={i === active} onPick={() => setActive(i)} onMark={(v) => { setActive(i); setDecision(row.r, v); }}
                   onRemark={(v) => setRemark(row.r, v)} pick={firstPick(row)} />
               ))}
