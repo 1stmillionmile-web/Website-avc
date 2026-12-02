@@ -117,8 +117,12 @@ pre.log { background: #1f1e1d; color: #eee; padding: 12px; border-radius: var(--
 .sf-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 14px; }
 .sf-card { background: #2f3a51; border: 1px solid #3d4862; border-radius: 10px; padding: 14px 16px 12px; color: #fff;
   font-family: var(--font-body), sans-serif; font-size: 13px; line-height: 1.45; display: flex; flex-direction: column;
-  cursor: default; outline: none; transition: box-shadow .12s, border-color .12s; scroll-margin: 90px; }
-.sf-card.active { border-color: #e2ea6a; box-shadow: 0 0 0 2px #e2ea6a; }
+  cursor: default; outline: none; transition: box-shadow .15s, border-color .15s, transform .15s; scroll-margin: 90px;
+  position: relative; }
+/* Selected card: thick bright outline, soft glow and a slight lift so it is easy to spot while moving. */
+.sf-card.active { border-color: #e2ea6a; z-index: 2; transform: scale(1.03);
+  box-shadow: 0 0 0 3px #e2ea6a, 0 0 18px 2px rgba(226, 234, 106, .45), 0 12px 28px rgba(0, 0, 0, .35); }
+@media (prefers-reduced-motion: reduce) { .sf-card.active { transform: none; } }
 .sf-card.yes { background: #2b4a3f; border-color: #3f6b58; }
 .sf-card.no { background: #3a3340; border-color: #54485a; opacity: .82; }
 .sf-card.yes.active, .sf-card.no.active { border-color: #e2ea6a; }
