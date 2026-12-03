@@ -1,6 +1,21 @@
 {
   "runs": [
     {
+      "started": "2026-12-03T19:05:53+05:30",
+      "date": "2026-12-03",
+      "ai": true,
+      "items_seen": 0,
+      "items_new": 0,
+      "deals_added": 0,
+      "news_added": 0,
+      "signals_added": 0,
+      "ai_calls": 0,
+      "model": "",
+      "pending_left": 0,
+      "errors": [],
+      "finished": "2026-12-03T19:05:55+05:30"
+    },
+    {
       "started": "2026-12-03T14:40:04+05:30",
       "date": "2026-12-03",
       "ai": true,
@@ -314,7 +329,7 @@
       "ok": false,
       "items": 0,
       "error": "fetch failed: HTTP Error 403: Forbidden",
-      "at": "2026-12-03T09:10:04+00:00"
+      "at": "2026-12-03T13:35:53+00:00"
     },
     "Sifted": {
       "kind": "feed",
