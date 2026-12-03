@@ -1,6 +1,59 @@
 {
   "items": [
     {
+      "id": "9e1d559cf1a3",
+      "date": "2026-12-03",
+      "published": "2026-12-03T02:33:46+00:00",
+      "title": "Centre announces first set of beneficiaries under BIRAC–RDI Fund",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQS1hZQWxSQ090Y0ZRQzdTNEhpd2FKd1JCNUhwRVBuOGVsbjllLVdZZFVBMjNjc0NVMk9zRUNpdHI1WTBHRzM0ZEJBNVByRkdPYk05SVBTSnJ2dm9GQkhvUS1kN2VqQl9pampEOFdhV3VlaDlqSjdMaS1pd01QYlByTHZEUkd1MFJDdnc2aXpidVR0UzljbUNr?oc=5",
+      "source": "RDI Fund",
+      "publisher": "Medical Buyer",
+      "region": "india",
+      "sectors": [],
+      "kind": "grant"
+    },
+    {
+      "id": "f8637bfb9e97",
+      "date": "2026-12-02",
+      "published": "2026-12-02T11:53:54+00:00",
+      "title": "Centre announces first national call for Rs 2,000 crore BIRAC–RDI Fund to boost biotech sector",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdnAzXy1LR2dyblJkbzV3YlQ2bi1rdmJwWEFXQ2ZpSkUzQ1BSVVlJUmprSjRweDFYc1pva1pOT2lPNml3bUpVSXluU0hTN2RTV196RExFeXA4ZnFnYkQ3RFlfVHo0ZTNaMzVpZ211TVBZcWd5ejg3T0RsODdoZnAwWVpUc3hkQ3hQTDkySzNfd25vXzBVd0VwTTBsUC1zVjdhckNCbjNUTDZtY2RTTXJxQlJlSGtTRnhBNGtv?oc=5",
+      "source": "BIRAC BIG",
+      "publisher": "DD News",
+      "region": "india",
+      "sectors": [
+        "Healthcare"
+      ],
+      "kind": "grant"
+    },
+    {
+      "id": "e5be471ab4e1",
+      "date": "2026-12-02",
+      "published": "2026-12-02T06:57:28+00:00",
+      "title": "Government announces first set of beneficiaries under BIRAC–RDI Fund",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc1JJM2YwQ3NPdXRjNW05OXk0VDVRQVdkNkRiaHU1VDNGdnNnemhpZVRCWnp0cTMtM1phYzdpSHhHelVZZFlULVI5Z2tZMnFabGtoS0k5dUtZU09TV2VTVV9ZaWFWWlFxNXVtaklyNXhqdHM0RUlCLVFoeWFGZlQzajcwcGhlR0N6Z2gwSmEzQVl2dWo0WWhOUHVObUdSckE3OENoNV9ha1FHRHQwYWN3SExPUjRrSjZyMHMzeg?oc=5",
+      "source": "RDI Fund",
+      "publisher": "BioSpectrum India",
+      "region": "india",
+      "sectors": [],
+      "kind": "grant"
+    },
+    {
+      "id": "07f91e55f4a5",
+      "date": "2026-12-02",
+      "published": "2026-12-02T06:53:35+00:00",
+      "title": "Grevoro Takes 26% Stake in IISc-Incubated SciDentAi to Accelerate Low-Carbon Metals Manufacturing",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSkV5YlNYN3ZVZDcwd3FjM1RuNnBYc193VVhabUNkZEJ4RTBfclNUOXVMUjBlRXBDY0otbTM4VnVpMzdIbGs1NnBCM2c4ek1HOFA3dmlIQk1Ic01jdVlfa3FScUxzdklyUnQ1dG5xd1F4TmRjSUUycTMtSXVhd3lvSm5RVXV6RUNQTUFfVmZGb3N0MWdPM19CemprWU9YSDFIeTZ2M25xYThFbGpKTVRJeUhnMC1uMkdmb0cxRERUeER2NGdiR1ZlTndocVFPOTc5a2xN?oc=5",
+      "source": "IISc FSID / SID",
+      "publisher": "Indian Startup Times",
+      "region": "india",
+      "sectors": [
+        "Sustainability",
+        "Manufacturing"
+      ],
+      "kind": "incubator"
+    },
+    {
       "id": "aa2e35c078bd",
       "date": "2026-12-01",
       "published": "2026-12-01T13:57:00+00:00",
@@ -75,6 +128,18 @@
       "kind": "accelerator"
     },
     {
+      "id": "754ae77ed306",
+      "date": "2026-11-28",
+      "published": "2026-11-28T08:00:00+00:00",
+      "title": "Surat: SGCCI and i-Hub Gujarat organized 'Startup Demo Day 4.0', three startups presented business ideas",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPdUlmMTN3dXdVbDdNd1UzWVpuUEdSNVpZMGtDM0lOWlFTeG94QzBxaWlTcHF6UWpuTEk2TjVkbG4wN2F4eDlRRWJKMzlsYy1mSzhTYTFQX0h2VnBoRWt6NHBBaTNVelRzQ3VSVTV4dWdCVzlCMWhURXBqb1hKTVNRbFo4a2xqSFhKbmt1TmZBNGxpZVVuWGNZNHloUGNfVWRYc0p6dmhoWlA3MC1MOWJBS2tCQVJUb1lrWkhhdVh6NWtlUkRQZTA0ZEdjZEFXRUphUVJQUnJia21Iajd3VWNhZnJlN3NWXzZ3a2trakI5c01TdkhoMkpmMWpBUmdEaGFOZUV2YVRQYlgtdDBQWVAwWHIyV0pZb2c?oc=5",
+      "source": "Demo days India",
+      "publisher": "Dailyhunt",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
       "id": "39f260127d97",
       "date": "2026-11-27",
       "published": "2026-11-27T17:16:21+00:00",
@@ -106,6 +171,18 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRlU5bzlmanNkV3FVQXVxOGxTaDA3djhMWEljbWZoZWF2UHF2OGtINE5YLVhmbVRnRUlrUjlLV0lpNlRpdDQ0X3JVSV9GeF83V3k1X0tzeGQtVjV0WkhuYWNiYkJDS1VOcmM3SF9VUXFiaEVDcUlIUG40X1IxM1NBYVdBRjJPdERaWUxka2ZOQWJUQjBSdWVMU1ZkaUZhQng4bVU2UGFjNlJHRUVvOVozY2w0S3pldw?oc=5",
       "source": "Y Combinator India",
       "publisher": "Tech Funding News",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
+      "id": "4a417a47ef16",
+      "date": "2026-11-26",
+      "published": "2026-11-26T10:08:26+00:00",
+      "title": "16-year-old builds AI missile startup, secures over Rs 4 crore from Y Combinator: Who is Henrijs...",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPR0I0WU1WUXNwUnJPWUFCN1hLcnJKNzNUbDlMOXZYaHdBeGQ5dWdJWWNEMWstbnFRRjlJRVVtZnhQWm9nUzhoelNUX2xmWXNzX3J6OXdVdnNTU0pTQVZTSVZSTXhXMm82bzBZb0ZEQUg0TFpKS0pUekljYTJ6Z1FuYWNwT2FaU1BoWTBEVFpxVm5PZmQ4WEdMOVhRN1VucUpMWmlyYXNncFF0UFpHelhxVldBSU9GSFhudGQ1V2ZSUVEtV25qbXo1bHBKSFZBSjI5U1liS1pJZEM2bHRQcWVRcWVVUGhnZ0J3YUZkNlFmRmcyODVObGJSa0pR0gH_AUFVX3lxTFBLV2w0MnMwYTJHc2ZSaENWclpMcTUzMGdfNl9UVmdEMmo0WktPR0tHNVFXQUd2b0FmOWM5SXZsZEZ0RGxrQk44WUpUZ3hkM01EZWhuVTBDUGVUZ1YwUnhlTDBZOE94SkZmVGNNdWNJUk94UHh5WVR1cmJMRXk5X2dyYmtoSjBzV2pvMUlkZHpSRVdYYTVCb04xcW1VYkE4RXhaLU1KYzBsamV1eEI1V0tzQjJzdU13YlFLMmREUkZoQ1BaU3ZFWm5QSTZqaEVRb2MxOGZrekpOTS1ZQzluUGh1ckplMmZQOXVYbVhVbEFfQnVWdkV4VjVYcHdpeGlJYw?oc=5",
+      "source": "Y Combinator India",
+      "publisher": "Moneycontrol.com",
       "region": "india",
       "sectors": [],
       "kind": "accelerator"
