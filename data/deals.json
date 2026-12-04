@@ -2,6 +2,168 @@
   "schema": 1,
   "deals": [
     {
+      "id": "isomorph-2026-12-03",
+      "date": "2026-12-03",
+      "startup": "Isomorph",
+      "website": "",
+      "sector": "MSME Technology",
+      "industry": "AI governance enterprise software",
+      "stage": "Seed",
+      "amount": "$3.5 Mn",
+      "amount_inr_cr": 30.8,
+      "investors": [
+        "RTP Global",
+        "TechU Ventures",
+        "Anupam Mittal"
+      ],
+      "lead_investor": "RTP Global",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Inc42",
+      "source_url": "https://inc42.com/buzz/ai-startup-isomorph-nets-3-5-mn-to-accelerate-gtm-efforts/",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/ai-startup-isomorph-nets-3-5-mn-to-accelerate-gtm-efforts/"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/rtp-global-leads-35-mn-seed-round-in-enterprise-technology-startup-isomorph-12862056"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeEhNNDZ6V3JqY2gxR3cyNW5uLWh4c1A5OEI5bHd2MWRYRWFLU2s3bjBWVHRLQVB6THczZTN0WUQ0ZW9xZmdaQU9TcGYzQVRvOVNFaTlPcDN3VzE4aFVoTVl6SUI3MElBQUxBMzMwOTdWZ3hwYjJkSFY4RnM3XzY5c3Y1MDEyYjktYUNSODFiaFVBWk5nV2tpMnV0a3lGYzE1RFowSjNxU3FrS05GT1pjcUtxQ0jSAbQBQVVfeXFMUHhITTQ2eldyamNoMUd3MjVubi1oeHNQOThCOWx3djFkWEVhS1NrN24wVlR0S0FQekx3M2UzdFlENGVvcWZnWkFPU3BmM0FUbzlTRWk5T3Azd1cxOGhVaE1ZeklCNzBJQUFMQTMzMDk3Vmd4cGIyZEhWOEZzN182OXN2NTAxMmI5LWFDUjgxYmhVQVpOZ1draTJ1dGt5RmMxNURaMEozcVNxa0tORk9aY3FLcUNI?oc=5"
+        },
+        {
+          "name": "BW Disrupt",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa1g1NHZfZ1NVLUhVMkQyRkprLXpYZ2xhLUhjY2lUUGt1LUY0ekJfbjllRGxPSVdwM1d0SGtWR3p5amNENlh4OHc5N05SMUtKYzJ2Q09lYjNFWEVZTHBnMXdxNi1sVDZtODFBUjJmMDdPMXNRWXZZa2VqZFNobzhGR25kd1d1NVVwalV2WVQwSmlpMXU2QUhQUGpNcXpsVURmbHlWSkZ6UTRzS0VBdFVRbm1idHJlb2hxVWZKU3dNSTJlTjJzcjhhSg?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-04"
+    },
+    {
+      "id": "metamob-studios-2026-12-03",
+      "date": "2026-12-03",
+      "startup": "MetaMob Studios",
+      "website": "",
+      "sector": "Consumer",
+      "industry": "Gaming studio",
+      "stage": "Seed",
+      "amount": "$5.7 Mn",
+      "amount_inr_cr": 50.16,
+      "investors": [
+        "MIXI Global Investments"
+      ],
+      "lead_investor": "MIXI Global Investments",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Inc42",
+      "source_url": "https://inc42.com/buzz/exclusive-former-nazara-absolute-sports-execs-gaming-startup-metamob-raises-5-7-mn/",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/exclusive-former-nazara-absolute-sports-execs-gaming-startup-metamob-raises-5-7-mn/"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRlJiemM5MHZRXzRBcWtzdHM4eDNuUWZ0UU04Q05CSFlGdTFpLTc3Uml3U2pVek5xbzR1Sk4wZ2x3a2ZyZmRsQnFrSGdJZ2ctVFpuSXg4YWwxN0ZjOW1yZlBIMGRUZXYxUW5TZ3RBS2xjSUc3Unl0Q2FPbHZhOTN1OTJuWXEwMS1RSVMxYzhINHU0eC0xdHNORGt5bDI4RGttTU16SUUzbGstUQ?oc=5"
+        },
+        {
+          "name": "Indian Retailer",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNkk1aVY5eEVCTWg5SUxUb093clFjb251azljczF0US05WTRrS2J2LWh2NDVlR0V1U1NiWXlSV0d0cHRKcFhhMC1oN3hJVlloTTkzM3hDVUtZckZ6VmJWb2hycElhRWY5bmJCZmJUTHFLSE51Tm9UQ29FQnVWY0pYd3FnWWVvM2Z1R1ZabWQ0ZV9IT0hEWUs1WnRubl9BZ01BRlUza09kVHRCQmRVVzc0Um1UQm5EWGtpNWZiT0NLM09hMjZk?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-04"
+    },
+    {
+      "id": "anubal-fusion-2026-12-03",
+      "date": "2026-12-03",
+      "startup": "Anubal Fusion",
+      "website": "",
+      "sector": "Deeptech",
+      "industry": "Laser-driven nuclear fusion technology",
+      "stage": "Seed",
+      "amount": "₹25 Cr",
+      "amount_inr_cr": 25.0,
+      "investors": [
+        "Rainmatter",
+        "Speciale Invest",
+        "BYT Capital",
+        "Manish Gandhi",
+        "Ravindranath",
+        "Mukul Jain",
+        "BIRAC-RDI Fund"
+      ],
+      "lead_investor": "Rainmatter, Speciale Invest",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Inc42",
+      "source_url": "https://inc42.com/buzz/anubal-fusion-bags-%e2%82%b925-cr-to-advance-nuclear-fusion-rd/",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/anubal-fusion-bags-%e2%82%b925-cr-to-advance-nuclear-fusion-rd/"
+        },
+        {
+          "name": "BW Disrupt",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYlYxXy1RR3lwWFFoRTJzN3V5Q2VoYmdEOUItMF9PVHNUNnQtMlNhaXJCTGJlYkhGWW5NSjQ2bEhiTHBBT3BsTW9YcEJGSWlxSTlueXBRa2tkUEI5U0E1UklrRkR5ZUQ0MllZR3kxbkdKTFNXbTZHMHFDMUNpZkRqY0QzYlBha2RLRnhoeDNoTU9veEpGNlZOWG8wdmlIZEdueS1jQ1BoZXl4UFNuYzlsWTZJU3dRZXZEWjM4T1ZGRmo2djU4WVl2Ug?oc=5"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/deep-tech-startup-anubal-fusion-raises-rs-25-cr-led-by-rainmatter-speciale-invest-12861899"
+        },
+        {
+          "name": "TICE News",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdXRteHYyTEtZTUdPSENoNkFKbUZPX2NYMXF3ZzlxOVV5Um81T1pOaU9scUJhMWFRSEtqd3ZFd21IZWRXd0FpRDBxalZoOXU0QU1MNzVyNmJSamRhNG0tSFlkdHRfb04zU1p5a2wtLTZYcEZZTHA4WXRrbm92dy1zZXAtOGpwaV9UdTVCVFE0X25peFZ6YklvLVR5VUhBeDY3OHJleWVaSHRPUUlfSnV2c1BTOUNIM29ZY3U0a043cnAya3lYenhqbTg4cGxqZjJJQXEwZXpZNXdrZXVBdFM2dWJ1ZVczS2RSN3dyT9IB7AFBVV95cUxQdXRteHYyTEtZTUdPSENoNkFKbUZPX2NYMXF3ZzlxOVV5Um81T1pOaU9scUJhMWFRSEtqd3ZFd21IZWRXd0FpRDBxalZoOXU0QU1MNzVyNmJSamRhNG0tSFlkdHRfb04zU1p5a2wtLTZYcEZZTHA4WXRrbm92dy1zZXAtOGpwaV9UdTVCVFE0X25peFZ6YklvLVR5VUhBeDY3OHJleWVaSHRPUUlfSnV2c1BTOUNIM29ZY3U0a043cnAya3lYenhqbTg4cGxqZjJJQXEwZXpZNXdrZXVBdFM2dWJ1ZVczS2RSN3dyTw?oc=5"
+        },
+        {
+          "name": "BusinessLine",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNREJJZzRQbk0wekJkYlBhUUN3VzhHVThXMEpKRjU2a2lXVWtpQ2E5Szd2NFFxTGxaRVcwZm5HeV9YbkRwRm9QOVhSNnhxb1RRRXNDUUJjdTNSbnY1R0ljbkdXT2FFSm41QnhmN1d6RndaWHFJNTlDX3NXc1NUUm9WcDQ0Tjl5VXhUc3RncHFfNGJGdnl2ZDVzR2wwa3JvMkxJcVNmd3R1X3h0QXd0bjFiQWNEcnlyU3VCTzA3cVFleDRUNXhDbzNUONIByAFBVV95cUxNREJJZzRQbk0wekJkYlBhUUN3VzhHVThXMEpKRjU2a2lXVWtpQ2E5Szd2NFFxTGxaRVcwZm5HeV9YbkRwRm9QOVhSNnhxb1RRRXNDUUJjdTNSbnY1R0ljbkdXT2FFSm41QnhmN1d6RndaWHFJNTlDX3NXc1NUUm9WcDQ0Tjl5VXhUc3RncHFfNGJGdnl2ZDVzR2wwa3JvMkxJcVNmd3R1X3h0QXd0bjFiQWNEcnlyU3VCTzA3cVFleDRUNXhDbzNUOA?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-04"
+    },
+    {
+      "id": "aiengineer-2026-12-03",
+      "date": "2026-12-03",
+      "startup": "AIEngineer",
+      "website": "",
+      "sector": "Sustainability",
+      "industry": "AI for biogas plant efficiency",
+      "stage": "Undisclosed",
+      "amount": "$210,000",
+      "amount_inr_cr": 1.85,
+      "investors": [],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Energetica India Magazine",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVkFoZ2EwZ2E1cXI4NUdzYnN3NWlkeEpFbFdYTzU5Qk9od0gtWDE1cXBYVGpoZ0FGUnZiUmQxbmk5NHU1VVNpejd5Mk9HQnpERDhfY2VEZEsxUTQ5MGpVUExuNjZ3ZEJuM2lrVTdfemtaRDJqczFQMWktcHBrSmJydmpkdUhrMTVydTZJeVhIQmVpMXVTbzFXVGxIOG9zT2Y5OW1FTVROV18xTG1VNkNQTHRQWjQ5aGM?oc=5",
+      "sources": [
+        {
+          "name": "Energetica India Magazine",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVkFoZ2EwZ2E1cXI4NUdzYnN3NWlkeEpFbFdYTzU5Qk9od0gtWDE1cXBYVGpoZ0FGUnZiUmQxbmk5NHU1VVNpejd5Mk9HQnpERDhfY2VEZEsxUTQ5MGpVUExuNjZ3ZEJuM2lrVTdfemtaRDJqczFQMWktcHBrSmJydmpkdUhrMTVydTZJeVhIQmVpMXVTbzFXVGxIOG9zT2Y5OW1FTVROV18xTG1VNkNQTHRQWjQ5aGM?oc=5"
+        },
+        {
+          "name": "Dealroom",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ2tQR21xWEV1S0RFME1JOGRFLWRMel8wc1R4UkRnRlhuNi1KWlg5V3hCaUl1bzkzTjhzV0RmUE1JSHY4UWdNZmx4TWg0aVVRNkg3Vmw3dkVCVVQ1dUxrWThweWJoN1hqbDFHeDdVZjJZa2YtTmxWU00wVFNPemt4YlpqTkRpS3A3VVZaWkFhSFlVcVRTRjRB?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-04"
+    },
+    {
       "id": "farmart-2026-12-03",
       "date": "2026-12-03",
       "startup": "FarMart",
@@ -16,7 +178,8 @@
         "Orios Capital",
         "Belgian Investment Company for Developing Countries (BIO)",
         "Orios Venture Partners",
-        "IFDK"
+        "IFDK",
+        "BIO"
       ],
       "lead_investor": "Impact Fund Denmark",
       "founders": "",
@@ -41,6 +204,22 @@
         {
           "name": "Mint Companies",
           "url": "https://www.livemint.com/companies/start-ups/farmart-raises-35-million-from-impact-fund-denmark-orios-venture-partners-11796191420806.html"
+        },
+        {
+          "name": "BW Disrupt",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSVltYlpON0Z1d1F5SjhaRzhlTk1wSWpyUENmTGg0NnUyWERKRGRqbUVrbFhqVTd6bHpJMFVXQWxCczlpZ2hQRVVfejg0ekpDbDRXOXpFTEZHT0M2Z0VEaHNOMDAyZzRlLTdndUpGQUZwUEdzbDFLM2x3T09YMXF4WkwwYkh0Yl9zQlVZazR0WTBVRDZrN0ZTOWdUR1pSWU52WTZmajdLMnZZYm00cVAwc0RwZw?oc=5"
+        },
+        {
+          "name": "Indian Retailer",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLTVWN1Q4OERkRmpmUll5ZXN4eGxMb3hzT0ZJY2NQU29CTUIxb0s3cW1rWElHb1JZdHltbWNXUWFGLUZJeGJ1MlkwdmtjNEtOMXFHQ0QwRmtIMkZnaDg1U1A5TW1nclpMc1lqRmpycUUxSzhjMGZtR3VoRVVfeUJmNXRLT1NmQlQ2Y1lzVkJrLUFaZW00UkxSTnVaNDJ2enM3Z1EtU3p5MWE?oc=5"
+        },
+        {
+          "name": "Bharat Fast",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT1c0SVV6dGpCTm03Q0UzWTZnbXlzbGZzV2JRSldqOVFDakxWTkRUeXhGRzJ3MzdBT3piQjJJVXJYbE1BSWdZTkpmSDB1SElUcFU1MXRScFAyWEhjX21YNENKREVBU3JORzB4bFVDRGhTWVlOV2FIa3J3b3RiWm11aEoxRi1WWG5TQWFXN0ZR?oc=5"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQU3JvWldTenNKUnZZaGYzYzJFek1Da0pReUl2bmNFRjhCWll1MmJ3OVJNMldSUUJPb1cyVS1MMEJtYy1QX3N5MjY5WnFRaklnRy1jVDNQc2NTM2hUYjVzMzBXeklzSmFIV3JnWXhNUkljOXh1R2RfcTh4LWp2S2JyVl9IYWFUYXdYVjZyai1rQUUwOWhtNmhtdHdMTEphYi1DbzFRTUhkYXhzYWE3ZWJ2cXVZOVpwY1VuWnU1aTJOVWpZN2JrSnlPdFMwYnVZWm1RT1EyNNIB2gFBVV95cUxPUzhvR2FPMTVhaFJGQU5tMi1PbzBhZWctbVBOYTJKcUZHel9tOUZPTHJEcEpLaEppTEFRVzhFWHNFVUFXdG0yZU5XWXVkTkRxU1BNRWNyTDkyNzVPZHY1dmxZRkZRX21CcUlOZ0Y2NEh3MnFEdE11U2pQdWJidDNqV0d0VnN3SG9mcXNIb05MX1BIbklydTIwZFg0X3JHZm1vNjFFZlRJU3MwZ0lXSmhBUVZSYlV1WFhpZ1dlaXdtUDNHNmhaLTNyVzB6bzRUWTlKRktUNWFfMUo0Zw?oc=5"
         }
       ],
       "check": false,
@@ -183,6 +362,10 @@
         {
           "name": "Indian Retailer",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQlRYTTFxcXJhTllWZXZDOHUxM2ZUODYyUUNXNFVkTmt3UzdUenEtVmRLODlKVHhqSm5pNDJGSHlrZTFNNGVPRkVubkFKVzF0RXRnTk5od2pRMVdIRmEtTVprT2RnRWc1dnZJcWdIREtlcHVsbUF1TDg4MzU0WW9lQWVlSjNkUWdhbVVQZERQN1VNaEFPcmlwUVJqeFhYX0tSd3JUdmhNTFZJWXVwWUE?oc=5"
+        },
+        {
+          "name": "BW Disrupt",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYWt3TWRmel9HYzNHcEVhaW9IeW11ZUlMd0tJQnd0NUQ5SzNBaTFRdEdLU1YxRWNhVElKY3ZMUE1ybHFib3FBUEhIZW9zUlAwdkp5ck84M0JPYWNEYy15aFR4Mkt1UmdhMl80S2l6Y2Z3QUJVVjlBUUJxVUFhT1JqVGZiZU1oZU5KT2thTS16MFUyVTFKSlFyTTZnM2ZkOVJSbkwtSkxpSmNxWTZtYzJZ?oc=5"
         }
       ],
       "check": false,
@@ -789,7 +972,8 @@
       "amount_inr_cr": 660.0,
       "investors": [
         "Peak XV Partners",
-        "Abu Dhabi Investment Authority"
+        "Abu Dhabi Investment Authority",
+        "Peak XV"
       ],
       "lead_investor": "Peak XV Partners",
       "founders": "",
@@ -818,6 +1002,10 @@
         {
           "name": "Indian Startup News",
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2VON3ZMUW5wbFBtM3JUd3lzREZUNGF1dnZSS2pVV2hCYnduSjk4S1JkOHA3SEhxWGY4LTltY2RMUXlsVmg5Umo0NUI0Njk3bk1oSmxjSkVWN2tfamxNekw4eTZrTmZQaHN2Wk40bkJrak5xc2pSTkhNZkZha1hYdUxnem9fLWdDbTdZNzNwUm1POV9ETDVkT2FhXzlYWTl2X2lVZkJKazgzZzZzQ01PcTdQOEFVeG9WdTZTb0VRM2R0ZERHTnN0UkZDUXZZcjFB0gHQAUFVX3lxTE5TZU43dkxRbnBsUG0zclR3eXNERlQ0YXV2dlJLalVXaEJid25KOThLUmQ4cDdISHFYZjgtOW1jZExReWxWaDlSajQ1QjQ2OTduTWhKbGNKRVY3a19qbE16TDh5NmtOZlBoc3ZaTjRuQmtqTnFzalJOSE1mRmFrWFh1TGd6b18tZ0NtN1k3M3BSbU85X0RMNWRPYWFfOVhZOXZfaVVmQkprODNnNnNDTU9xN1A4QVV4b1Z1NlNvRVEzZHRkREdOc3RSRkNRdllyMUE?oc=5"
+        },
+        {
+          "name": "Dailyhunt",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONURXRnlieUpZWXdlVEpXMWtycmhmVW45bWFtdTVsMWQ0NmhXRTI3LUxfTUNVa0xBZUhrX05RUDNJS09lbnhNbkdlcVdYQ0gwV2NrR1JtVENmVlZNRlNKalNJMjdOVmFzMjBhTkktc3JBUGVCRDBIbWlNX2VBcnQ1NFhTMXdJZDZWMVlrVGhCbWt5RXlyY2R6QU01U25OZHBZN2RLUXppYWZzODYzMjY5MlhkZHdQYXZyWUxMXzVHcUxoT2E2aUdJQzNEeWg3bS1yLUptdEZKRWdHVkVCMVNPQU0yaXYwaXNS?oc=5"
         }
       ],
       "check": false,

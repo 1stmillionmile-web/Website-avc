@@ -1,6 +1,56 @@
 {
   "items": [
     {
+      "id": "aaccce2a152e",
+      "date": "2026-12-03",
+      "published": "2026-12-03T13:00:00+00:00",
+      "title": "DICV Awards ₹1 Crore in Grants to Five Social Impact Startups Through IIM Calcutta Innovation Park Programme",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdlp0SW5QNWlfb0EyUGdnV0VxaVZNaW15OHZiUzY2Y2I0YjRYVURhRzZjblFwUlBncW51TFJmS29YcWc3QjBGQzFJa0xISGVHY3I3Q283RGpBTEhxUE1GeUsyN2VaUlVUNFp0UTIyTDVvZE92RXBHUW9OcXd4eUVoMGJJTkpTeVlFdDhSVnVVdEJSaGJVV2paSURmMXRjQUlWTWRJN1F2S3BKd3d6cHNDTldod3FmRjVsLUZzYUhsLV83RlhjTDRZQUczTll6WXVvMXUxZ0NaNXpvSDQ?oc=5",
+      "source": "IIM Calcutta Innovation Park",
+      "publisher": "The CSR Universe",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
+    },
+    {
+      "id": "b00d2fea7017",
+      "date": "2026-12-03",
+      "published": "2026-12-03T12:41:49+00:00",
+      "title": "BIRAC–RDI Fund backs first set of biotech startups; Anubal bags funding",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMWJNTUJ1bWJMZVRMNFRjSzh6SS1LaEt6RjJtNUZ2LU9HQm5LLVZ0c3hSMjZ0bkpnSjBuY0dPN1BtNWE0cXRrNENKbWVFVVI4VkNicTRZSmRNN2owMFp4UDVqV1M3Rk8tRHJqLWJ2NnpFXzc2SU1yWUNBcHYtM1ZyY1BXbFc1R29wT1ZNQzBwa3lhbVRDdXBxRXJn0gGiAUFVX3lxTE1hOWxmbmpxanhETmprYzc3NHF6b1IxM3Q4WExQNzBBUzJ1emNILXFMc0ZGTHpVVG9uM0hnTmo3Vk9Wb2xrUThPcXFlTUV4TlNFUk16eC1NOGFLOWZyZVdXekxTTXRjX0ZQcTdRR1pGVEFrTDE1YWI0VzBPcWxIZFQxZmR0aTJFZy1NUGRqZWZFZS1QWWd5bHZvdXczcnk5Y2J3UQ?oc=5",
+      "source": "RDI Fund",
+      "publisher": "VCCircle",
+      "region": "india",
+      "sectors": [
+        "Healthcare"
+      ],
+      "kind": "grant"
+    },
+    {
+      "id": "e40ddeef05c3",
+      "date": "2026-12-03",
+      "published": "2026-12-03T08:18:24+00:00",
+      "title": "Simplismart raises $42M Series C led by Peak XV at $243M valuation",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTW5qb1hsLTJCXy1iSndpeHZrbkxNRFY0X1p0UjdRT0x6X2pQeERUeldiTjNlU2VlT2xnYnUyWUI2cmhyUVVsdWp6bE1pOWNwQ2VYbFkzb1o3TUQ3ZVdhamhMS1ZnbVA3T1l3Y2c0UzRyS2RYWFZHOE5qNUFITlJZOFZZeVZIc0FJRVpRLThrWEN5djNMblBXUFY5bGxVSEk?oc=5",
+      "source": "Peak XV Surge",
+      "publisher": "Dealroom",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
+      "id": "2b523d5af971",
+      "date": "2026-12-03",
+      "published": "2026-12-03T04:21:15+00:00",
+      "title": "Peak XV's Rajan Anandan Outlines Five Forces Driving The Next Decade Of Innovation",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQUxYSkhnQ3NVRWhkYUh0aU91ZlVqZ2VPZzdCeEVsSkRsZ3QtcUNmbWw4TFh1dkxiQmNTZWFLeE8teTJHdmFtdWlGRXRsUXJneFBDaWVQMnhUWGtjRnhXV09KaHlReUhna21jbWNyakduMDdXSHVNWVIzNGdXMVUzREN4QUpaN1VRYkhjN3dyLTF1ejAwZlRDWU84TjhlNFVXbXRYbU1YSUpOS3ZuMEY2N0E5bmJHNEVSS0tRZUVUdUk?oc=5",
+      "source": "Peak XV Surge",
+      "publisher": "BW Disrupt",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
       "id": "9e1d559cf1a3",
       "date": "2026-12-03",
       "published": "2026-12-03T02:33:46+00:00",
@@ -323,32 +373,6 @@
       "publisher": "eHealth Magazine",
       "region": "india",
       "sectors": [],
-      "kind": "incubator"
-    },
-    {
-      "id": "f09c33703b02",
-      "date": "2026-11-20",
-      "published": "2026-11-20T15:00:57+00:00",
-      "title": "Monaghan’s Spryt wins Grand Prix at 2026 National Startup Awards",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPamF1U1VXajQ0NHphdGlCNlhITXYyNlJWQTZsQWJmZnMxVVVUMGhmdkdxSXRTY1Fwdm94ZTY0Y3RmODVyMWJiSk1VU2NrQnFuN2h2OEFpODFxMzdPbW5PeW0tcUxSV0dfZHRmbEZZQ194djZEelY2US1YUVd1QUxkbkxtZkEzXzNULXNlaDd5ZGxYRlhPd0Zzd2RMajRWaDJIUmVrRDQzUQ?oc=5",
-      "source": "DPIIT National Startup Awards",
-      "publisher": "Silicon Republic",
-      "region": "india",
-      "sectors": [],
-      "kind": "grant"
-    },
-    {
-      "id": "3b9b4aa95e2d",
-      "date": "2026-11-20",
-      "published": "2026-11-20T12:27:23+00:00",
-      "title": "K-Hub, Kakatiya University Organises Session on ‘Business Model Canvas’ in Collaboration with T-Hub",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNEN4ZDF1bWg1ZTN4djN0eHVpYWhJS2ZxNUgxaTJ0cXFra3k4ak1abjRUYzZvYUJTWC0xb3ZIQTgyZDZva0NJY0ZybXp3d0tTT3Z6cS1jbjVTaUhCeHVhNHN1cnViN2ZFZjJYQng3WTNoQm85LVl5eU5jY01sNWt6UXNpb2lua21ibENIWlhSLXBkbXlNU0Y3Wnpsa1B5M0pidHRPcXBxb1dwWHlxb1FKbHJrSEt0Zk9xTXJLa2VmVk1USTFiZk9FRFhGeTkzSUt1SWc?oc=5",
-      "source": "T-Hub",
-      "publisher": "Hindudayashankar",
-      "region": "india",
-      "sectors": [
-        "Education"
-      ],
       "kind": "incubator"
     }
   ]
