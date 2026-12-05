@@ -2,6 +2,147 @@
   "schema": 1,
   "deals": [
     {
+      "id": "gaidly-2026-12-05",
+      "date": "2026-12-05",
+      "startup": "Gaidly",
+      "website": "",
+      "sector": "Consumer",
+      "industry": "AI trip planning platform",
+      "stage": "Pre-seed",
+      "amount": "",
+      "amount_inr_cr": null,
+      "investors": [],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "PhocusWire",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONTJmOUhtaDZXMWZ5a29mN0JIZWYybzQ2SUZ6dWVYYUVCY1cySVo1UHl6ZVlWX0xVNWtDenpUcVJmOHNWQzFXY3k4c01KMzg1UDY5a01RYXBBMWVkZWctanNWdE1NNzVKSXZHZnd1OFBkNGRlaWlpOWZBLWNoS2V3Mkk4czJWeU4tWlZKYWZqR2JWd1N3UHRPTTJ0ZHJBemVTNFlHblhYVWhTb0NXLXB2aTNudDctMHJKT1hLZHE2VjNCR0NOV3JJ?oc=5",
+      "sources": [
+        {
+          "name": "PhocusWire",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONTJmOUhtaDZXMWZ5a29mN0JIZWYybzQ2SUZ6dWVYYUVCY1cySVo1UHl6ZVlWX0xVNWtDenpUcVJmOHNWQzFXY3k4c01KMzg1UDY5a01RYXBBMWVkZWctanNWdE1NNzVKSXZHZnd1OFBkNGRlaWlpOWZBLWNoS2V3Mkk4czJWeU4tWlZKYWZqR2JWd1N3UHRPTTJ0ZHJBemVTNFlHblhYVWhTb0NXLXB2aTNudDctMHJKT1hLZHE2VjNCR0NOV3JJ?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-05"
+    },
+    {
+      "id": "magic-2026-12-04",
+      "date": "2026-12-04",
+      "startup": "Magic",
+      "website": "",
+      "sector": "Consumer",
+      "industry": "Consumer AI applications",
+      "stage": "Undisclosed",
+      "amount": "$11 Mn",
+      "amount_inr_cr": 96.8,
+      "investors": [],
+      "lead_investor": "",
+      "founders": "Gaurav Munjal",
+      "valuation": "$55 Mn",
+      "country": "India",
+      "region": "india",
+      "source": "Inc42",
+      "source_url": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-05"
+    },
+    {
+      "id": "gemell-2026-12-04",
+      "date": "2026-12-04",
+      "startup": "Gemell",
+      "website": "",
+      "sector": "Deeptech",
+      "industry": "Tech design visualisation platform",
+      "stage": "Pre-seed",
+      "amount": "",
+      "amount_inr_cr": null,
+      "investors": [],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "The World's Fashion Business News",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa0swLXZXNHVTOTNDczR5Sm9LRU5scTE1cU1ocDhyMU9LUnZuN1lfRmRNbXlXNFRsYkpTVnRSX093M3Z0QjlFNGRiYjg1eU80eThVRGdCT0MwUnNld2k5aUpnT2o2UjFCQzV6amNlcGZUSTdFTTRQOWRaTGozRDlTUFhmX0N6MDFnbFRkSFI3UnY4VHNzdDkzdE5QUjl0MWpvempvWURfYlRIWm9IQUNBREF6TThGNmpwSzBqZ3puOHhJblFh?oc=5",
+      "sources": [
+        {
+          "name": "The World's Fashion Business News",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa0swLXZXNHVTOTNDczR5Sm9LRU5scTE1cU1ocDhyMU9LUnZuN1lfRmRNbXlXNFRsYkpTVnRSX093M3Z0QjlFNGRiYjg1eU80eThVRGdCT0MwUnNld2k5aUpnT2o2UjFCQzV6amNlcGZUSTdFTTRQOWRaTGozRDlTUFhmX0N6MDFnbFRkSFI3UnY4VHNzdDkzdE5QUjl0MWpvempvWURfYlRIWm9IQUNBREF6TThGNmpwSzBqZ3puOHhJblFh?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-05"
+    },
+    {
+      "id": "amit-2026-12-04",
+      "date": "2026-12-04",
+      "startup": "AmiT",
+      "website": "",
+      "sector": "Deeptech",
+      "industry": "Deeptech solutions",
+      "stage": "Series A",
+      "amount": "",
+      "amount_inr_cr": null,
+      "investors": [
+        "Yali Capital"
+      ],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Dealroom",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdERCTUhKQmowM0FoMVkyTFVJNzhmZEhUV0NFSjg3OERrclhKd0dVRWF5Tnkxa1M2Slcza0VYaXFiTEZpamVMTm83eG9tR2xlb2ZBaER5TVc1WlZPLU8welBDTnNtTVhxVHRCNWs3Uk1BTTVFMjgtbzVhLUxKclViRmpuSER6YUJpRzMwVXI1WXVqaHpXZjJF?oc=5",
+      "sources": [
+        {
+          "name": "Dealroom",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdERCTUhKQmowM0FoMVkyTFVJNzhmZEhUV0NFSjg3OERrclhKd0dVRWF5Tnkxa1M2Slcza0VYaXFiTEZpamVMTm83eG9tR2xlb2ZBaER5TVc1WlZPLU8welBDTnNtTVhxVHRCNWs3Uk1BTTVFMjgtbzVhLUxKclViRmpuSER6YUJpRzMwVXI1WXVqaHpXZjJF?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-05"
+    },
+    {
+      "id": "metamob-2026-12-03",
+      "date": "2026-12-03",
+      "startup": "MetaMob",
+      "website": "",
+      "sector": "Consumer",
+      "industry": "UGC gaming platform",
+      "stage": "Seed",
+      "amount": "$5.7M",
+      "amount_inr_cr": 50.16,
+      "investors": [],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Dealroom",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRWZGVk9TSS0yT1diWmpWOHVPNU9BQk1jQkx4MEl1cXBVa1NrOXptZnZtTDEwV3lCUjNJd3RvVjlDelpPU1l2aGwwSXlHZ1ZDVU10QnZZUlcxSEk5b2hPdmZrR0hWVi0wVkNaOUVsQ00xckxGLWJ4bjVpSzFfdnlqcjl5V04?oc=5",
+      "sources": [
+        {
+          "name": "Dealroom",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRWZGVk9TSS0yT1diWmpWOHVPNU9BQk1jQkx4MEl1cXBVa1NrOXptZnZtTDEwV3lCUjNJd3RvVjlDelpPU1l2aGwwSXlHZ1ZDVU10QnZZUlcxSEk5b2hPdmZrR0hWVi0wVkNaOUVsQ00xckxGLWJ4bjVpSzFfdnlqcjl5V04?oc=5"
+        },
+        {
+          "name": "MediaBrief",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObFd3MkM5UnRpX3lYWVpfNmFlY1FJMjB3LS16ZzEtbXN0cHJaR0ZNWXFyaGpOQ0swLVNqS2swR3JQelpOaURDOVNydXdsMVZyWFI3TkNEZEZGWngxejBaampaNnBPVjJ2cTF0Q25nNGc2ZGdYNnZaVmQtekMwaTA1Tw?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-05"
+    },
+    {
       "id": "isomorph-2026-12-03",
       "date": "2026-12-03",
       "startup": "Isomorph",
@@ -39,6 +180,22 @@
         {
           "name": "BW Disrupt",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa1g1NHZfZ1NVLUhVMkQyRkprLXpYZ2xhLUhjY2lUUGt1LUY0ekJfbjllRGxPSVdwM1d0SGtWR3p5amNENlh4OHc5N05SMUtKYzJ2Q09lYjNFWEVZTHBnMXdxNi1sVDZtODFBUjJmMDdPMXNRWXZZa2VqZFNobzhGR25kd1d1NVVwalV2WVQwSmlpMXU2QUhQUGpNcXpsVURmbHlWSkZ6UTRzS0VBdFVRbm1idHJlb2hxVWZKU3dNSTJlTjJzcjhhSg?oc=5"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/isomorph-raises-seed-round-led-by-rtp-global"
+        },
+        {
+          "name": "Indian Startup Times",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOT0JVUjlIbFFWZUZteFpxbHRIekpWMlR3R2NIbFdGVWZMWVBrNldOMTMzY3FmcVVhY0EtWWNLWHNTcXdfRnZLVjlDSjlfbUFnOV95RG9DRmZNbzR4cFBwS3l4OGIyUGZZY0lTSFB4N0drUDViSXhWSXlqOWhTVXRKMEx4YXRYWktHckdJb0daWFhLTmt6U2RvUTVmZFNJbHg2SkJyZG44M1lCRnF3SmVxQ3NnZFduMnR5R1pGdkxlTQ?oc=5"
+        },
+        {
+          "name": "YourStory.com",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WY1F2WEpYT0xQSGNMd192MnZvSGY5cll3eHhZRldNRzBmQTItcldKZ19fQ1ozMU5VVDBjY0doTTR0UC1qMmN1c3V4TFNWRXZuSklZcVNmb04xRDVVc2k2TWJ5dGFkRzlCUzlYai1CemstMzV6VGd3ajFIdTIyOTg?oc=5"
+        },
+        {
+          "name": "ET Entrepreneur",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTWZzVE1YLWZqa2ZacVhHRFUxRkpzQTExNEJSd3RyOVBCMS1ybjNPaExVMEZwUEpxQklHaGVqNjZMcGtrX09UMjBvV0d6ZGVRWDhhX2NxemdyYjBfNzdsN0xTQVhZdlB2MUxDZFM3ZXZxYWpka052b1dKTVRTQTdYRUlMMWJxcWVyVWhWU2UwaG5CNldDdnBRbXpPNm9lZ2JtTzZ4US1fbzZKLVFPRmY0alpIeDhaUm94Z0ZIZjBTZ2V2dF9uS2JiTkFibTRLUWRESXBiek4yRdIB3AFBVV95cUxPX1E4VVZyUWRLY0w4ZzJvekQ1cWt0NllsVmZxNDdOS2tGUUhqX3N3YVFfTjVPSjk3aVQ0a3FkYk1pd0VBR0dXWGhPenVlVFlyeTRDelE2R2VuUXV3LUVMOERJUDcwNmJReTNKWkRWMU81NlpPb2w0dnZCUFlObEoxSVdxS3I4SFoyaVY4NjJSc210Q3pNc1JLcVRhSF9XS2thbjNhbWZCd1lVTzY5X0lFdmNtaGQ2U2tvZ053NmsycmlTZTRnWG1HMjNGdTVNQTdJWTZmcFZpeUpxVk5i?oc=5"
         }
       ],
       "check": false,
@@ -127,6 +284,14 @@
         {
           "name": "BusinessLine",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNREJJZzRQbk0wekJkYlBhUUN3VzhHVThXMEpKRjU2a2lXVWtpQ2E5Szd2NFFxTGxaRVcwZm5HeV9YbkRwRm9QOVhSNnhxb1RRRXNDUUJjdTNSbnY1R0ljbkdXT2FFSm41QnhmN1d6RndaWHFJNTlDX3NXc1NUUm9WcDQ0Tjl5VXhUc3RncHFfNGJGdnl2ZDVzR2wwa3JvMkxJcVNmd3R1X3h0QXd0bjFiQWNEcnlyU3VCTzA3cVFleDRUNXhDbzNUONIByAFBVV95cUxNREJJZzRQbk0wekJkYlBhUUN3VzhHVThXMEpKRjU2a2lXVWtpQ2E5Szd2NFFxTGxaRVcwZm5HeV9YbkRwRm9QOVhSNnhxb1RRRXNDUUJjdTNSbnY1R0ljbkdXT2FFSm41QnhmN1d6RndaWHFJNTlDX3NXc1NUUm9WcDQ0Tjl5VXhUc3RncHFfNGJGdnl2ZDVzR2wwa3JvMkxJcVNmd3R1X3h0QXd0bjFiQWNEcnlyU3VCTzA3cVFleDRUNXhDbzNUOA?oc=5"
+        },
+        {
+          "name": "Indian Startup Times",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTGVkUVVBQmVjOWtxYlU5cmJJTGs0OUZRNVBKcVVEWTl2Z0txczRYVTBkeXJvS3JjVlU4RWthMzM2SFlocjVqYUFteDJFVDZfaXRwYWp4Ukp3a3FqWm1SMkZiaEZmVUVTclJMZ0FCZlZzb1hSZVdRemZxVllNU3V5MU50UVQyakNILURZWUtfcnhpSTlZMmhqbHZ2NDltV2hzdlpxMWdGYXE2U0x6Tlg5cmdQWFpQMm5PcFZ6dmpYT2E?oc=5"
+        },
+        {
+          "name": "VCCircle",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYTlsZm5qcWp4RE5qa2M3NzRxem9SMTN0OFhMUDcwQVMydXpjSC1xTHNGRkx6VVRvbjNIZ05qN1ZPVm9sa1E4T3FxZU1FeE5TRVJNengtTThhSzlmcmVXV3pMU010Y19GUHE3UUdaRlRBa0wxNWFiNFcwT3FsSGRUMWZkdGkyRWctTVBkamVmRWUtUFlneWx2b3V3M3J5OWNid1HSAaIBQVVfeXFMTWE5bGZuanFqeEROamtjNzc0cXpvUjEzdDhYTFA3MEFTMnV6Y0gtcUxzRkZMelVUb24zSGdOajdWT1ZvbGtROE9xcWVNRXhOU0VSTXp4LU04YUs5ZnJlV1d6TFNNdGNfRlBxN1FHWkZUQWtMMTVhYjRXME9xbEhkVDFmZHRpMkVnLU1QZGplZkVlLVBZZ3lsdm91dzNyeTljYndR?oc=5"
         }
       ],
       "check": false,
@@ -476,11 +641,13 @@
       "website": "",
       "sector": "Deeptech",
       "industry": "Sovereign AI",
-      "stage": "Undisclosed",
+      "stage": "Seed",
       "amount": "$27M",
       "amount_inr_cr": 237.6,
-      "investors": [],
-      "lead_investor": "",
+      "investors": [
+        "Indian Government"
+      ],
+      "lead_investor": "Indian Government",
       "founders": "",
       "valuation": "",
       "country": "India",
@@ -491,6 +658,10 @@
         {
           "name": "Indianweb2.com",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOGlKUlR5NE5xTFVzM1NLNnFVYVpiYmhvR1c0aGMwTnlRUk5YYVU1aGQ2U2ZkU2VPc0l4dHYtd1JlbC1IelNIdFBpZEdsa2xrRzFFcWNESy1BLUlILWsySzdmc29seXB5V01JWkQwSGJqR3JmaHU0bTVjeFZZSUNCMmt4V3gzZw?oc=5"
+        },
+        {
+          "name": "AI Insider",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGM0SW9UT0ZPSTJlZTdqZTNWNmNRSWtmd2FDdUFYdHIwa0g2a2VhYU05VzRHbVlzemxEbDEwQjlVaU1QcDJVSXZhZkF2THVoWERIWVBWcmFpWUc4LXJZY3ZuelM1SkRic0RGOGVyd01UNEhWM3R2SWN0UVNDMGlpWG9TajNnUEtlT3hteEgzWTR4SFlDaVhSTm9sRGx3M2I2RExHRWNnWVBuRTg?oc=5"
         }
       ],
       "check": false,
@@ -789,6 +960,10 @@
         {
           "name": "PhocusWire",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYm1Ub09CRUxHQXBSTl9FU1QwaDdMXzNZa3NjTU9wQU10VE5RTFp0U0JuNnIzOGFXanJTaEVRZFUzcERDeE9GWWMwdV95eFlhUmtod0pSbFMwVUlOcm96Sk1XQ0drNHV5WEtBdHIxUWYxc0pncV9KbnE5N1NWTW1Vd0R2V0hwSjJtbEp3?oc=5"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcFoxT0ZJLUVJYmRyLTYxNk5FWnRwYklFenI5anlEdG1ES2ZSamxSRUxaVUVEaW9YWDRaeVYzUTUxb2lrd1RBM0FEbFZNS19CSU5qUHU5T2l2YlRRZjZaVnRBZ28yNS1CcU5Cbm5CRk1jXzRudDExdjc1T1ZOSlJLQkJueWxxSnotR1RDLUJUMmthTGdGQ05rV0NKMk1TRHBuQktRRzVHNDByQ2RaQU9jdkREOXhBTEdSMnlxNkdUOFN0T2VUejdHV1lWZkFOTDVNcWFSRU51M2RiSknSAeABQVVfeXFMTXR1SjBHcmtZaEFGRUU0VVhFRFVJOHdFTkZEaXVHanlEMk9mZjRTaXlXNXhzYjlyUHVxbGRhSlljZ0hmSEE5YzY1bmxfN2xKOFZRalNNa2ZNN1pwblVKQ182SUtxa3gzS2g5bXJJbEIzUHdIWFdGeUlJdkwyY1J0eHhERXQ2Z2pZc0g4WVk5SWFuRkg3SnZZX0FHdU1Vb3BqNEdncFJpdE1HSkJObUZfRWtvcUNpaXV4OGtvU2tDWTZyaThzcGlLbXkwb2tHeEtCazVaMjh1dzNvaWc4akdjakE?oc=5"
         }
       ],
       "check": false,
@@ -1837,35 +2012,6 @@
         }
       ],
       "check": true,
-      "added": "2026-11-28"
-    },
-    {
-      "id": "unsiloed-ai-2026-11-21",
-      "date": "2026-11-21",
-      "startup": "Unsiloed AI",
-      "website": "",
-      "sector": "Deeptech",
-      "industry": "Artificial intelligence solutions",
-      "stage": "Undisclosed",
-      "amount": "$7.5 million",
-      "amount_inr_cr": 66.0,
-      "investors": [
-        "Felicis"
-      ],
-      "lead_investor": "Felicis",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Indian Startup News",
-      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOekM5cUFFQzRYd2lLZm1SX1dVRHV5OUlnS1AwM3M4LWZRTjdZZXJ2bXJOWDRKM2R3c2hVNnRqR0VFeFhvbmczWUZLTEUxcl9KUGQ5Y0JBNU5NVGVLZG50U2diVzlaWWF1OVZTTl9qVFZScW1aWk9tWWJWc3k5YnhHSE5qZHgzTVJSWGxRdTlHZ0xFdW5hM3A5bnhNU3dLWXc1Sm9BbzNKbkpySTZvMndPWERVZGN2TzjSAbcBQVVfeXFMTnpDOXFBRUM0WHdpS2ZtUl9XVUR1eTlJZ0tQMDNzOC1mUU43WWVydm1yTlg0SjNkd3NoVTZ0akdFRXhYb25nM1lGS0xFMXJfSlBkOWNCQTVOTVRlS2RudFNnYlc5WllhdTlWU05falRWUnFtWlpPbVliVnN5OWJ4R0hOamR4M01SUlhsUXU5R2dMRXVuYTNwOW54TVN3S1l3NUpvQW8zSm5Kckk2bzJ3T1hEVWRjdk84?oc=5",
-      "sources": [
-        {
-          "name": "Indian Startup News",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOekM5cUFFQzRYd2lLZm1SX1dVRHV5OUlnS1AwM3M4LWZRTjdZZXJ2bXJOWDRKM2R3c2hVNnRqR0VFeFhvbmczWUZLTEUxcl9KUGQ5Y0JBNU5NVGVLZG50U2diVzlaWWF1OVZTTl9qVFZScW1aWk9tWWJWc3k5YnhHSE5qZHgzTVJSWGxRdTlHZ0xFdW5hM3A5bnhNU3dLWXc1Sm9BbzNKbkpySTZvMndPWERVZGN2TzjSAbcBQVVfeXFMTnpDOXFBRUM0WHdpS2ZtUl9XVUR1eTlJZ0tQMDNzOC1mUU43WWVydm1yTlg0SjNkd3NoVTZ0akdFRXhYb25nM1lGS0xFMXJfSlBkOWNCQTVOTVRlS2RudFNnYlc5WllhdTlWU05falRWUnFtWlpPbVliVnN5OWJ4R0hOamR4M01SUlhsUXU5R2dMRXVuYTNwOW54TVN3S1l3NUpvQW8zSm5Kckk2bzJ3T1hEVWRjdk84?oc=5"
-        }
-      ],
-      "check": false,
       "added": "2026-11-28"
     }
   ]
