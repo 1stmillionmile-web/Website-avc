@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "673066e7973a",
+      "date": "2026-12-05",
+      "published": "2026-12-05T11:33:53+00:00",
+      "title": "21-YO Ryan Nene’s AI startup gets Y Combinator backing; Mom Madhuri Dixit reacts, “I couldn’t be happier for you\"",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQVpNMkFhbUFpWkUtR2VPSFA5amFwVEk3a3BkY210V09oU3hxUm1USFd6Rm00LW55RzRMOHRMMXZGemdxOUNHOS03YmNNVE1qSk9VaE5MQlNNNlNKX2pZUUJ4ZGhqTHNJcXN4YnZUQkFvWnhIR1JsVjd2anpLVFFPcEt4bjlZV0xsanllTWhleDNPUWtVeXIydWpOclh1NXV5X3AxUmoxVXZ3S1A2ZXZObWxUMDNZc2s?oc=5",
+      "source": "Y Combinator India",
+      "publisher": "Startup Pedia",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
+      "id": "b9e90d7115e0",
+      "date": "2026-12-05",
+      "published": "2026-12-05T10:07:54+00:00",
+      "title": "$500,000 For 7%? What Madhuri Dixit's Son's Startup Could Get From Y Combinator",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMFp0UW42X0V6VHgzcFFSZ1ZZMkRpZnE5NEhOdVM2ZTJPSVVZd1ZnMkxiUnZHR3oyMlFZNk1LdVg2Ui1rcnlEZ29vZ1lRenhiSmNWRjV5QkpzU09yTnQxbF8tVHBhOVZGSi1MeU1rTHZzazByQ1BscXIxYnRhSlloeXZGbWp2OWFtRzFibUpidVBzUkZ5SGtVUU14MG01Q2I1eU9mdjcyMGthdXhrUFE0bHZoMm1OV2kzbUtr0gHDAUFVX3lxTE9Yc0pxb1ZZX1E0dUFkaFFBdGFrMXZYWHZaZGkzQ0JLT3BjZE42UUxScFNVZWZNdUg0c095SWY5VTltWG84VEpueEFnclM3Ui12T1RjZlVDOXM4dEtaZVBXSWp5ZVh1eEpXb3NTQXJJRi1sWklTYVoySnliMEY5VFV0MGw0TElQTFBjMDBzempad3o1bWR0dWxlcldVUmV2cGZ3d1JJRnJFd1VVOUw3dXFadllSbUdXMTVWT0JZalNGZzBUOA?oc=5",
+      "source": "Y Combinator India",
+      "publisher": "NDTV Profit",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
+      "id": "0de82a6d0a9c",
+      "date": "2026-12-05",
+      "published": "2026-12-05T05:41:06+00:00",
+      "title": "Madhuri Dixit celebrates son’s Y Combinator win and the internet brings its best jokes | Trending",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNREl3SjBKX2FiNEpONFFOWkxWX1lWcUtCVGxoc1NySDEwR1NMUHRNdnBtQjhLSFFtRzNQMlZaa21WUFRZeFJyOTRMa0RFZlNTcU53OUliNkRKYXFqMEk5V001bUx6UmdzYWhENFFuVlVZZzhiLTZmVFNObVAxcFdGRHVHei00MFpSSnVFMW95TXpSU3pJOEw1NHZmOV8zVkYxbGVzOUVlWUpDblBia1cwQkZXaVBoYmk4UDhZTzhYcU9jM09MUU4yNU5yeFhITjIyQ2VRR2k2ekRveWFhZEQ4RdIB5gFBVV95cUxQVnJ4cnVvOHVFQ1gzMFdTQ1hST0h5VktwMERNaWthN0kzaGpDdnY5c0c4RTZYaGdaODdhYnRMLW1MYmFSLS1EYXF2MVZYOVA3TVhvdXNWNGNPYzFLcENZcEhEdENXMEgwUWsxRmZ4Z1RvcVczamk0dmgxc2JJLVlRYm14ZkxTSVlYdGxGQ2JST1E3dk5haDFmN1Z6WVhkWlFGbW9Wc1hodTZkRmNpU3ZKVE4xNExaQkRTZC1EZWNTUXlEdG1jNnZEcERHNUFDSVUzZFp1UTdVdDJ6cWdHUzJSbHpTZGZRUQ?oc=5",
+      "source": "Y Combinator India",
+      "publisher": "Hindustan Times",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
       "id": "f2e195699661",
       "date": "2026-12-04",
       "published": "2026-12-04T18:09:51+00:00",
@@ -250,6 +286,18 @@
       "kind": "incubator"
     },
     {
+      "id": "662a7921ed03",
+      "date": "2026-11-30",
+      "published": "2026-11-30T02:35:55+00:00",
+      "title": "India's AI, startup boom in early stages, says Peak XV's Anandan",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYUljUXhkR19rcmpjQ21LVHZvYVJSSGwxRDFlMjZ5Z3BtUUw3VmpiNDllYzB3LUd2MzdBdjZfamNjOHAwSlVkOTRteFJRM0Q4bEhTdVhVUzV1N0xQR012bDRkM05feHJjanNNSXFIN0Vxdm85RlR5SERoY0M5RVRXcmdVSE5GLTNNMGdhUmdpQXJpNEtIQWZDOU9kWjJpY01QTVdKVWFuMA?oc=5",
+      "source": "Peak XV Surge",
+      "publisher": "TechGig",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
       "id": "a7e42befd860",
       "date": "2026-11-28",
       "published": "2026-11-28T08:56:29+00:00",
@@ -446,18 +494,6 @@
       "region": "india",
       "sectors": [],
       "kind": "accelerator"
-    },
-    {
-      "id": "1d4ce193e575",
-      "date": "2026-11-22",
-      "published": "2026-11-21T18:36:12+00:00",
-      "title": "Bengaluru's SpaceFields successfully tests and hot-fires Rocket-Assisted Take-Off (RATO) Boosters at IISc facility",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMEF6bWktMnJuRzJHcnJSazlTempja3piNnNKMEFheW1KWlotUTNWRlR4ckxYVGRCWEFtVkFPb2FlNmVZelNzMXpHOG5sN2dEMzhGYkJmUEJYQmppajVaLWpVYnYydVRZWjRzaTc0Z1NfcUhxcUo4Z21aUjJlbHREMGp5dU1mYlF2TE9TYU93QjljQlpGdmg0dUEtYTljc3d2MHVBT19tZGQtSExyclN5a3NDVlZacmJHSzY4MnBhRTlHZlljQXdoVXln?oc=5",
-      "source": "IISc FSID / SID",
-      "publisher": "Startup Pedia",
-      "region": "india",
-      "sectors": [],
-      "kind": "incubator"
     }
   ]
 }

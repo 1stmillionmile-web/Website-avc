@@ -2,6 +2,88 @@
   "schema": 1,
   "deals": [
     {
+      "id": "interlatent-2026-12-05",
+      "date": "2026-12-05",
+      "startup": "Interlatent",
+      "website": "",
+      "sector": "Deeptech",
+      "industry": "AI startup",
+      "stage": "Undisclosed",
+      "amount": "",
+      "amount_inr_cr": null,
+      "investors": [
+        "Y Combinator"
+      ],
+      "lead_investor": "",
+      "founders": "Ryan Nene",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Inc42",
+      "source_url": "https://inc42.com/buzz/madhuri-dixits-son-ryan-nenes-ai-startup-interlatent-secures-y-combinator-backing/",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/madhuri-dixits-son-ryan-nenes-ai-startup-interlatent-secures-y-combinator-backing/"
+        },
+        {
+          "name": "BW Disrupt",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcmw4eDRwdk9MTElJQUY0Q2lwczF4c05kdWJiMjdabHdFa21WUFNfdlUwZnRGdEhpZjQ1eVpUb2I1aVBpczNpcVp4MTNqelBMclBKTGdEN3RoQW1FTWFvZXlSbmhQZEdldW5oY2lVMWhpaGhyc2U3Yzk1aS1XR1E5TmtmVHdPc3pFM3F6SGdraVZkbVFPOFpwNGQxYzFRdmc5M0FJaGFkaENoNDZObVZYR0lqTWhSOUpQWDFJZHVmZ0syUUhI?oc=5"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU0w1dEhIbW45cFRhN014RDY5Yi1VdHQwTTBfWWFSUVlvbWtrX1kxQlI2LUhEOEptVDk4aEVjLUpNajN6OXVKX09OR0JpVy1HRlVoWUI0SVdaRXpUdGh6Uy11RFpuMnJXU1VVcHU0dm84aHRLajhSUDdEOFQ5YjRCVW94by1sQmZNV0dIUjdnckcycnhkeExadU5LenYzRFQzWXVwNDBCUGw?oc=5"
+        },
+        {
+          "name": "شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uVm5FVEpYdjUxWlJxcndWcDZKQUZreTJiQ2psZ1poNDY5MXNtUjZPTDRweWZaRUE4MWZzTVpnVkpSNTUyR3FtOG8tMF9HZ3hiaWYw?oc=5"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNVUMwVTh5Q21Ld1kyZHRzOS1ZTHhLbHVYbGo3RmNJVEJ0dHZBQkhqdW5GQ3FXTGQ5T3dOT3RzWW5oMVl4RnRuR3I5bERJd0plS2dBc05iUjhoRXFTVzREMjk4UmV3M3A1d211RnNUUjlTbGVUMUdzY1ROTFBlbVlQYzR4ekxWUlY4a0lCMWJWclNBckRjTGpIQVBvbWYyQkR0U3k5U28wTmNKQndqSlZxUHYwdXJhYjdMMWQtLWJIWUFuN3RfUkpjbnR4LWhHVmdZVy00Rl9TZWhNWjY5bDBYMnlza0s2MUZVWDhiSDc2c2lWR0FHZmQwSHNzSzhhNDFmRVgzdzlhVlV1QdIBjwJBVV95cUxQTDg1SEQ3MXJwZ19KaDlhbll0RUR2TEtkWXo4THFTS3Ixd1lZNC1ySVAtNUdEeVdKOUxsajh4aGNxME1CRm1keDBvUmJSR05tRU9LOVNlLUJYUDQxVVZSTjlIR1hKSkZfVEhyVHQ4MV9TaThQYzFzWVoxOTc2Q05WOHVybW1DZFZkdDZEamo4b2dUVzE4M2xmdEJ2QUFBTnBkRHRkVHhVNS1xdndYN2FzTnVjbGl6QS1JOEVTdFk3VGtfcTZZdnpNcmI4UTFkUURrU1JyVUxoZVU2NXVuZDRtdU96SG85Q05MSGlRLXoycjhBVUJ1VzVLeWp6bDRYMEFBVEdIRmljNGJ1aVBkbFVV?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-06"
+    },
+    {
+      "id": "blur-2026-12-05",
+      "date": "2026-12-05",
+      "startup": "Blur India",
+      "website": "",
+      "sector": "Consumer",
+      "industry": "Fragrance startup",
+      "stage": "Seed",
+      "amount": "",
+      "amount_inr_cr": null,
+      "investors": [
+        "The Chennai Angels"
+      ],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Dealroom",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVkZleTNDbVM1d3hzeGh1enZSZTk4cnBzeDlwRE5nc1NNMnd5MXdFMlVMVEJ5QzZVMUYtMkhZZ2lvRWJtZHVLcDdta2hZcFd0bHdxNE1PTFJrbHJrY3VHeXJ5X09fSFAxZDlMOE54QkVfU0ZmekhSX3NubEtLbEZqNS16aUotdDRRdTBBTnJIa0w0bUJMNm1NTVYtSFJoNGtFTmpXTEpwUQ?oc=5",
+      "sources": [
+        {
+          "name": "Dealroom",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVkZleTNDbVM1d3hzeGh1enZSZTk4cnBzeDlwRE5nc1NNMnd5MXdFMlVMVEJ5QzZVMUYtMkhZZ2lvRWJtZHVLcDdta2hZcFd0bHdxNE1PTFJrbHJrY3VHeXJ5X09fSFAxZDlMOE54QkVfU0ZmekhSX3NubEtLbEZqNS16aUotdDRRdTBBTnJIa0w0bUJMNm1NTVYtSFJoNGtFTmpXTEpwUQ?oc=5"
+        },
+        {
+          "name": "IFAB MEDIA",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04RVdPV3o1c1hUdG1CWk1nZ2xwal9OeExQRy1sZkxrZi1ZT3Z3VnRINmFreGIzc1puY1pXaDV1MlpYMVlzb0xSNlFtZkV6VEhXamtEWlNla3VfQWxJLVU5YXVnSVc?oc=5"
+        },
+        {
+          "name": "The Week",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQWVYWURDZ1VocTJ1Q1hrbHltUWlyUWZJdHJLb19IRGpvT29iNzVPS01PbUhnTlI1Y1IwalpybFRvZEVVbWJuQXRYUTlaYmRCOEc1bzNHbUNkUHRuSHQybDY1OTcxVUtZNEVBbzlnWTJtWHVZNTU3SmdCQkNiZ0JKT0s4V2RoWE5uekhHbFdnSTdlQWhLUXQ5R3hiWWhIel9LMHV1LWx1YWhxV3ppOFNEVlZmNUs4UzVFWUdvcFJWR0Y2ejBMd3N4LUZ4MzNka1AzOTVCUXlJUdIB1wFBVV95cUxNQWVYWURDZ1VocTJ1Q1hrbHltUWlyUWZJdHJLb19IRGpvT29iNzVPS01PbUhnTlI1Y1IwalpybFRvZEVVbWJuQXRYUTlaYmRCOEc1bzNHbUNkUHRuSHQybDY1OTcxVUtZNEVBbzlnWTJtWHVZNTU3SmdCQkNiZ0JKT0s4V2RoWE5uekhHbFdnSTdlQWhLUXQ5R3hiWWhIel9LMHV1LWx1YWhxV3ppOFNEVlZmNUs4UzVFWUdvcFJWR0Y2ejBMd3N4LUZ4MzNka1AzOTVCUXlJUQ?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-06"
+    },
+    {
       "id": "gaidly-2026-12-05",
       "date": "2026-12-05",
       "startup": "Gaidly",
@@ -292,6 +374,10 @@
         {
           "name": "VCCircle",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYTlsZm5qcWp4RE5qa2M3NzRxem9SMTN0OFhMUDcwQVMydXpjSC1xTHNGRkx6VVRvbjNIZ05qN1ZPVm9sa1E4T3FxZU1FeE5TRVJNengtTThhSzlmcmVXV3pMU010Y19GUHE3UUdaRlRBa0wxNWFiNFcwT3FsSGRUMWZkdGkyRWctTVBkamVmRWUtUFlneWx2b3V3M3J5OWNid1HSAaIBQVVfeXFMTWE5bGZuanFqeEROamtjNzc0cXpvUjEzdDhYTFA3MEFTMnV6Y0gtcUxzRkZMelVUb24zSGdOajdWT1ZvbGtROE9xcWVNRXhOU0VSTXp4LU04YUs5ZnJlV1d6TFNNdGNfRlBxN1FHWkZUQWtMMTVhYjRXME9xbEhkVDFmZHRpMkVnLU1QZGplZkVlLVBZZ3lsdm91dzNyeTljYndR?oc=5"
+        },
+        {
+          "name": "CIOL",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcjkyQi1WaUpJTFpjRENGbVgtXzkybDkwTlYwbWw4TE5MOVVwR2xLS0ZhNl9hSzVuTDFUQTV5eHJva1hqaDlLMWNrYV8xZHh5Q2RoUk5ZMjlVQzVuREoxM0hzb1VidXBVWmxyZGU1TER1TnQ4NGd5UXZfc1J3UnlET0xUaUtRbWhJOXBXbUwyYzB3MHlyY1dUR2w2Rmh2MURvT3VyOVRFLVRNSFhHMUVwMUVHNVZCY3VvSkHSAboBQVVfeXFMT3I5MkItVmlKSUxaY0RDRm1YLV85Mmw5ME5WMG1sOExOTDlVcEdsS0tGYTZfYUs1bkwxVEE1eXhyb2tYamg5SzFja2FfMWR4eUNkaFJOWTI5VUM1bkRKMTNIc29VYnVwVVpscmRlNUxEdU50ODRneVF2X3NSd1J5RE9MVGlLUW1oSTlwV21MMmMwdzB5cmNXVEdsNkZodjFEb091cjlURS1UTUhYRzFFcDFFRzVWQmN1b0pB?oc=5"
         }
       ],
       "check": false,
@@ -1675,6 +1761,10 @@
         {
           "name": "YourStory.com",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVEdlM1ctQ3RHc0VBNTRKTnA3TmMzVnBxUjAySHlOM0hqSDF1Tml5UWp1aTJLRlprTGNrV2hIdHduNjhHSGlFMUtaS1FkMHdpUGJGWW1MX2lIZFBPRWdWR0s0SVVkVm5EUDZDU2VDdy02dDRkMDFiVFRUYVJvQnZBTEl0VDlrRUNaeDNjZFMzYnBhLTRyeVI4YU9fQzBtT0Jh?oc=5"
+        },
+        {
+          "name": "Digg",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA5MUVRNGF3QkVRUXpEdWNPRU5ESUxpNkZfNjI4TjBQNjJBa0Q4UGdvZlhPRVpfaFZtTzhuZlA3MW5hSkg3?oc=5"
         }
       ],
       "check": false,
