@@ -2,6 +2,109 @@
   "schema": 1,
   "deals": [
     {
+      "id": "trackk-2026-12-07",
+      "date": "2026-12-07",
+      "startup": "Trackk",
+      "website": "",
+      "sector": "Financial Services",
+      "industry": "Gen Z investing platform",
+      "stage": "Series A",
+      "amount": "$8 Mn",
+      "amount_inr_cr": 70.4,
+      "investors": [
+        "Z47",
+        "Lightspeed",
+        "Info Edge Ventures",
+        "Samay Raina",
+        "Anil Goteti"
+      ],
+      "lead_investor": "Z47",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Inc42",
+      "source_url": "https://inc42.com/buzz/invest-tech-trackk-raises-8-mn-to-fuel-expansion/",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/invest-tech-trackk-raises-8-mn-to-fuel-expansion/"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/news/z47-leads-8-mn-series-a-round-in-investment-platformtrackk-12871924"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbDRzR1dZUVhUa0o5SEZJanlrWnAxQlFnLTh0YndOeUlkZ19pWUt5ZEkxb2NETmdrd3dsTFNFWXNDTlhyNThIVW9BblhCbkxMVFlkbV9TTWdWelVJbHp0UWI0SlljOGpqSnBndzlTQzNXVWV0bkdmZGp1RkpMZ0p1d0RCVlZQQi1BajF5Z1VRcERYMVMtT2lVTNIBmAFBVV95cUxPbDRzR1dZUVhUa0o5SEZJanlrWnAxQlFnLTh0YndOeUlkZ19pWUt5ZEkxb2NETmdrd3dsTFNFWXNDTlhyNThIVW9BblhCbkxMVFlkbV9TTWdWelVJbHp0UWI0SlljOGpqSnBndzlTQzNXVWV0bkdmZGp1RkpMZ0p1d0RCVlZQQi1BajF5Z1VRcERYMVMtT2lVTA?oc=5"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/gen-z-investing-platform-trackk-raises-series-a-led-by-z47"
+        },
+        {
+          "name": "YourStory.com",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZy16cVRhSklPeTRfTW1YMWNQSDBjWFl6cEFHOWJzcFdhb3R2NVVINzZkc1MzRHd5WjEzX1JqbVVQRTZ5TExpRURLR1cyQmJrSTBQMW0yTWN5NGJHSVVpMGhrWWxyNUY1MDh5WjBrQ1NOWHZILVdSSUV4NF94b01icDVtU1ZMSmFLMlJzSWtpS2xGUQ?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-07"
+    },
+    {
+      "id": "relsym-2026-12-07",
+      "date": "2026-12-07",
+      "startup": "Relsym",
+      "website": "",
+      "sector": "Deeptech",
+      "industry": "Chip aging technology",
+      "stage": "Seed",
+      "amount": "",
+      "amount_inr_cr": null,
+      "investors": [],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Dealroom",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYWQ0VUNWenFIcE93bnJPeW9uTmZJblI2by1KUHNPSGM1Njd2aTgwMG1qSkVRbGQ1dnBHNkVQYU5jN0dVQ1NyRXR3YlZJcHpUTFBtUWl2ZnpTYjI1OUFQME9CblZnVXRZT3dDVmZrNzJ5V3o0eDZhSVE3cmxpdGRSRzBQdlR1UVBsemlZUFRyZ2JZTm43QWhhbXlGR3FabkdBV2c?oc=5",
+      "sources": [
+        {
+          "name": "Dealroom",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYWQ0VUNWenFIcE93bnJPeW9uTmZJblI2by1KUHNPSGM1Njd2aTgwMG1qSkVRbGQ1dnBHNkVQYU5jN0dVQ1NyRXR3YlZJcHpUTFBtUWl2ZnpTYjI1OUFQME9CblZnVXRZT3dDVmZrNzJ5V3o0eDZhSVE3cmxpdGRSRzBQdlR1UVBsemlZUFRyZ2JZTm43QWhhbXlGR3FabkdBV2c?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-07"
+    },
+    {
+      "id": "grevoro-2026-12-07",
+      "date": "2026-12-07",
+      "startup": "Grevoro",
+      "website": "",
+      "sector": "Sustainability",
+      "industry": "Low-carbon metals",
+      "stage": "Seed",
+      "amount": "$4.62M",
+      "amount_inr_cr": 40.66,
+      "investors": [],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Dealroom",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUlNSemhvVmd6bGxmdHB4NHU2YVBNa0dlTlBndnY3X3ZFcmZRcnVwQ21fY0U0MFRSRFZOb0hOSjRxTkZoSDZNUmlaSTZhZ3pqb3Q4aVBXYVpKd3g5Q1l5am9nZlRQaGJXN3VPT2JPTnFPX28xdXMyNm9STVhVbVN1NEgxZzM0MGxrTll6a0ZGNWNROWthdDhR?oc=5",
+      "sources": [
+        {
+          "name": "Dealroom",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUlNSemhvVmd6bGxmdHB4NHU2YVBNa0dlTlBndnY3X3ZFcmZRcnVwQ21fY0U0MFRSRFZOb0hOSjRxTkZoSDZNUmlaSTZhZ3pqb3Q4aVBXYVpKd3g5Q1l5am9nZlRQaGJXN3VPT2JPTnFPX28xdXMyNm9STVhVbVN1NEgxZzM0MGxrTll6a0ZGNWNROWthdDhR?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-07"
+    },
+    {
       "id": "interlatent-2026-12-05",
       "date": "2026-12-05",
       "startup": "Interlatent",
@@ -132,6 +235,10 @@
         {
           "name": "Inc42",
           "url": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/"
+        },
+        {
+          "name": "Entrepreneur India",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQd0c5MEx1ZkNuTzdwakMzNWJrNmxTMnlpZ1dQMkpLSGx1WTVqTEhhMWNkaEpSSWthc19NU2hXdVU3RFk1RnNaTjhtQ1F0U2VKOEFqay0yejFiUFAwdTJLQlE1bzRTM0Ffam1PbmhKSUUtVm1jc1prOTZKZGVUQTRuRGNPaVE0Si1EWUl2b29POC16cUtCTXRkcGlKMzNSX0JOMHJseEc4bng0OHpRbUlWVmJETE0ycUJYekRVQUpXYnpxY2ZaZkFJTnVrby1nT2RRSGJkcEtjS3ZSakdOMEYtSVRKT0lhREwz?oc=5"
         }
       ],
       "check": false,
@@ -802,7 +909,8 @@
         "IndiaAI Mission",
         "Bajaj Finance",
         "Pennant Technologies",
-        "Finvolve"
+        "Finvolve",
+        "India AI Mission"
       ],
       "lead_investor": "IndiaAI Mission",
       "founders": "",
@@ -2042,66 +2150,6 @@
         }
       ],
       "check": false,
-      "added": "2026-11-28"
-    },
-    {
-      "id": "zavya-2026-11-23",
-      "date": "2026-11-23",
-      "startup": "Zavya",
-      "website": "",
-      "sector": "Consumer",
-      "industry": "Jewellery brand",
-      "stage": "Pre-Series A",
-      "amount": "Rs 22.6 Cr",
-      "amount_inr_cr": 22.6,
-      "investors": [],
-      "lead_investor": "",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Entrackr",
-      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS1d2WmZTbW5SQUpLVWFvS0NaWVlpdGZKT0tBQktldXV6U09ibmxMbjVyU2R6TVBJUHBEa0N0bEltVVNHMVZ3YnFsbzRFdzMtUlZpeEwyOVVaQWc0ZllFTXBqX24yY2JsYmNjbTRzaW5RbURpTE9lUTVybnhYMDVVaHI3VjVaVlhrVlFZcWNfQm9GUk1BQVlOQm5PZU5LSV920gGgAUFVX3lxTE9LV3ZaZlNtblJBSktVYW9LQ1pZWWl0ZkpPS0FCS2V1dXpTT2JubExuNXJTZHpNUElQcERrQ3RsSW1VU0cxVndicWxvNEV3My1SVml4TDI5VVpBZzRmWUVNcGpfbjJjYmxiY2NtNHNpblFtRGlMT2VRNXJueFgwNVVocjdWNVpWWGtWUVlxY19Cb0ZSTUFBWU5Cbk9lTktJX3Y?oc=5",
-      "sources": [
-        {
-          "name": "Entrackr",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS1d2WmZTbW5SQUpLVWFvS0NaWVlpdGZKT0tBQktldXV6U09ibmxMbjVyU2R6TVBJUHBEa0N0bEltVVNHMVZ3YnFsbzRFdzMtUlZpeEwyOVVaQWc0ZllFTXBqX24yY2JsYmNjbTRzaW5RbURpTE9lUTVybnhYMDVVaHI3VjVaVlhrVlFZcWNfQm9GUk1BQVlOQm5PZU5LSV920gGgAUFVX3lxTE9LV3ZaZlNtblJBSktVYW9LQ1pZWWl0ZkpPS0FCS2V1dXpTT2JubExuNXJTZHpNUElQcERrQ3RsSW1VU0cxVndicWxvNEV3My1SVml4TDI5VVpBZzRmWUVNcGpfbjJjYmxiY2NtNHNpblFtRGlMT2VRNXJueFgwNVVocjdWNVpWWGtWUVlxY19Cb0ZSTUFBWU5Cbk9lTktJX3Y?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-11-28"
-    },
-    {
-      "id": "matters-2026-11-23",
-      "date": "2026-11-23",
-      "startup": "Matters.ai",
-      "website": "",
-      "sector": "Deeptech",
-      "industry": "Data security solutions",
-      "stage": "Pre-Series A",
-      "amount": "Rs.110-Cr",
-      "amount_inr_cr": 110.0,
-      "investors": [
-        "Tanglin Ventures"
-      ],
-      "lead_investor": "Tanglin Ventures",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Venture Intelligence News",
-      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaGxNZFZocnRVb2lyQjdBZjZWRTVHN0NwWU9tbGotZFpjbGNHeHN3WTN5YzdnT0FPUl9qYThWQlhCNWJ1aWZmTVFkaEpCQnZSWjRTOGlpUm5yQmExVS1QTThhbFVaTDFST0ZEd0lNRjlqUUlOWENMeFlSenZ4STdmOFl3aDd0bGpOMl9FaGRsMjZoa0ZMaWwyMV95V28ySU9pbzdMRXN5LTlhVTh0T2l4WXlVSFM4dV93ZlFVV0lRSzEwMVE?oc=5",
-      "sources": [
-        {
-          "name": "Venture Intelligence News",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaGxNZFZocnRVb2lyQjdBZjZWRTVHN0NwWU9tbGotZFpjbGNHeHN3WTN5YzdnT0FPUl9qYThWQlhCNWJ1aWZmTVFkaEpCQnZSWjRTOGlpUm5yQmExVS1QTThhbFVaTDFST0ZEd0lNRjlqUUlOWENMeFlSenZ4STdmOFl3aDd0bGpOMl9FaGRsMjZoa0ZMaWwyMV95V28ySU9pbzdMRXN5LTlhVTh0T2l4WXlVSFM4dV93ZlFVV0lRSzEwMVE?oc=5"
-        },
-        {
-          "name": "Dark Reading",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTElseHVOU19KbkVsTVlfTVVzMXh6N1FySElESHg1UVo0bWVsdWFzajJndVRiVDNKaGlJTHg1NDhGdHR6TUxLcFdQU2thN1NKbHZmcS1qN3pHUVRGaEdCOHhWVmRSTTJlX0ZfaDR0azVWWjBoYXN1UDNHdERybjFGXzZYTDhJWXgzOVZmYl9PckZ6MXRLMHc?oc=5"
-        }
-      ],
-      "check": true,
       "added": "2026-11-28"
     }
   ]

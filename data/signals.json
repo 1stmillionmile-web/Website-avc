@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "cc5482802833",
+      "date": "2026-12-06",
+      "published": "2026-12-06T11:49:00+00:00",
+      "title": "Madhuri Dixit’s son Ryan Nene makes Silicon Valley debut at 21; know about his AI startup Interlatent and Y Combinator selection",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPRUpZMy1rQ0Y3eTRVSlZMXzlCRWtTRHVYZnVWQklkTFNIQkhDb3lPZUpvMTZ1c3hSM0kwQ0VlRUNNcUVXMUdFa1BNSkZIWjM3c2FURUcybWFLVzJuU25UVEtaV1RqLUt4bDc3SzBpYXh4V2FzX1I5U0hMU3JnN2FSQW85Q1kyME9pOTY4QlhydTlsYVhDQUxaS0p5MlIxTld5engwYUlhLUVSLTM3WXZ6RG9WZTdvUFVYMEZ2Vk83V21rR0ZMQjVVOWhGWjAwN3VPTzRGdHpSTnRST3RhOW1IMFgtNnJqUHh6bktacmh0UHNHY2p1TF9lQkF5RDJlNTg3TGV4RkVZR2JCOXBPZFZQQTlQcmM0RUJCX1hBbQ?oc=5",
+      "source": "Y Combinator India",
+      "publisher": "Education Times",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
       "id": "673066e7973a",
       "date": "2026-12-05",
       "published": "2026-12-05T11:33:53+00:00",
@@ -197,6 +209,18 @@
       "kind": "grant"
     },
     {
+      "id": "c4d9b0c85e01",
+      "date": "2026-12-02",
+      "published": "2026-12-02T06:58:39+00:00",
+      "title": "Government announces first set of beneficiaries under BIRAC–RDI Fund",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYnZlVUk2aENXYzNpUmNqV2hycnJtczR5RTZ5NWVwWE1wMndYWERWbk1TTjdDR2hiZm51STdVQThGSzVJOHBzZ09YRjJiN1BRMmEzYUVlT3pIeWlwM0YtOTEzb3JrQXp1Zi12UU1DYTJKeUtHRjFHS0hoREFydDNXZkplT0hmdTF6bTR6d3VyTFV1WWVDTVpuRkxObm1Nd2J3emVKVXdzcFhYa0dwckRzZ251MzFEdXZ1Q01oNQ?oc=5",
+      "source": "RDI Fund",
+      "publisher": "BioSpectrum India",
+      "region": "india",
+      "sectors": [],
+      "kind": "grant"
+    },
+    {
       "id": "e5be471ab4e1",
       "date": "2026-12-02",
       "published": "2026-12-02T06:57:28+00:00",
@@ -267,6 +291,18 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeS10XzRXeGV5OUNFWWR2eWdVMFBFNXBCRlA5bjI2c05SMGFFMjFzUlVMRE9tTzl6T2laUF85aWtseDRKaUdOUmhTOWZwY0hSNXlFSWpWa0lrVk9zWC1ubmZJOTYxbUVEUlhzRjd1OXpld1gwTGJzamp4NTRTTjBacTNxLW05T1hiVkdEZ1poRmFnWGxUS0w3STZEbkVZYmd6R2R4N2RKNXJCeTl4NElxS2RuZDUxTWVvbnJJRmlpNzdEdw?oc=5",
       "source": "Peak XV Surge",
       "publisher": "BW Disrupt",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
+      "id": "25d5473e8f44",
+      "date": "2026-11-30",
+      "published": "2026-11-30T12:35:35+00:00",
+      "title": "SPC vs Entrepreneur First vs Antler: 2026 comparison",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBybXlzbzBkRWNmN1RLUzdweWF6Y3ZtSk93c29BVWRGY3h4LUdfVWVScl9wZndfQ1M3TW0yZUZ1cGhJYmw5NXlyTzNVMWZQa0VGUlgzUGlUUDY0M2szWmV0NTgwTHM4VGttRnN5bldHOFlIUnFpUmtr?oc=5",
+      "source": "Antler India",
+      "publisher": "Causo.ai",
       "region": "india",
       "sectors": [],
       "kind": "accelerator"
@@ -470,30 +506,6 @@
         "Manufacturing"
       ],
       "kind": "grant"
-    },
-    {
-      "id": "654d59d5f8c7",
-      "date": "2026-11-23",
-      "published": "2026-11-23T14:33:00+00:00",
-      "title": "Pernod Ricard India Foundation and NSRCEL Launch Circular Innovation Programme",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZkwtZEtFUTcxdUpoU2VFVlVXbjdoTUMzUG9BOUV5YzBCSnpWVm1aOFVibUk3aVYwNlBaSGYxXzRmbkpkdzd6VC1EcGdDNTRTaXQzWTJIWU1XYWVUVFdCYzgxdmVHYkRGWTRxdTNWZkdBQjRITllfc1JxNTZMV3E2ZFhCXzZSZGdiX3VzenBGTlhwUFZSdGJuVDZDSDRoYmtEa0RWZ2tYbzRyVldjQ1lmclB2TmY?oc=5",
-      "source": "NSRCEL IIM Bangalore",
-      "publisher": "The CSR Universe",
-      "region": "india",
-      "sectors": [],
-      "kind": "incubator"
-    },
-    {
-      "id": "d174a9e653eb",
-      "date": "2026-11-23",
-      "published": "2026-11-23T08:19:43+00:00",
-      "title": "India’s AI funding nearly doubles to $1.6 billion, but a handful of deals drive the surge: Report",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPN0JpR3J1X21Tc3haYy1YWXJpVVpFSnRTQ0lCQU4xTGViRjFVOWJBVl9uYVlGenpBQmRfNFdTVkZsYkxEbV80bVNxQUJIQjJhbExqWUMyLTdZZlc5WTJJUV9FNG5Mc0dHWXViU3d2UnpKUFNuS0twd0NfRVdRTHJ0a1NwYThVSV9BWHhsaE9PMnpMaDIwcjRIRk5pQmVnTEs4NExpbDdDeUxGYk05M09JLVRod3VuMVA1YkkzMWRkdzgwdGpGWWlWZnJxRGRMTm1LcHFCanVYVV9FQdIB5wFBVV95cUxObS1IRFlpMW12dUI2VlpKQjY2c0M4VWtiUHZ5azF5emkyWTRTbi10dm1YUGoxdUJTSW1ZOENxMEZsM201MzFBU0RsRkNGV2FIUnJTc0o3M1REY0hfaHlfM3AzbTQzZ2FXQTVmNlZZRl9XbVRwRTNQRVZ3c3MtX3BDNWVXVXZZVTg1T2pCLVg0MnVKYkNMZ25qRXhsa0FpWS1DeGh5Y29OS1lSem55WVlxOVVJT0JrbGxVUEFOXzlmRTN2VDZyWnVSWC1uLThNbEo1STIzN3Jfclh6QnVUd2lEclBJaXZlRjg?oc=5",
-      "source": "Peak XV Surge",
-      "publisher": "Fortune India",
-      "region": "india",
-      "sectors": [],
-      "kind": "accelerator"
     }
   ]
 }
