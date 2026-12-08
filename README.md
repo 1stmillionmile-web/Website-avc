@@ -55,6 +55,15 @@ data/                written by the pipeline
 web/                 Next.js website (tabs on the left, work area on the right)
 ```
 
+## Login (team password)
+
+The whole site and every `/api` route sit behind one team password (`web/middleware.js`, `web/lib/session.js`). After one login the browser keeps a signed cookie for 180 days, renewed on each visit, so regular users never see the login again.
+
+- **Vercel env vars (Production):** `SITE_PASSWORD` (you choose, 7+ characters) and `SITE_SECRET` (32+ random characters). If they are missing, the live site stays locked (503) rather than opening.
+- **Remove someone's access / everyone out:** change `SITE_PASSWORD` (or `SITE_SECRET`) in Vercel and redeploy.
+- Wrong passwords: 10 tries per 15 minutes per address, 1 second each.
+- On this laptop without those vars set, the site stays open for building.
+
 ## Stealth Founders tab
 
 Upload a Tracxn stealth-founder sheet (.xlsx or .csv, max 2 at a time). A few LinkedIn profiles a day are filled in automatically; mark each founder Yes/No with the keyboard; download everything as Excel.

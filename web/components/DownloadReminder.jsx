@@ -3,6 +3,7 @@
 // (the live site cannot write files), so each person gets their own reminder.
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 export const DOWNLOADS_KEY = "radar-downloads";
 
@@ -25,6 +26,7 @@ export function recordDownload(entry) {
 }
 
 export default function DownloadReminder({ every = 7 }) {
+  const path = usePathname();
   const [since, setSince] = useState(undefined); // undefined = not read yet
 
   useEffect(() => {
@@ -37,7 +39,7 @@ export default function DownloadReminder({ every = 7 }) {
     return () => window.removeEventListener("radar-downloads", update);
   }, []);
 
-  if (since === undefined || (since !== null && since < every)) return null;
+  if (path === "/login" || since === undefined || (since !== null && since < every)) return null;
   return (
     <div className="banner">
       {since === null ? "No weekly download yet." : `It has been ${since} days since the last weekly download.`}{" "}

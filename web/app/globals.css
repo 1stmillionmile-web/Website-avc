@@ -197,3 +197,13 @@ pre.log { background: #1f1e1d; color: #eee; padding: 12px; border-radius: var(--
 .sf-dd-foot button { padding: 2px 8px; font-size: 12px; }
 .sf-running { color: #8a5a00; font-weight: 600; }
 .sf-more { margin-top: 3px; font-size: 12.5px; } .sf-more summary { cursor: pointer; color: #e2ea6a; list-style: none; } .sf-more summary::before { content: "▸ "; } .sf-more[open] summary::before { content: "▾ "; } .sf-more summary:hover { text-decoration: underline; }
+
+/* Login page and log-out button */
+.login-wrap { min-height: 80vh; display: flex; align-items: center; justify-content: center; }
+.login-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px 30px; width: 100%; max-width: 380px; }
+.login-form { display: flex; flex-direction: column; gap: 10px; }
+.login-form input { padding: 9px 12px; }
+.login-form button { padding: 9px 12px; }
+.login-error { color: var(--bad); font-size: 13px; }
+.side-foot .logout { margin-top: 10px; font-size: 12px; padding: 4px 10px; background: transparent; color: var(--muted); }
+.side-foot .logout:hover { color: var(--text); background: var(--side-hover); }

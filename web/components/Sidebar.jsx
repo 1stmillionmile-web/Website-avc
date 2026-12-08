@@ -17,6 +17,15 @@ const TABS = [
 
 export default function Sidebar({ lastRun }) {
   const path = usePathname();
+  if (path === "/login") return null;
+
+  async function logOut() {
+    try {
+      await fetch("/api/logout", { method: "POST" });
+    } catch {}
+    window.location.href = "/login";
+  }
+
   return (
     <aside className="side">
       <div className="brand">
@@ -40,6 +49,8 @@ export default function Sidebar({ lastRun }) {
         ) : (
           "No run yet."
         )}
+        <br />
+        <button type="button" className="logout" onClick={logOut}>Log out</button>
       </div>
     </aside>
   );
