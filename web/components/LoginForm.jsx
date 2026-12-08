@@ -18,7 +18,13 @@ export default function LoginForm({ next }) {
         body: JSON.stringify({ password }),
       });
       if (res.ok) {
-        window.location.replace(next);
+        // Second check in the browser: only ever go to a page on this same site.
+        let to = "/brief";
+        try {
+          const u = new URL(next, window.location.origin);
+          if (u.origin === window.location.origin) to = u.pathname + u.search;
+        } catch {}
+        window.location.replace(to);
         return;
       }
       const body = await res.json().catch(() => ({}));

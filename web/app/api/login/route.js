@@ -24,6 +24,9 @@ export async function POST(req) {
   const who = addressOf(req);
   const recent = (fails.get(who) || []).filter((t) => now - t < WINDOW);
   if (recent.length >= LIMIT) return reply({ error: "Too many wrong tries. Please wait 15 minutes." }, 429);
+  // Count this try *before* checking it, so many tries sent at the same moment can't all slip past the limit.
+  recent.push(now);
+  fails.set(who, recent);
 
   let given = "";
   try {
@@ -32,13 +35,11 @@ export async function POST(req) {
   } catch {}
 
   if (!given || !(await passwordMatches(given, secret, password))) {
-    recent.push(now);
-    fails.set(who, recent);
     await new Promise((r) => setTimeout(r, 1000)); // makes guessing slow
     return reply({ error: "Wrong password." }, 401);
   }
 
-  fails.delete(who);
+  fails.delete(who); // right password: forget this address's wrong tries
   const res = reply({ ok: true }, 200);
   res.cookies.set(COOKIE, await makeToken(secret, password), cookieOptions());
   return res;

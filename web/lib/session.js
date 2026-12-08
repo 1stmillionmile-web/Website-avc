@@ -64,6 +64,10 @@ export function cookieOptions(maxAge = MAX_AGE) {
 }
 
 // Only send people back to a page on this site after login (never to another website).
+// Browsers silently drop tabs/newlines in addresses ("/<tab>/evil.com" becomes "//evil.com"),
+// so any space, control character or backslash is refused outright.
 export function safeNext(next) {
-  return typeof next === "string" && /^\/(?![/\\])/.test(next) && !next.startsWith("/login") ? next : "/brief";
+  return typeof next === "string" && next.length <= 500 && /^\/(?!\/)[^\\\s\x00-\x1f\x7f]*$/.test(next) && !next.startsWith("/login")
+    ? next
+    : "/brief";
 }
