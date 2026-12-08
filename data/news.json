@@ -1,6 +1,879 @@
 {
   "items": [
     {
+      "id": "1a7c740e9150",
+      "date": "2026-12-08",
+      "published": "2026-12-08T02:13:27+00:00",
+      "title": "India retail inflation seen rising to 6.33% in November as food prices harden: UBI",
+      "url": "https://economictimes.indiatimes.com/news/economy/indicators/india-retail-inflation-seen-rising-to-6-33-in-november-as-food-prices-harden-ubi/articleshow/136545740.cms",
+      "source": "ET Economy",
+      "publisher": "ET Economy",
+      "region": "india",
+      "sectors": [
+        "Consumer"
+      ]
+    },
+    {
+      "id": "44be35c04b05",
+      "date": "2026-12-08",
+      "published": "2026-12-08T01:00:16+00:00",
+      "title": "Savings accrued due to low bid prices make MHI weigh new tender for 1,000 more e-buses under PM E-Drive scheme",
+      "url": "https://www.livemint.com/industry/savings-low-bid-prices-mhi-ministry-of-heavy-industries-new-tender-1-000-more-e-buses-pm-e-drive-scheme-electric-buses-11796637183670.html",
+      "source": "Mint Industry",
+      "publisher": "Mint Industry",
+      "region": "india",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "id": "2e2e1851f19b",
+      "date": "2026-12-08",
+      "published": "2026-12-08T00:30:54+00:00",
+      "title": "Govt pushes waste-based technologies to build cheaper, greener rural roads",
+      "url": "https://www.livemint.com/industry/govt-pushes-waste-based-technologies-to-build-cheaper-greener-rural-roads-11796635174738.html",
+      "source": "Mint Industry",
+      "publisher": "Mint Industry",
+      "region": "india",
+      "sectors": [
+        "Sustainability"
+      ]
+    },
+    {
+      "id": "354588af597c",
+      "date": "2026-12-08",
+      "published": "2026-12-08T00:15:33+00:00",
+      "title": "India likely to stick to local solar cell rules as China supply concerns loom",
+      "url": "https://www.livemint.com/industry/energy/india-vs-china-solar-cell-module-manufacturing-solar-power-industry-11796634864287.html",
+      "source": "Mint Industry",
+      "publisher": "Mint Industry",
+      "region": "india",
+      "sectors": [
+        "Sustainability"
+      ]
+    },
+    {
+      "id": "c16b1fec85ae",
+      "date": "2026-12-08",
+      "published": "2026-12-07T23:15:02+00:00",
+      "title": "Cleo Diagnostics Receives $3.03 Million FY2026 R&D Tax Incentive Refund",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVENxS3NKMkd5NVZVMzQzYTUzNHRtWk4ySVJfQ09mR05TWk5BR1ZGaUt0UlhvSmluMVVyYVdWZURRU2pRWFFOUndQelQzeHN3R2NkLVpmdUhQQzZ5aDgyeG9NXzZhZUoxZVFyMFpQaWFPQ2ZRMXNyRllvMERjcDg1bU5ZaGZEQkdOVHZGQS1ZSWJ1TVYtU1hfaE0yTFVQemM0dEdVYjhLNEhhTnJhdzM4?oc=5",
+      "source": "E-pharmacy and diagnostics",
+      "publisher": "Kalkine",
+      "region": "india",
+      "sectors": [
+        "Healthcare"
+      ]
+    },
+    {
+      "id": "d46d541a36b6",
+      "date": "2026-12-08",
+      "published": "2026-12-07T23:10:42+00:00",
+      "title": "India’s dairy secretary urges Bihar to revive inactive cooperatives and expand membership",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUndYb3gwZlM0bVNKb0JEc0xDYkd5YTJwZ2VnSnNRaUx3eEtvR09feU1ndEVUbTlVYWpjby1aS0w4VFRhb2ZGMG5pT3hMRWhBUmNhMDFoOFpJSXNPWndjTXR1eC1nYnJPbFR0U284T0VKSE12eElfY3BLVWUxV1B1Y18xTHlDOXVUVG8teW9VeGNOTHMwMjh6bTZ4UEwzTlItVm51d2I4akZSQy1MQzE0ZlhFUHJDZ1dReTFacnluV2dUZE1zQUJjNVZmYw?oc=5",
+      "source": "Dairy",
+      "publisher": "Dairy News Today",
+      "region": "india",
+      "sectors": [
+        "Agriculture"
+      ]
+    },
+    {
+      "id": "09f319060f8e",
+      "date": "2026-12-08",
+      "published": "2026-12-07T22:31:28+00:00",
+      "title": "India accelerates FMD-free roadmap to unlock European dairy export opportunities",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN0pZSWM2TEhiTTVrU05MU1pMbHF2T1FGQ1Bzd3VSUjZ0MkVaUHROTXJjZVFiSEVkSWRCQXIwNldYOU1MZDFRMW5BcDhqOHFnSHBjY2JGLUlCV1pwNjZ0QWhKVHhld0czaWRtb3ZJZmVldHg2VU1STGFMYWplUGVIRzgzNWlwS0dLNWpzQ1dLS0pvYWZkOFFlRHk0TkVsOHlpdmo0anhzdmxYMFVPSXp3bURpcFJmZTlRbl9zZDhMWG9sdGJVRkV4cg?oc=5",
+      "source": "Dairy",
+      "publisher": "AgroSpectrum India",
+      "region": "india",
+      "sectors": [
+        "Agriculture"
+      ]
+    },
+    {
+      "id": "41571ba97345",
+      "date": "2026-12-08",
+      "published": "2026-12-07T22:16:12+00:00",
+      "title": "PCR DNA Polymerases Market To 2035: Clinical Diagnostics Demand Drives Forward Growth - News and Statistics",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU2RUOUVmN25HSGFrZUtGcDNjczZHaFRpVDJaaFJPRlZ1dWp2SUFITXNhYmxVcG16c1B2WFZfSzE3SHA0bUJiMmg2OEd6OXdwUFYxeUxEcUszNzU2NlBLaTRORnRQUGR6QkxuUl9ucEFGcEtKMmo1MERWZ2JTeGFsbnJpZVZqOHNfUDZrM1NYUFdxUmVVRV9EelJTNEFLV3NGQUE0RW9mM3IwaGp1amZMRTdIdFdGY2FuSGgtMGZBTkFkcGdmUmxlS1N6QU93cHlNaUtTWkczMUxBNjdmcFpnWEZ3MFd4eFBKQjFj?oc=5",
+      "source": "E-pharmacy and diagnostics",
+      "publisher": "IndexBox",
+      "region": "india",
+      "sectors": [
+        "Healthcare"
+      ]
+    },
+    {
+      "id": "be95a660388f",
+      "date": "2026-12-08",
+      "published": "2026-12-07T18:45:00+00:00",
+      "title": "EFSA panel confirms Bovaer safety for dairy cows",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRUJMQklBWlU2clJfYWIwQ3FVeFF5TXpQWkpmaGlnTXNNT3NfZDF4NnVVWU43Y3R3eEFXVE5DV2NlNHozUzlNa0Q5cHJfWHBkc2ZhU1RUd21VQmx5TjY3eTdNSEM2cU16RVp6SFlraXdlREl1T3lWZTF3NzVmMTducUwyWGZGNXFFRTZz?oc=5",
+      "source": "Dairy",
+      "publisher": "The Cattle Site",
+      "region": "india",
+      "sectors": [
+        "Agriculture"
+      ]
+    },
+    {
+      "id": "ab3867ef7ca5",
+      "date": "2026-12-08",
+      "published": null,
+      "title": "OnePlus Pad Go 2r India launch on Dec 9: 2.4K display, 11,000mAh battery, stylus in box",
+      "url": "https://www.livemint.com/technology/gadgets/oneplus-pad-go-2r-india-launch-on-dec-9-2-4k-display-11-000mah-battery-stylus-in-box-11796640853992.html",
+      "source": "Mint Technology",
+      "publisher": "Mint Technology",
+      "region": "india",
+      "sectors": [
+        "Sustainability"
+      ]
+    },
+    {
+      "id": "77260abe688e",
+      "date": "2026-12-07",
+      "published": "2026-12-07T16:35:46+00:00",
+      "title": "AU Small Finance Bank launches QIP to raise up to ₹6,000 crore",
+      "url": "https://www.livemint.com/companies/au-small-finance-bank-launches-qip-to-raise-up-to-6-000-crore-11796654194873.html",
+      "source": "Mint Companies",
+      "publisher": "Mint Companies",
+      "region": "india",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "id": "c249f5389a5a",
+      "date": "2026-12-07",
+      "published": "2026-12-07T16:35:46+00:00",
+      "title": "CoSara Diagnostics receives CDSCO clearance to manufacture and sell SARAGENE® Nucleic Acid Extraction Kit in India",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOTVHdjVzV05YNEdyRGJPVndMdmVFRkpoOTAweS1aeUVWZ1M1RWFNellGOVVRZm9vNS1fc1R0eFctcENrd1VZZ2hJSWZtOUcxZkVUakk0SlhhSDZqZFVrbk94ZG9BVzdyNU1yT2lkY2RiUUM3M090QlNCUF9vOG5kVkM3U2NKYmVYbGI5dG9qMlZieWhTb0l5cVpnWEw3dGd1WXRLOFRKMk9ZQlFZLVJfWUVycU5hZmlRVk8yZmlWM2d0aW85SEtWWXlHdGxzRy12UTBkdzZEYU43aExWNnVHUFVLZzNMeHZBZDhfZ1o4SFF4Qjd6VFppQQ?oc=5",
+      "source": "E-pharmacy and diagnostics",
+      "publisher": "BioSpectrum India",
+      "region": "india",
+      "sectors": [
+        "Healthcare"
+      ]
+    },
+    {
+      "id": "25844e9c35ca",
+      "date": "2026-12-07",
+      "published": "2026-12-07T16:03:08+00:00",
+      "title": "Kenya visits India to explore dairy collaboration",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONEVONHIxUzFRQ3NVUjVuek52eFBiV20tS21iUVkxUEMtUHJCRnpiNkF5bEhOYW9Vd0FTWlZjd3RuV2o5WVRQVzZSMmVtaGl6ZVRPRF9tV2lXN0NubjQ4SXhsRGx1dXZDLU1IUTdIYVUwc25MaUZhTm4xUXJQQzdFcElaM2E0NldEcExhN1A5QXpXLW1fZXFB?oc=5",
+      "source": "Dairy",
+      "publisher": "Dairy Business Middle East & Africa",
+      "region": "india",
+      "sectors": [
+        "Agriculture"
+      ]
+    },
+    {
+      "id": "234c5b86852e",
+      "date": "2026-12-07",
+      "published": "2026-12-07T16:01:25+00:00",
+      "title": "GRO-MSME Publishes Free Daily Guides to Help Indian Small Businesses With Loans, Schemes and Compliance",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTWhyMDNPT0EwTW95ZjdEeWdoUGhPZVpmMkc2T1ZfcU4tUmllU2F5U3I1VFFfOGFqdW84ZXllSkRZV3kwMFFFNmxFM2kyUFptYjNQNVhWc2dCUUlmaVc5NWtaWVNrTi1TX2FVZzZrMEd6VVVTZ3BwVllSUm9vaTJjbnhVQWhMSkFRR3E1N1pGQ251b1JYTTRWTA?oc=5",
+      "source": "MSME credit",
+      "publisher": "openPR.com",
+      "region": "india",
+      "sectors": [
+        "Financial Services",
+        "MSME Technology"
+      ]
+    },
+    {
+      "id": "12ee54bcaf1b",
+      "date": "2026-12-07",
+      "published": "2026-12-07T15:48:09+00:00",
+      "title": "Shravin Bharti Mittal's Unbound closes $200 million fund to back AI, fintech firms",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcElrS3lHT3lDWkYtTEZFMjR0N1I1dGRER05EX001X2R2UVR0aHBfSnZ5ZnJIVzZFQUV6SnhEeHFES29OazlXMng3bGhJX1BodnRaSDAyRkN5YjQ2WkJjTjdCdzloNXFsQkwyTkpJeXJHQjNtaWNBck5JVGs3R2lFV3l3UlJjSnNIOTdqblF0MXVVb1RVeDBiSmlQYldFcU8teFJ3NHZZWFlPMnl5amEzV04tS2Q0Vm1fcEdEb3N0RTV5VlBrLUo5NGdqeTAzV2ZSUGl2U9IB1AFBVV95cUxPcElrS3lHT3lDWkYtTEZFMjR0N1I1dGRER05EX001X2R2UVR0aHBfSnZ5ZnJIVzZFQUV6SnhEeHFES29OazlXMng3bGhJX1BodnRaSDAyRkN5YjQ2WkJjTjdCdzloNXFsQkwyTkpJeXJHQjNtaWNBck5JVGs3R2lFV3l3UlJjSnNIOTdqblF0MXVVb1RVeDBiSmlQYldFcU8teFJ3NHZZWFlPMnl5amEzV04tS2Q0Vm1fcEdEb3N0RTV5VlBrLUo5NGdqeTAzV2ZSUGl2Uw?oc=5",
+      "source": "Financial inclusion",
+      "publisher": "CNBC TV18",
+      "region": "india",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "id": "bd78f87e989c",
+      "date": "2026-12-07",
+      "published": "2026-12-07T15:39:00+00:00",
+      "title": "Germany commits over 1.4 billion euros for India under Green and Sustainable Development Partnership",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcVFINEV3YkVVTUkyaXRKN2NLM0M3SWJ4bVRkQVI0YTBwaVdDNEVUcU1kR3ptb1VlOTlhTkdQbmlaT1JPVDhsUjJKaE5odVlNSXBweVFFaFBQYWlzc3YxQ2ZTU2plWkdpYl9ydXhJQW9tUHpZNDgyZ01zOUZTTXBoV3FlbG96aER3U1ZjSEk1ZTFfcG5xT3A1MEEtLXhqVHQ4ZnE4T0luTlFnNWoxUkJkczBYSE5JeTNwbEJSRl9qVjZPMmt4T3N6ZnFBeE51MGhR?oc=5",
+      "source": "Circular economy",
+      "publisher": "IANS LIVE",
+      "region": "india",
+      "sectors": [
+        "Sustainability"
+      ]
+    },
+    {
+      "id": "3d9ed5bc0fee",
+      "date": "2026-12-07",
+      "published": "2026-12-07T15:36:55+00:00",
+      "title": "Gujarat govt to put jobs and MSMEs at centre of 2027 summit",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeTh0ZU9TbldhcXRCVGVyeVlJbGdzLUFaS05wWHhLNFY2eTU0SGdHd1lQdElhWnpyNXFlcmc2MGdvY2RXT1pvc0FDNVVmU1hsUU1lVWVtbUVBRUxGV05takxwMkUzX1prZzAyRW5WOG02TDhZV190elFreERIclJ3VU44aVBYT1FOcmVkTzJxRXd5V0xVTUdTOXBIdmtNQnNTOGZKYmdrSnFZZTliNkhuTTBnTWJjNE9uNHBPTXVCd9IBvwFBVV95cUxQeTh0ZU9TbldhcXRCVGVyeVlJbGdzLUFaS05wWHhLNFY2eTU0SGdHd1lQdElhWnpyNXFlcmc2MGdvY2RXT1pvc0FDNVVmU1hsUU1lVWVtbUVBRUxGV05takxwMkUzX1prZzAyRW5WOG02TDhZV190elFreERIclJ3VU44aVBYT1FOcmVkTzJxRXd5V0xVTUdTOXBIdmtNQnNTOGZKYmdrSnFZZTliNkhuTTBnTWJjNE9uNHBPTXVCdw?oc=5",
+      "source": "Circular economy",
+      "publisher": "The Hans India",
+      "region": "india",
+      "sectors": [
+        "MSME Technology"
+      ]
+    },
+    {
+      "id": "6e395dad2c53",
+      "date": "2026-12-07",
+      "published": "2026-12-07T15:20:56+00:00",
+      "title": "India’s healthcare innovators are shaping the future, one breakthrough at a time. At CNBC-TV18 HealthX Elevate 2026, presented by Optum India, hear from the founders and leaders driving meaningful change across healthcare through innovation, technolog",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcVZwUS1SM1FaeXl0dTdCSGFBendyVlFyNHVSZGtYSy1pM0lOdlRhbEdRM2NTcFE4aWNpejNZSkh1WXp4Ri1xQktuMnliRE1HbGlDYXpBSmNhcmI4ZFBMXzE0QWhYeXIzNDAtMG9qMHVOTDlDOWZURUkwd2RXM2VteDNjSC1OalR2ZG5EN250cFZkc2Qtd3FINzlPZVozSG9nVHk5WUdlNA?oc=5",
+      "source": "E-pharmacy and diagnostics",
+      "publisher": "LinkedIn",
+      "region": "india",
+      "sectors": [
+        "Healthcare"
+      ]
+    },
+    {
+      "id": "7f4107a1eb68",
+      "date": "2026-12-07",
+      "published": "2026-12-07T15:02:05+00:00",
+      "title": "Are middlemen really the villains of India's agricultural supply chain? Arya.ag co-founder and CEO Anand Chandra believes intermediaries continue to play an important role across the agricultural supply chain, challenging the conventional perception of middl",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13WjREMEZ6QzFnMUNyVUZESTFuWHVCczk2RHY3R2g1YnFVZXNfdDBGRWsxLUkwSXVQVjZhUXdRYU5TS2pKdThMVWM3R2pBVklYLTlROERR?oc=5",
+      "source": "Agritech",
+      "publisher": "Instagram",
+      "region": "india",
+      "sectors": [
+        "Manufacturing"
+      ]
+    },
+    {
+      "id": "64001d257511",
+      "date": "2026-12-07",
+      "published": "2026-12-07T14:16:29+00:00",
+      "title": "Pharma industry seeks stronger domestic market to drive innovation in India",
+      "url": "https://www.livemint.com/industry/pharma-industry-seeks-stronger-domestic-market-to-drive-innovation-in-india-11796647530635.html",
+      "source": "Mint Industry",
+      "publisher": "Mint Industry",
+      "region": "india",
+      "sectors": [
+        "Healthcare"
+      ]
+    },
+    {
+      "id": "d10005371e18",
+      "date": "2026-12-07",
+      "published": "2026-12-07T13:31:55+00:00",
+      "title": "Israeli defence giant Rafael to own 70% of Centum JV in India; local manufacturing in focus",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTGpKYkVrbzdUREN4d3dsb2ZZQkZEaE1pVmJlY21BOTBTd0U5YWl6QzRjZWJLTGRZTzdOVUVRYWwyM18yb0xxQVN6b2hvN25tMHFGV2tEanNvVEozcmQ5MkxNX3lrb2NSaVpzbnZtbmJxenJwU2EydThVQlZGTmdIZTRHb21qWFpvcmx0c2JEOV94UlFNV2d5LUdpdHNPWklnSDdfSi14ZGZsNkN1N0JEZXhpdmU5dmJUQi1jWEUzSnNVZw?oc=5",
+      "source": "Manufacturing",
+      "publisher": "Business Upturn",
+      "region": "india",
+      "sectors": [
+        "Manufacturing"
+      ]
+    },
+    {
+      "id": "453e859c0461",
+      "date": "2026-12-07",
+      "published": "2026-12-07T13:19:23+00:00",
+      "title": "Niyogin Fintech Discloses ₹5.23 Crore Suspected Cyber Fraud",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQnV1dnNEdlNkcGg5dDZGa0lMc3JESENrTFNTdFZxS3hIT2dfUmJ2a2ZBUE1ick12NEs1bnFhVldPSEFWZ3p3eVhjREhYeHV6YmIxeXB4MmxSZE41dF84alAyQVNSWGxBSnEwZWJ6eXBDcmVNeWxXSHJuQzV4WG13RTQtOU5yUU81b1VfWm9kS3V5SWk5VzlSZGtwTFJVVW9uNmVaRU5lVm9iVW1oUE5XSQ?oc=5",
+      "source": "Financial inclusion",
+      "publisher": "Multibagg AI",
+      "region": "india",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "id": "408a98dfded7",
+      "date": "2026-12-07",
+      "published": "2026-12-07T13:18:54+00:00",
+      "title": "Union Bank of India Signs USD 200 Million Agreement with AIIB to Finance Climate Mitigation Projects",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaUdZY2I4eDlmT0FHMllmVUhiMURBbVFNdlpPVGZUUXhIMzF6c2xsUU00Z3FvZUllbV9Kb0oxZHFTcTYwcXRnMUtVVGpWeWpIWFdxRHRYNGNONWI5SjdxcF9DeDZzeDQ1blBEcEtXbWphNmN0Skw5WVVYMzVwb3ZqWnBacW81Uk1wcElFTER0eUswZms2Z295UFlXQWp3dVg5ZUZqQ3pobTU?oc=5",
+      "source": "MSME credit",
+      "publisher": "Indian Masterminds",
+      "region": "india",
+      "sectors": [
+        "Sustainability"
+      ]
+    },
+    {
+      "id": "26dafbe94701",
+      "date": "2026-12-07",
+      "published": "2026-12-07T13:15:20+00:00",
+      "title": "NDDB to Manage Goa Dairy for 5 Years: Revival Plan Initiated",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOci1CZE1PSkd5TEZXZVVNY3ZldExOTWwydFBmQnkzNEdjSUgwbDJNZ0prTGozam5IaGpQRVd3NkJ0bk1DYjVHZ25jN2JNRkUwaG13V2ZtSEJxSHAxSV92M01uUlB3eVlGX3FNa3BzVktPXzdrX3Z0ZVQzbXpOY2Z4S0c3c3FGZE53SlFvUVl4NkwtMU5OMVJyRW9xYkRNMVY0UTA4bDNQaWV3eEJiRm5yNkYwaFgzZ9IBtgFBVV95cUxOci1CZE1PSkd5TEZXZVVNY3ZldExOTWwydFBmQnkzNEdjSUgwbDJNZ0prTGozam5IaGpQRVd3NkJ0bk1DYjVHZ25jN2JNRkUwaG13V2ZtSEJxSHAxSV92M01uUlB3eVlGX3FNa3BzVktPXzdrX3Z0ZVQzbXpOY2Z4S0c3c3FGZE53SlFvUVl4NkwtMU5OMVJyRW9xYkRNMVY0UTA4bDNQaWV3eEJiRm5yNkYwaFgzZw?oc=5",
+      "source": "Dairy",
+      "publisher": "Rediff MoneyWiz",
+      "region": "india",
+      "sectors": [
+        "Agriculture"
+      ]
+    },
+    {
+      "id": "f2685913bcc7",
+      "date": "2026-12-07",
+      "published": "2026-12-07T12:56:49+00:00",
+      "title": "Haryana Mega Dairy Expo in Hisar: Transformative Farming",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaVFjYnBsWDhZcHY4MU9oMDk3d3YyUUNjeGdzMkhmckplSVZDRGlHQzVBRWhvNFJnX25JdEFiY0VZTTlJakpodHVVdm5fSnduWjVDcVZfOUpaUEFUb08xb1ppcGtBdmNNb3JVa0ItZm80WUtGZXFaZEVnbGsyRkdvWDJtRDFzQlFUV2h1NTdHU1J4Zzltb2NUUWxLMXg2c3l2NmVacEQ2Sk5pWGxVT2s5LdIBsAFBVV95cUxPaVFjYnBsWDhZcHY4MU9oMDk3d3YyUUNjeGdzMkhmckplSVZDRGlHQzVBRWhvNFJnX25JdEFiY0VZTTlJakpodHVVdm5fSnduWjVDcVZfOUpaUEFUb08xb1ppcGtBdmNNb3JVa0ItZm80WUtGZXFaZEVnbGsyRkdvWDJtRDFzQlFUV2h1NTdHU1J4Zzltb2NUUWxLMXg2c3l2NmVacEQ2Sk5pWGxVT2s5LQ?oc=5",
+      "source": "Dairy",
+      "publisher": "Rediff MoneyWiz",
+      "region": "india",
+      "sectors": [
+        "Agriculture"
+      ]
+    },
+    {
+      "id": "73dffba76c6c",
+      "date": "2026-12-07",
+      "published": "2026-12-07T12:55:00+00:00",
+      "title": "NDDB takes over Goa Dairy operations, Rs 115 crore revival plan announced",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcVpCbnAyNDRsY0FpamFydkd0dnBiUDNSRG9lLVV1alNRd3FUcHlOdEl2bkxrdVVuZjdodUNzUHZ5eUMzZ3JYYnFsQWRNX1QzOVJtLVA2NXRUZVdIcTJOWUp5MVBYb21McmxzM0cxQmhMTE9vb0poc0V3blV2TG5Ma01ScFg4N2ZiTzZXNG93dkJkM2dTTWNhWndXNG82VDMyMVFJ?oc=5",
+      "source": "Dairy",
+      "publisher": "Northeast News",
+      "region": "india",
+      "sectors": [
+        "Agriculture"
+      ]
+    },
+    {
+      "id": "857c1651ce48",
+      "date": "2026-12-07",
+      "published": "2026-12-07T12:40:13+00:00",
+      "title": "Suryakumar Yadav Backs Sugar Replacement Brand The Sweet Change",
+      "url": "https://inc42.com/buzz/suryakumar-yadav-backs-sugar-replacement-brand-the-sweet-change/",
+      "source": "Inc42",
+      "publisher": "Inc42",
+      "region": "india",
+      "sectors": [
+        "Consumer"
+      ]
+    },
+    {
+      "id": "88e43e6d00ad",
+      "date": "2026-12-07",
+      "published": "2026-12-07T12:38:00+00:00",
+      "title": "Korean VC firms ramp up bets on India's consumer economy",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UNVFBcG8wR09HLWZuQXVVQVdxRkhjUmVINEhLN1N0bTJXMFF6LVBKcjVqajI2RmprOWctcUZ4NEZadFBVR3NWUGptX1p3OW44VUtGTW9lQkEwT3BCay1GSTRWV1I1azFxVlhLU2lWTDVwUHFQ?oc=5",
+      "source": "Financial inclusion",
+      "publisher": "KED Global",
+      "region": "india",
+      "sectors": [
+        "Consumer"
+      ]
+    },
+    {
+      "id": "f64c33ad7c60",
+      "date": "2026-12-07",
+      "published": "2026-12-07T12:20:10+00:00",
+      "title": "Delhi Public School Raj Nagar Extension Wins National Title at YOUTH PM 2026 Hosted by SRM AP",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa3lQMWtyaEFKZEtIam05SlJoZFN4UkZtUUJ4dzhMdnpEaGRBQ3V4S2tfVVBrVWwxUEZzdG9yS280a3NfNHVwM0syNlAyWmtYSmQ3N1lhTWt2NTlYSjdzNGlsSVhGODlyQjllRmdfVmhibF9tNk1RQkt1cC1FSW5UeWtKTXBJUDY4NF9GcjRmeFo3clBXX19SSEVvTmJsSHUzaTlWZXB6ejgyWkJWb1lMQlp1aDgxcnV4WDIyX2pjamYtMmdST3NydXFXckMzc3g0blHSAdIBQVVfeXFMT2t5UDFrcmhBSmRLSGptOUpSaGRTeFJGbVFCeHc4THZ6RGhkQUN1eEtrX1VQa1VsMVBGc3RvcktvNGtzXzR1cDNLMjZQMlprWEpkNzdZYU1rdjU5WEo3czRpbElYRjg5ckI5ZUZnX1ZoYmxfbTZNUUJLdXAtRUluVHlrSk1wSVA2ODRfRnI0ZnhaN3JQV19fUkhFb05ibEh1M2k5VmVweno4MlpCVm9ZTEJadWg4MXJ1eFgyMl9qY2pmLTJnUk9zcnVxV3JDM3N4NG5R?oc=5",
+      "source": "Circular economy",
+      "publisher": "TheWire.in",
+      "region": "india",
+      "sectors": [
+        "Education"
+      ]
+    },
+    {
+      "id": "a16afdba3d3f",
+      "date": "2026-12-07",
+      "published": "2026-12-07T12:17:29+00:00",
+      "title": "SCMHRD believes MBA’s future won’t be about information students reproduce, but solutions they build: Director",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTWw4RE9ielg5dlNUMENTc3NPV3Ewd3o1Mno1bE5Od2ZHVjNJT1p6cWgwRnJuaGQ4NGJXRnFWT1hEa0puQXpCZzcwWGF1bm85UFlxLUxvQ3BrZExNUVlTWkd6Z0kwdWFwc1lVdDFfbzhfTUVJQ2l6cXpjTVdCVjhfTGRVdDN5M2ROR1M4c0s5eWdIX3NibEplenpEV1JIeVpoa0hfTU1KUnZCZndyd3VhWDNKdFNrS1N1ejNSOU1SR0pRSi16RGJiWGJ1WVY1V3ZsVWVfYkxvT0ptNmpNamNNd0oyOE93dnV3MU5yaF9oRy14Z9IB8gFBVV95cUxPTWw4RE9ielg5dlNUMENTc3NPV3Ewd3o1Mno1bE5Od2ZHVjNJT1p6cWgwRnJuaGQ4NGJXRnFWT1hEa0puQXpCZzcwWGF1bm85UFlxLUxvQ3BrZExNUVlTWkd6Z0kwdWFwc1lVdDFfbzhfTUVJQ2l6cXpjTVdCVjhfTGRVdDN5M2ROR1M4c0s5eWdIX3NibEplenpEV1JIeVpoa0hfTU1KUnZCZndyd3VhWDNKdFNrS1N1ejNSOU1SR0pRSi16RGJiWGJ1WVY1V3ZsVWVfYkxvT0ptNmpNamNNd0oyOE93dnV3MU5yaF9oRy14Zw?oc=5",
+      "source": "Waste and recycling",
+      "publisher": "Careers360",
+      "region": "india",
+      "sectors": [
+        "Education"
+      ]
+    },
+    {
+      "id": "59fcbabf3040",
+      "date": "2026-12-07",
+      "published": "2026-12-07T12:13:00+00:00",
+      "title": "Desi Startup Hydroxy Vishwa Pvt Ltd Unleashes World’s first Plastic Waste-to-Fuel Technology to combat contaminated plastic waste",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPc1pUWnE1MjJFcGpQU0RKU2JvM1haeDlTaHZqOVNUalE5a0NqYmZRUEw1dmVMMk9oa3R6VG4wTkZwUHRJREVGb3hqUGtxSXg5OFQ1bmlIeG84RE1yMlczQmpCN0FQZzd3Y0ZvMG51NlJhS2xxd2pLaW0tQU00MDg4X01yTXVmMFctRFh5TndLa3lMOXExSFJGQktvLWJjbHFrVEdLSDZOYzdmcUNSWW5UQzNoaklQMndVc0lVREtlOGc5Rl9rcW5HUE0xUE1RTUh6LVRPRUNhMFNQbDQyTEQ5SFlFeEY3Tm5yd2JIaHFvb3VFaWFNOVpQaXB3REY5eWo4cjA0X2pRT29PdU5HeTZGTjQ5UFlYbktJTnF3bnhTd9IBnwJBVV95cUxPc1pUWnE1MjJFcGpQU0RKU2JvM1haeDlTaHZqOVNUalE5a0NqYmZRUEw1dmVMMk9oa3R6VG4wTkZwUHRJREVGb3hqUGtxSXg5OFQ1bmlIeG84RE1yMlczQmpCN0FQZzd3Y0ZvMG51NlJhS2xxd2pLaW0tQU00MDg4X01yTXVmMFctRFh5TndLa3lMOXExSFJGQktvLWJjbHFrVEdLSDZOYzdmcUNSWW5UQzNoaklQMndVc0lVREtlOGc5Rl9rcW5HUE0xUE1RTUh6LVRPRUNhMFNQbDQyTEQ5SFlFeEY3Tm5yd2JIaHFvb3VFaWFNOVpQaXB3REY5eWo4cjA0X2pRT29PdU5HeTZGTjQ5UFlYbktJTnF3bnhTdw?oc=5",
+      "source": "Waste and recycling",
+      "publisher": "The Week",
+      "region": "india",
+      "sectors": [
+        "Sustainability"
+      ]
+    },
+    {
+      "id": "5698749c9741",
+      "date": "2026-12-07",
+      "published": "2026-12-07T12:10:27+00:00",
+      "title": "HealthKois Marks First Close Of $250 Mn Healthcare Fund At $80 Mn",
+      "url": "https://inc42.com/buzz/healthkois-marks-first-close-of-250-mn-healthcare-fund-at-80-mn/",
+      "source": "Inc42",
+      "publisher": "Inc42",
+      "region": "india",
+      "sectors": [
+        "Healthcare"
+      ]
+    },
+    {
+      "id": "3a4ad7c7abb0",
+      "date": "2026-12-07",
+      "published": "2026-12-07T12:00:00+00:00",
+      "title": "Syschem Approves Nine Sterile Pharma Products for Launch",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTkl1d1pqZHBFbXZyZU1MRlptMVZVN2lsOEhocHVjV19qbTZsRzNIY08wd21xaklCRWtFUDRWVUhwQXV1cGIxS0ZHTkVfTjRwdFpkR1djdHJLcXFPN056bDQxYkVlQmUtN0tneE9waUo4ZExOek9sTWpIVG9lOTdxcEEyczVONFVvaTVtYTVlY1NWZ19MYkE?oc=5",
+      "source": "E-pharmacy and diagnostics",
+      "publisher": "Voice of Healthcare",
+      "region": "india",
+      "sectors": [
+        "Healthcare"
+      ]
+    },
+    {
+      "id": "7297d95d4187",
+      "date": "2026-12-07",
+      "published": "2026-12-07T12:00:00+00:00",
+      "title": "Goa Board introduces school quality assessment framework; covers 320 parameters",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaXNWUVo2OU1yZlJxR08xSWZxNklETUNpRl8zRUJkeEM4WUZ1UkxYYzBMMHZQa3ZITTJmYThHYjJmcllTcUVkOC1PcWJXdEZvR1hGZEhMT052bHhNZEpuMVBOSDlFaVplMGtva1dZUF9WaXBSUHBmS29SM19DR01YdGRiaVd0OEhVZ1VCM3ZlVy1qSXhpRWl3elVhSk1ZSHhGZEZYRWZMUmN2N1ZCeXdoMjlLVVdhTy04LVRzZUt5Q0FFbk9reVVCUUZUT244WUF5bUdYYk9CRlVFOGxRb05hWUJJTld3TWd2RjdhaDBn?oc=5",
+      "source": "Edtech",
+      "publisher": "ET Education",
+      "region": "india",
+      "sectors": [
+        "Education"
+      ]
+    },
+    {
+      "id": "0f45dc26419b",
+      "date": "2026-12-07",
+      "published": "2026-12-07T11:38:21+00:00",
+      "title": "Fragmented farmland limits manufacturing expansion in India: Study",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMjJwZjd3a3U3QV9kSlloRVl3dGtUczdjZlowZ1Fnb2k4UzYtd05ERERibzBkV19DOTUtcFJJUjFsRExZcTRCMElDQ1hZRzRISktibDFodlp3dEFZRktGZkdBZmtwZXp2ZnpzWnB5eFhfN1NBdUdGNHkyNEdfd3dvQS1IM2JGcmp4VGg2MVBlMHpkelpkMXZBUEhRbmt2QzJYeF9BMHpnZHB2bmh3WlU1QjVlcTdScE5SemdPb0M2R2dzYTNBV3BURjhPSG5tSXYzWlFiSHhCUdIB3AFBVV95cUxQeldWNHFUZzFYUVRRZDJiNnhOdXpuRy1IRjFiUXFlU1NwODJLTmozb2ZTeXk3emZwY3pCd000Q08zdGRjaWxLN0p5UTBZZGlsYlNwOEtudVZiWi10ejRyWDBTSmJtNC1rRV9RaW5HRmFxM0otUkxEdTRzcUdhZUJVWkUtOXZMakhtRmJTQlhUN0U3NUpaRjZUMXVRSGotUnB4LTRKN2JjeEttS3RueFlRUUZ5aTZROHM3THBNWnVkTE9wV0cxTzN5RjRKRHUzN20zTFUtem5NZl9pTWlv?oc=5",
+      "source": "Agritech",
+      "publisher": "Business Standard",
+      "region": "india",
+      "sectors": [
+        "Manufacturing"
+      ]
+    },
+    {
+      "id": "33ce21fb38ea",
+      "date": "2026-12-07",
+      "published": "2026-12-07T11:33:16+00:00",
+      "title": "The D2C Ceiling: Why India's Most Ambitious Startups Eventually Need The FMCG Giants",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNm81VUtUSFZKQ3MzVktQOXdoQ0R4YWIwUXZJLV9IdGlvOTF1dmNvQTQ3SW1HR1ZPamZwaldXNWk2REhnUEVscFJrSVVnVlhGRmtrRHRETW11TzA0ZG9VSkJYSWlLdzBkZ09MQ2ZzXy1rUFBVcC1WNDZ6TVJEbnphVEk2a0pQZi1RakJ1WldHZEs1LVhWQ1pWZnY1MGM1SHlvZEpCbnRIUFJ6RVRPVjhFSnVxVnB3SzZ0THc?oc=5",
+      "source": "D2C brands",
+      "publisher": "Open Magazine",
+      "region": "india",
+      "sectors": [
+        "Consumer"
+      ]
+    },
+    {
+      "id": "d01a28460cd8",
+      "date": "2026-12-07",
+      "published": "2026-12-07T11:21:33+00:00",
+      "title": "Annual Education Summit: Where India's Education Decisions Actually Get Made",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQX2daWWotLXBqTkp0TlVnT0NITU80SEhrMlVSUUh5NmNMR0JSb0FPU21hYzNmMXlDNFNKQl9wMG5jU1F6TjRRRUEtdWVoOEd4cU14MHFWUVIyZU1oU29ZeGNFbFR0NE50Ql9ITFBrcmtPVm5uQTNsVEFxWE5haDVLTjRtdnUtcGx6OVoyRkk1eFh6am9IV0tOekdKUXVmTTVHRTZNcFMtMmtXdkxtcVQ1N2VQazN4d1dPbUt4S0hiQjFWTUNZSkVzSHFnN3lZRUZCR2fSAdcBQVVfeXFMTjNRamNLRGNQejF3VGpYdi1RZ1NNMjdldE9hRktuN3Jmd1ZndEJqZTZUNGcybURQWmNsWFRpbzJrU01wN1FldEhOZWZ4SHhZWDZramZtTEZyM3FBVjA2YTEzckdoV1BxUWR3STdDRndJeGZCMk80TktTOXp2NzRudl9ITWpDUTUxYnJHNTA0N0U4MWs3SWFwek1wUmtmTmcycmhXa1FBLTktaU9oVG5Cb2lFTFRJdDlyNXhpRTJWeVpQSDJkVE5tcG5rZGg5QW5TVG9vczd1UHc?oc=5",
+      "source": "Edtech",
+      "publisher": "ET Education",
+      "region": "india",
+      "sectors": [
+        "Education"
+      ]
+    },
+    {
+      "id": "a0da81d72705",
+      "date": "2026-12-07",
+      "published": "2026-12-07T10:30:37+00:00",
+      "title": "India tests 1,000-km-range AI-powered strike drone KAL, capable of GPS-free flight, in Pokhran",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZkN3bmY2blhPWFh6ZDVUYnlRU3gyUTJTWGJRclZfYzI0R2VWMFI2NkxpNDRfQ0FKS3pGWVFFdmpaR0xaQU9yendpaWl4ZzlhZmZtUjVRYXJZOUV6NW4yRlhxNGZBamh4aFUtVlRHYWFZd3BqcjBwTF9hZHFFZ0tTLUx0MGc3dWxockFNRk5FM1Rwb2RhT3pmb3pSNlJSVjNsTnFpLUU2bDdIUQ?oc=5",
+      "source": "Waste and recycling",
+      "publisher": "Startup Pedia",
+      "region": "india",
+      "sectors": [
+        "Manufacturing"
+      ]
+    },
+    {
+      "id": "23aca5b0f69c",
+      "date": "2026-12-07",
+      "published": "2026-12-07T10:29:00+00:00",
+      "title": "BITS Pilani alumni founded tech startup Hesper to enable global insurance companies for faster claim settl",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPd2xRWUc3eDkzcEZaaUQzaFVZVXVvTFVDVUdPSUZIMlJrc0JkZWFtdDRuZU0wbnhicUZWM2dyMFBBV2xGSWM0bmFjNTBMcnRGbXhYei1uUkt2VWc4SGp0Uy1vTnpybmtjOWVWMTNyNHFZMVpjR3FKNVlQZjk5ZzVKSTUtdTlXMEJvb3RXVGEzTGdOa2dtaTNtUE15Z19rT3RmcG9fRUJodVdBV1BxVHpjb2wzWkx4QjlRMnNxYTQ2bmd5akVwSmtHS0lkUl8zYnFxdUZ0bFlnUDBrSDBMOE50c1FsdVlrdEt1b0J6MGViX1V6dWxWZjEtR0JmSUlKZjB1OWE2OGZDNXpUc01oSnpmN2dJVFJIME9pNkHSAZoCQVVfeXFMT3dsUVlHN3g5M3BGWmlEM2hVWVV1b0xVQ1VHT0lGSDJSa3NCZGVhbXQ0bmVNMG54YnFGVjNncjBQQVdsRkljNG5hYzUwTHJ0Rm14WHotblJLdlVnOEhqdFMtb056cm5rYzllVjEzcjRxWTFaY0dxSjVZUGY5OWc1Skk1LXU5VzBCb290V1RhM0xnTmtnbWkzbVBNeWdfa090ZnBvX0VCaHVXQVdQcVR6Y29sM1pMeEI5UTJzcWE0Nm5neWpFcEprR0tJZFJfM2JxcXVGdGxZZ1Awa0gwTDhOdHNRbHVZa3RLdW9CejBlYl9VenVsVmYxLUdCZklJSmYwdTlhNjhmQzV6VHNNaEp6ZjdnSVRSSDBPaTZB?oc=5",
+      "source": "Seed rounds India",
+      "publisher": "The Economic Times",
+      "region": "india",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "id": "2d4c5480a674",
+      "date": "2026-12-07",
+      "published": "2026-12-07T10:09:55+00:00",
+      "title": "Indian Startups Must Capitalise on India's Advantage in Physical AI and Develop Indigenous Robotics Technologies, Says S. Krishnan at TiEcon Delhi-NCR 2026",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcHBVdk1xM2FCeUdMZ1hnV2hEaEhtQ2JOLVhQRHJBdnA3bWRTUThOZmdtanBQZV8yVi1nQzRMT2d0eU95d2RaUzYxRVNvaDVtMzRmSm1PcWJNWmYtcWxjSVdVMF8wNlVSd0J0bi1YOFp4VTZubUl1MlJ5SXpTMW1oRmotc1U2VHUtMWV5WmoxdEdQdnM3czBNZUpINTJqQjFIaUFjOVlTU24tNExua2E2UTJja3JvZmRFUHVqa3p2MWR2cUNPVUhHa3N5NGkyeDdPMUV2bGNSLW5HVTFUbzl3UXduNlprbUt0dmQxczlhLTllS2duRElnbnFYZTFiNHRWbHFFVmpGUHhmZUtib3l5YkpR?oc=5",
+      "source": "Pre-seed rounds India",
+      "publisher": "India Education Diary",
+      "region": "india",
+      "sectors": [
+        "Manufacturing"
+      ]
+    },
+    {
+      "id": "a4800f71800f",
+      "date": "2026-12-07",
+      "published": "2026-12-07T10:01:34+00:00",
+      "title": "Yubi Partners with Saudi Ministry of Investment to Scale AI-First Credit Infrastructure",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcXNjbkJuMGpBSWMyTjM3dVBzOGlzZmRJbXM2THhBMmUxcXIwb0VSZ3EyMlczQjJiNV9xT3AxOUpfbmt1ZWFHSWZVT1RhMjVDelFRWmhHVlB6ekRsd2JQWW4tRE9LZXN4SzlKS2tlazNkTlo5YW9NS1lMQ29zUUN4MkkxdDR4QnVYMzZMMFdIRHBsaldWRjNXUHJmTjBJWmJuYzJNZm1ySER2aU4zTU5GU1BkUQ?oc=5",
+      "source": "Financial inclusion",
+      "publisher": "FF News",
+      "region": "india",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
+      "id": "ee3f91aa8c19",
+      "date": "2026-12-07",
+      "published": "2026-12-07T09:43:56+00:00",
+      "title": "PathnSitu raises Rs 105 crore to expand its India-made cancer diagnostic solutions globally",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR2ZjOEs0WDRCVzRCQzUwLWFMRldLQzNfQVhlTG5DWVJ5cXFzVC1SSGJrWHQ5UWJGV0RtRlh5UWwxTDJ5eDhLNXBTbUc2UXNBZkg3WDVpa1pPVE1OZUpOcU13djRvdDA0dEV4RnFqbGFKejBQd2ZWRzh3UWw5Rmdjd1RLYjNyS005VlM1TDRQS2thWG82TzFmWWU3cEdNdkxSRU5CR0RIMEs3QlN5SGEwbDV1ZkRWRXZyT3NSWG5SaV9WUUpQaldDZlpqQl8xeTdrSXc3SdIB1AFBVV95cUxNR2ZjOEs0WDRCVzRCQzUwLWFMRldLQzNfQVhlTG5DWVJ5cXFzVC1SSGJrWHQ5UWJGV0RtRlh5UWwxTDJ5eDhLNXBTbUc2UXNBZkg3WDVpa1pPVE1OZUpOcU13djRvdDA0dEV4RnFqbGFKejBQd2ZWRzh3UWw5Rmdjd1RLYjNyS005VlM1TDRQS2thWG82TzFmWWU3cEdNdkxSRU5CR0RIMEs3QlN5SGEwbDV1ZkRWRXZyT3NSWG5SaV9WUUpQaldDZlpqQl8xeTdrSXc3SQ?oc=5",
+      "source": "E-pharmacy and diagnostics",
+      "publisher": "Indian Startup News",
+      "region": "india",
+      "sectors": [
+        "Healthcare"
+      ]
+    },
+    {
+      "id": "53852a0a1db1",
+      "date": "2026-12-07",
+      "published": "2026-12-07T09:29:05+00:00",
+      "title": "BAMUL launches South India’s first dairy-based CBG plant, targets daily fuel savings of over Rs 1 lakh",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeHZSV1pqUGlyRVNyOE5KV19RZGN5eHNPVUwzWWZxX21BTkY3WWEtMXRsWl9BYnRKX1pCOWphYjVOQWIxRktrOHJVaGJyYjlqc0x0NkNzM21rb2Q0ZENhR2d2X2JYQjlaS2E3NGQteFNnbkRLVThQZG1qTWFxLUxlRWlMMG9BUEdlVlpzbUVoVFVWMWR2X0gtVGQ4LXZ0N0Ffa2ZEeWlJQ2wwT3FtYmNPTHpYTXFNQmZERkRtenNoM0VXQUJraGJv?oc=5",
+      "source": "Dairy",
+      "publisher": "BioEnergy Times",
+      "region": "india",
+      "sectors": [
+        "Financial Services",
+        "Agriculture"
+      ]
+    },
+    {
+      "id": "c11194136b41",
+      "date": "2026-12-07",
+      "published": "2026-12-07T09:22:00+00:00",
+      "title": "Novo Holdings Invests $50 Mn in Connect & Heal to Expand Integrated Healthcare in India",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOczJqSDA3eHJjbGdvS2FOZWpCR1p0VVdvRWRzcU56ZklHT09TYkl4X3o0YkhIcUlTNjU0UkQtYTJIa05DNEV2RTBodHVUN0pBQ1RIQW1FLXVXRUF6U2c5TWpwdE9oLWRGZ3ROT1ltNlNXdmQybXBuQXdxdGNSOVFXeXlIVlNvbHJERjlrZlloZkdYLXZpRmp5bmtoVDJWYjl5dzFJcVZUWlFQR0wzQkFxUmNoMklQQ0lsX1E?oc=5",
+      "source": "E-pharmacy and diagnostics",
+      "publisher": "Digital Health News",
+      "region": "india",
+      "sectors": [
+        "Healthcare"
+      ]
+    },
+    {
+      "id": "d3308f9b85f6",
+      "date": "2026-12-07",
+      "published": "2026-12-07T08:59:56+00:00",
+      "title": "Lord’s Mark Industries Ventures Beyond Human Healthcare with Lord’s VetCare",
+      "url": "https://economictimes.indiatimes.com/industry/healthcare/biotech/healthcare/lords-mark-industries-ventures-beyond-human-healthcare-with-lords-vetcare/articleshow/136521292.cms",
+      "source": "ET Industry",
+      "publisher": "ET Industry",
+      "region": "india",
+      "sectors": [
+        "Healthcare"
+      ]
+    },
+    {
+      "id": "9bbbe04164a2",
+      "date": "2026-12-07",
+      "published": "2026-12-07T08:49:14+00:00",
+      "title": "India keeps dairy outside market-opening commitments in proposed Canada trade pact",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNY2s4M1JiNXZ1MUk0SkJJdGJuSzNhVHBIUXdlNmZRMm1taFg4c3ZEd0JVNFliNVN1QUpzN3ZULXIzTlhfTG1iLV9LWEQwOU1YYjBrcG5QcGtSYXNtTzNRMmtTcFp2Y3Foa204NE0zMDVDdURtaWhIN0tLa04zMGl1TE9UbjVNLTRmazg0by1MWGJsNzdLMDFUdkVCNTNWeFp0Q0ZaM2pLb3JzQ2RDWHBlTnJZc2ZqVThvRGdtVEprMVljZw?oc=5",
+      "source": "Dairy",
+      "publisher": "Dairynews.today",
+      "region": "india",
+      "sectors": [
+        "Agriculture"
+      ]
+    },
+    {
+      "id": "ed9667382941",
+      "date": "2026-12-07",
+      "published": "2026-12-07T08:49:11+00:00",
+      "title": "India Goat Milk Farm’s 150-goat operation generates ₹1.8m–₹2m annually from breeding",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORkdGdWZGR3NIM3RsLWh2ckRKSGZnLVp2cHVmWjB2UEVGTjZoOGNCLWw2TDVTeEd3UktIenVUQVljdzhlZ185TFdTUTZFdEV1Y0dmRmFKaldXX3V0bUgwTjlubWgtQkV6TUw3XzhCVnRJV2ZDZzNkREd0X1R6X2I3cGdxN25Xa2dHSkN5VkQtS3dhOUw0a1d6R3RfckZwRy1hVl9ON2ZzZkdZbHNtU25pcmQxNWJtMFVZTFJkRm1CanJndw?oc=5",
+      "source": "Dairy",
+      "publisher": "Dairy News Today",
+      "region": "india",
+      "sectors": [
+        "Agriculture"
+      ]
+    },
+    {
+      "id": "613fcfd57e33",
+      "date": "2026-12-07",
+      "published": "2026-12-07T08:41:08+00:00",
+      "title": "Startup news and updates: daily roundup (December 7, 2026)",
+      "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-7-2026",
+      "source": "YourStory",
+      "publisher": "YourStory",
+      "region": "india",
+      "sectors": [
+        "Manufacturing"
+      ]
+    },
+    {
+      "id": "873455eba629",
+      "date": "2026-12-07",
+      "published": "2026-12-07T08:32:14+00:00",
+      "title": "RBI unlikely to hike rates in February, may maintain prolonged pause: HSBC Chief India Economist Pranjul Bhandari",
+      "url": "https://economictimes.indiatimes.com/news/economy/indicators/rbi-unlikely-to-hike-rates-in-february-may-maintain-prolonged-pause-hsbc-chief-india-economist-pranjul-bhandari/articleshow/136520072.cms",
+      "source": "ET Economy",
+      "publisher": "ET Economy",
+      "region": "india",
+      "sectors": [
+        "Consumer"
+      ]
+    },
+    {
+      "id": "04a556af2df1",
+      "date": "2026-12-07",
+      "published": "2026-12-07T08:19:03+00:00",
+      "title": "Algorithmic Biologics receives $499k in funding to advance TB drug-resistance diagnostics",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQczFhZEJWal90TnBzbkNoX3g0ZWx5d25hZGtCRGtILUNBUDRMRmZsLTRTMTEtUTY3dmUwYlVOZ0stS2xUdGwzc1dEeFpQd2VkY3oyZmxUU1UzTGNKR0libExzMGNIY0pZQlh3T0NhWWVyUlhnU2diZUdtRlRWd2xJb0V1MWtZTGlMRFVSWkM3eGF4LUR2Ymg2NDVXWGxBS0JjM056RlJsdVJXbmNkdzRfWmgyWXBBcWV5UGxSQ2g0Tk5FM19mMndXLVk3Ny1SQVNOQXdQaV9JZw?oc=5",
+      "source": "E-pharmacy and diagnostics",
+      "publisher": "BioSpectrum India",
+      "region": "india",
+      "sectors": [
+        "Healthcare"
+      ]
+    },
+    {
+      "id": "f021a744458b",
+      "date": "2026-12-07",
+      "published": "2026-12-07T08:12:30+00:00",
+      "title": "Cabinet approves Rs 33,660 crore BHAVYA scheme to develop 100 industrial parks",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLVdUWWFvNlg0YUpleG5jNmMxYUw2VW00M1BEaXZtRjJtdzJ6WEhTOG1DcmkxeE1kS3JzRWp1amh4SnhPcC02UEVoVTJCTWlvMF9TbmdrSUFqSGdFajFPSjZ6OTZBTml2ZnB2Z3E1MnpQcnN4bHc2alVMUGNmVUczTk9fOVZKX1RDMnJNQTBLcGgyMG9qdkdqR2dzb3Jodzd5a3drWVZn?oc=5",
+      "source": "Manufacturing",
+      "publisher": "DD News",
+      "region": "india",
+      "sectors": [
+        "Manufacturing"
+      ]
+    },
+    {
+      "id": "d992f37c0ebb",
+      "date": "2026-12-07",
+      "published": "2026-12-07T08:07:55+00:00",
+      "title": "HealthQuad invests ₹105 crore in cancer diagnostic firm PathnSitu Biotech",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcENDRGpWbkFmZUg3M1Ewb1Z0Q0ZGZFMtSVhueW9nY2JCanVXQnF5Y2NvdmpEUUx2Tm5rX2dCTDJnMzR1WTg0UmZuY2p2b1hsWG1yMS1fOTVMMjNlMG42Vmk2WGtOS00xS0NLZENfM0tZeTdwR0V6UVNveHJ6ZzdKOXN6N3VMVWx5VUI3eGxnNU9oVU5LcWNpalNnc0RlS1l4d0JVaC1RdENYOWo4d3hVQ3c4OThvWG14aGVlVnVCUWYwTVNSSnZmTmNUVko4UTI0OUVJTzZaejdVLTZEQjkwdG9KX05xZ9IB5gFBVV95cUxOcENDRGpWbkFmZUg3M1Ewb1Z0Q0ZGZFMtSVhueW9nY2JCanVXQnF5Y2NvdmpEUUx2Tm5rX2dCTDJnMzR1WTg0UmZuY2p2b1hsWG1yMS1fOTVMMjNlMG42Vmk2WGtOS00xS0NLZENfM0tZeTdwR0V6UVNveHJ6ZzdKOXN6N3VMVWx5VUI3eGxnNU9oVU5LcWNpalNnc0RlS1l4d0JVaC1RdENYOWo4d3hVQ3c4OThvWG14aGVlVnVCUWYwTVNSSnZmTmNUVko4UTI0OUVJTzZaejdVLTZEQjkwdG9KX05xZw?oc=5",
+      "source": "E-pharmacy and diagnostics",
+      "publisher": "ET HealthWorld",
+      "region": "india",
+      "sectors": [
+        "Healthcare"
+      ]
+    },
+    {
+      "id": "fad7f1b766ad",
+      "date": "2026-12-07",
+      "published": "2026-12-07T08:07:05+00:00",
+      "title": "Will captive GCCs become the next big customers for India’s AI startups?",
+      "url": "https://yourstory.com/2026/12/will-captive-gccs-become-the-next-big-customers-for-indias-ai-startups",
+      "source": "YourStory",
+      "publisher": "YourStory",
+      "region": "india",
+      "sectors": [
+        "Sustainability"
+      ]
+    },
+    {
+      "id": "3c082a943ea0",
+      "date": "2026-12-07",
+      "published": "2026-12-07T08:02:01+00:00",
+      "title": "Welspun to expand Anjar towel manufacturing capacity, targets world’s largest terry towel hub",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQWklSbjU3djVfVVdoYi1WU3FsRGk3YmxfeGZ0ZHBpa3VkOGRxa09jSW50VEZGZHBhRHB4YmtkRjhjTG5VeWs4anZaU2NQc1FqY0MzVXpFVllrMzhtaVFEZExoOGVPenZacDExcnIwNUx0eDlYSW1rQ2VPRXJQXzMzX0RUd0JYQk9KY3RyTkRVVkwtakc4UEVDdVhOVlFJaFgtYmcyU2VWQjVGaks5QWNjQWpRd2dtMExCRTFTdDVaRjhNN3ZqVFRKaGFZaDVzNnlYYm9ETDZKUkNpc0stNm4xd0R4a1hBakhITEtBbkFyTkpfeXMxUTlpOXAtVUhBYnZ4b2l2TkZPZGdiZnBqdVdiclBSY0s2MC1raVlnblk3aVJWell2MXpaT2MzXzZJcThDT1pVN0dwNG43QlpGWHQ5X1RR0gGKAkFVX3lxTFB1dnJ5a1FqNTFuZ0kycVA0UE0tZ1JYcE1mTDZHSkxKNkpFZDRnb3dTdnh1NDRsOENtTTU1ZWZHTnF1MXZMLUg4a3NhOV9JNXJSQnhWT0xIQ1lLTDFRdUNTV0s5SmJpTnlCVVNaanpWZV9RTTY0RXI4Uzh4QUhfaEduRkZ1QzVpY043dVVMUjk0X3dFbVpfbl9WNklqQjVGSlN5b291YlY5SmhNdGV5SVFRZVhNdDJlRndUaHNFYnFybTFXbkdhLXBnVVlJNUlraU53YWd2dzVta3RCdFlYaHowUnNqOHBXYlhtVlFpQ2VvRGVFdGpObVlpZWdKS1pzQ2wwNnVnYld1Yjhn?oc=5",
+      "source": "D2C brands",
+      "publisher": "ET Retail",
+      "region": "india",
+      "sectors": [
+        "Manufacturing"
+      ]
+    },
+    {
+      "id": "577714f0d0af",
+      "date": "2026-12-07",
+      "published": "2026-12-07T07:30:00+00:00",
+      "title": "The business of responsible tourism: Turning sustainability into an economic opportunity",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQT2l2d2FYNkFQY1Nlcl9RQlZFaEVSZXR6VTVCNDJzaWF2N3U2YnVxMENSSW16cldhNUZqTmNMRjZoWkdxVExZeHB6MFdfZFI2MkF0ZThHUjQxcmZGTnNwVkpna3paZXpRYVJRR0RDZ2J4dUZuQmdtY25IZzJ0Y0ZkUDVLMWFVa19Ycld4SHdxWDZVbC1vaEtDcXJ0Vy13cHFwU3dncG9fRHRKellNNTh5YjlXWTJ1MjZacDlyT09JbktrUEdoUzZ2a1lvTTh0TW4ya1pIUUNKcF9ES0lfLThjVllvZ1N5ejFuX25qTVZwRnZkVExFdG9RMHk5TDdQaUnSAf8BQVVfeXFMUE9pdndhWDZBUGNTZXJfUUJWRWhFUmV0elU1QjQyc2lhdjd1NmJ1cTBDUkltenJXYTVGak5jTEY2aFpHcVRMWXhwejBXX2RSNjJBdGU4R1I0MXJmRk5zcFZKZ2t6WmV6UWFSUUdEQ2dieHVGbkJnbWNuSGcydGNGZFA1SzFhVWtfWHJXeEh3cVg2VWwtb2hLQ3FydFctd3BxcFN3Z3BvX0R0SnpZTTU4eWI5V1kydTI2WnA5ck9PSW5La1BHaFM2dmtZb004dE1uMmtaSFFDSnBfREtJXy04Y1ZZb2dTeXoxbl9uak1WcEZ2ZFRMRXRvUTB5OUw3UGlJ?oc=5",
+      "source": "Circular economy",
+      "publisher": "ETHospitalityWorld",
+      "region": "india",
+      "sectors": [
+        "Sustainability"
+      ]
+    },
+    {
+      "id": "c17c9459e662",
+      "date": "2026-12-07",
+      "published": "2026-12-07T07:18:49+00:00",
+      "title": "Madhuri Dixit's son Ryan Nene's AI startup Interlatent gets backing from Y Combinator. Who is he?",
+      "url": "https://www.livemint.com/companies/madhuri-dixits-son-ryan-nenes-ai-startup-interlatent-gets-backing-from-y-combinator-who-is-he-11796627049047.html",
+      "source": "Mint Companies",
+      "publisher": "Mint Companies",
+      "region": "india",
+      "sectors": [
+        "Education"
+      ]
+    },
+    {
+      "id": "bd379d1a47e0",
+      "date": "2026-12-07",
+      "published": "2026-12-07T07:02:15+00:00",
+      "title": "Lord’s Mark Industries Enters Veterinary Healthcare with Lord’s VetCare, Outlines Nationwide Expansion...",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQkxRX0VXOTV6X3RCN1FXc3RvODJLcTBmTmtyYlJteVRWRC12bkk5dTFCdENiM3pzUWxVc1cwREU1aTcwbHRULVhBTzRBQ2cyZ3pNcERLd25Tb1pKOGZSSWhwTHN5QnhNcGN4LVRKOU8yRG9GU18tUm00eHNtSXRyYXZ1RzMwT3puYmVkUW5Famk4MjJza2FOV1Y0eG54cG9ldUNoUHk1TXhMZzhzRE15Nk1JckdGVlFQM3ZiZjlLVmt0MHJCRnVFTlRXVElhZDV0R2laUGs2bGI3WnhIZ2JDQ3hfd0J1QWo2RmNyV1lrMnR1X25nSVJiV1p30gH_AUFVX3lxTFAtNkU0c3RVWTJzSmtuMWRIbjljSm8xU3VxdmFiTHRHTjNjakEzSG5wYnB4YmZVWVh4ZW9QM0lVRE1USWNKeWJnUlZTdUtzVEE4OEs3bjBlWTFMVUNBem96czRCbVh4cHFENkQzZ2tNOFVNdGFGM2d2MmFLYk9Fc0hSM3M3UGJoMHN4bUtRak5jZUZNcW5kNlpvZGc3MUxmc2FLczZkT0E1akhNdnRBWGNsMlJDVTRvN2RtVXY4ZldWTmo1NUFXNVAxbUtKNjhwQWMxUnJLMkdkMXY1V1RDUTNGSENTT2o0b3BRSG94Q24xT2pvOXNwOU9ScWo5ZnhLdw?oc=5",
+      "source": "E-pharmacy and diagnostics",
+      "publisher": "Moneycontrol.com",
+      "region": "india",
+      "sectors": [
+        "Healthcare"
+      ]
+    },
+    {
+      "id": "07cf3da91780",
+      "date": "2026-12-07",
+      "published": "2026-12-07T06:44:15+00:00",
+      "title": "From Forest Waste To Climate Wealth, India’s First Indigenous Biochar Plant To Manage 13.5 Million Tonnes Of",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQ1lFN0l0VklXVHI0LXdBU0VYTWtQdHluU3BPRFRVcXl0OHUzeGNPMXgtVWJvNVJsTlg0bExqOE5USzVSQWxYNHRrLUFDNVBUbThCVnFPMDN3M3VRekFLTXJzcXR4YzBjTjd3M09sSGtUclk2c1FKTG15Wk1wLXJrd2pUUDd5X0h0dEZQWjdfRVJ5amdYTDdzQWExT0VyeTlFVVVaOXdsOS1rYW5sNzdGaXNscDFLbGZEU0RseWg5MWNEU21vQ0pfZk9oRXBIaGNZQkVkSGdfTklmcVJad0UwYmJKQmVHYzNqVWfSAeoBQVVfeXFMUENZRTdJdFZJV1RyNC13QVNFWE1rUHR5blNwT0RUVXF5dDh1M3hjTzF4LVVibzVSbE5YNGxMajhOVEs1UkFsWDR0ay1BQzVQVG04QlZxTzAzdzN1UXpBS01yc3F0eGMwY043dzNPbEhrVHJZNnNRSkxteVpNcC1ya3dqVFA3eV9IdHRGUFo3X0VSeWpnWEw3c0FhMU9Fcnk5RVVVWjl3bDkta2FubDc3RmlzbHAxS2xmRFNEbHloOTFjRFNtb0NKX2ZPaEVwSGhjWUJFZEhnX05JZnFSWndFMGJiSkJlR2MzalVn?oc=5",
+      "source": "Circular economy",
+      "publisher": "Free Press Journal",
+      "region": "india",
+      "sectors": [
+        "Sustainability"
+      ]
+    },
+    {
+      "id": "c6788186f9e6",
+      "date": "2026-12-07",
+      "published": "2026-12-07T06:32:00+00:00",
+      "title": "Hospital Groups as Investors and Acquirers: How Apollo, Fortis and Others are Shaping Healthtech Startups",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRkpGWXNCZWVBdFZhendiek9qS1RCMndlWm44azNFWkNZRi1PWnlBOUo3aWo5SW1mZjVBRWJnZGpaVkoxUjBRTUFqeENtbFdqWGFvUG93Zl9jVXdPTFgtbUVrUjVUUW85bHRaN1FBN2tYUU9PZV91TXZUVWNsdFpyb09GdGdaT1BEZkJJdjVWWFJGMGhnZU53NFYwYlJQeE9DUDZOSmNuVmw3d1VVS3ZCRVdKRHVOMi04X3VfdzN1VjJ4R1E5b0tlZUxnQVBRd1hNS1RB?oc=5",
+      "source": "E-pharmacy and diagnostics",
+      "publisher": "Digital Health News",
+      "region": "india",
+      "sectors": [
+        "Healthcare"
+      ]
+    },
+    {
+      "id": "07de7f81f347",
+      "date": "2026-12-07",
+      "published": "2026-12-07T06:23:10+00:00",
+      "title": "Keralam to link school, higher education through KSHEC-KITE partnership",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRHoxa3U5bkxMal9CUHVPajJTc004QUgtYWR4RDRRbl9vV01NZjJqeWVabUlaTlYtWTgtQ18yVGJndXZaSUloRkd5Wi1TMUhpZGdzUHZGUTR6OW1VeF85VXFfeTVMTFl6Y3pWUnhxdG9nQ256TWxuRTFKdXFldkxwTDRyUGZYa0hoOHZvYW5jUkVCX0JiUEdSUFQ5N2lWWXZuUUdPaHpkUHBuVzY0QzhNaXhnQUtMZUNJOW1OazcxbWU3RnhURmhSbElsNGhvaG1Va1FPakdXcGs4VHM4R1htcU1vd19jYWp20gHoAUFVX3lxTE1EejFrdTluTExqX0JQdU9qMlNzTThBSC1hZHhENFFuX29XTU1mMmp5ZVptSVpOVi1ZOC1DXzJUYmd1dlpJSWhGR3laLVMxSGlkZ3NQdkZRNHo5bVV4XzlVcV95NUxMWXpjelZSeHF0b2dDbnpNbG5FMUp1cWV2THBMNHJQZlhrSGg4dm9hbmNSRUJfQmJQR1JQVDk3aVZZdm5RR09oemRQcG5XNjRDOE1peGdBS0xlQ0k5bU5rNzFtZTdGeFRGaFJsSWw0aG9obVVrUU9qR1dwazhUczhHWG1xTW93X2NhanY?oc=5",
+      "source": "Edtech",
+      "publisher": "ET Education",
+      "region": "india",
+      "sectors": [
+        "Education"
+      ]
+    },
+    {
+      "id": "6b0ea950c615",
+      "date": "2026-12-07",
+      "published": "2026-12-07T05:50:13+00:00",
+      "title": "The Cinnamon Kitchen Appoints Rhea Sharma as Head of Copy to Strengthen Brand and Creative Leadership",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeWx2ck9uN2FJeTNTWl9VLWZnXzZRWjVQR0ZSSVZ1cGVYVGRQRUlRa0t5dzc5MzQtcHdSRmU3cHNoVWN1aFBKb3E3SEJCSVBpLXU4UFlwYUoyREl3cHAzdkF6WGxKQ3Vnc1h5VUpmM3JYcS1YeVJsTDFEUllKQXBrZTVlTklMQ2EzYUVMelZuVFctYVdFWnd1YXowaGxaWExIb0thSmdrcnVUWllMOEVpSVE5cmMtUFh3WEZIWWpn?oc=5",
+      "source": "D2C brands",
+      "publisher": "https://hrtoday.in/",
+      "region": "india",
+      "sectors": [
+        "Consumer"
+      ]
+    },
+    {
+      "id": "82cefbd8a9b6",
+      "date": "2026-12-07",
+      "published": "2026-12-07T05:45:43+00:00",
+      "title": "APL Apollo bets on Tata Steel partnership to expand European presence, take on larger rivals",
+      "url": "https://www.livemint.com/industry/manufacturing/apl-apollo-tata-steel-partnership-global-expansion-europe-11796617408678.html",
+      "source": "Mint Industry",
+      "publisher": "Mint Industry",
+      "region": "india",
+      "sectors": [
+        "Manufacturing"
+      ]
+    },
+    {
+      "id": "ea3b10480e6b",
+      "date": "2026-12-07",
+      "published": "2026-12-07T05:23:36+00:00",
+      "title": "13 Years After Its Founding, Cancer Diagnostics Firm PathnSitu Raises Rs 105 Crore in First Institutional Round",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa3BES2NKRF81TlJrNkZJR3oxVWJIMW1CVDY1T1NaVGlPdnUxcldkYmwxXzkwSVFDeUpuSzNRT0xkNzN2eG5SOTRzS3ZIdTN4OUM2Q0VFa1A4R0dWN25pdDhGWVNhcl82MldGYVMtQVFpd0NDSXlqOFBnS3EwMUNiLVR0S1czOUhLTmxLMDluSUYwUQ?oc=5",
+      "source": "E-pharmacy and diagnostics",
+      "publisher": "https://ascendants.in/",
+      "region": "india",
+      "sectors": [
+        "Healthcare"
+      ]
+    },
+    {
+      "id": "1a98a45ebdb0",
+      "date": "2026-12-07",
+      "published": "2026-12-07T03:52:55+00:00",
+      "title": "Bootstrapped Breethr targets 20,000 all-in-one AC sales by summer 2027 after $1.6 Mn in preorders",
+      "url": "https://entrackr.com/interview/bootstrapped-breethr-targets-20000-all-in-one-ac-sales-by-summer-2027-after-16-mn-in-preorders-12872478",
+      "source": "Entrackr",
+      "publisher": "Entrackr",
+      "region": "india",
+      "sectors": [
+        "Consumer"
+      ]
+    },
+    {
+      "id": "197d71543b0d",
+      "date": "2026-12-07",
+      "published": "2026-12-07T03:35:11+00:00",
+      "title": "IIT Bombay startup uses physics to predict when semiconductor chips may fail",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNem94US05SWNMWVFsOFRwMzU5RlE0Q1c2RXZDTFpYcUJqVTBkUFdJQjlVY2V6WGo1eXVVTmRIUUxzenRTcXhLMkV1MmZLNmljN2tsNUR0MzF5UjJ4Ymg3TXozNHpmdENVTWJzWlNJZWhwMWs1QlE2Rmc4ODRrVUZ5SUxGT1BFZzdJRGtKWTF1TkRlSU9SY2VNNXZOaGpHbGFUb001QnkxTGVocm5tdXp3Zm5vdTFIVm9XVjFOU2JwdTN1Wm53b0NqM0ViUWVlalFvTHUyWGh4WUpadGduTGZUVXpEVHA0cVhUVTRnUVVEcmFRSk3SAfMBQVVfeXFMTXpveFEtOUljTFlRbDhUcDM1OUZRNENXNkV2Q0xaWHFCalUwZFBXSUI5VWNlelhqNXl1VU5kSFFMc3p0U3F4SzJFdTJmSzZpYzdrbDVEdDMxeVIyeGJoN016MzR6ZnRDVU1ic1pTSWVocDFrNUJRNkZnODg0a1VGeUlMRk9QRWc3SURrSlkxdU5EZUlPUmNlTTV2TmhqR2xhVG9NNUJ5MUxlaHJubXV6d2Zub3UxSFZvV1YxTlNicHUzdVpud29DajNFYlFlZWpRb0x1MlhoeFlKWnRnbkxmVFV6RFRwNHFYVFU0Z1FVRHJhUUpN?oc=5",
+      "source": "Seed rounds India",
+      "publisher": "India Today",
+      "region": "india",
+      "sectors": [
+        "Manufacturing"
+      ]
+    },
+    {
+      "id": "9bf04293d168",
+      "date": "2026-12-07",
+      "published": "2026-12-07T03:33:34+00:00",
+      "title": "From Blackrock to farm robots: how this founder makes his “one shot every year” count",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0E5Z0xiMVhLTFhrUS0xQ1A3TU9FdlgtSlNpRzc3ZHNjcEwxVTJBS1JtSGlqS3pNVkd2Y090VURjWVNpbURRbmkzaWJZSEpuTGlfMC1kVzlESGtCUERIeW1HUEp3WElVS0hOakd2SXZCUm1RVUM3MWxralhhY29aWFlSNlpRdlpLUDhFa0tzQW80U1BhZ2tjc05qTDNRWEh2TVNLVmpvLTFSM21IZnc?oc=5",
+      "source": "Agritech",
+      "publisher": "The Ken",
+      "region": "india",
+      "sectors": [
+        "Agriculture"
+      ]
+    },
+    {
+      "id": "4df369e18ea0",
+      "date": "2026-12-07",
+      "published": "2026-12-07T02:44:43+00:00",
+      "title": "FinMin’s Banking panel for Viksit Bharat gets pitches on NBFC deposits, MFI savings, liquidity backstop; n..",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNQzNsNVEybTdYb082THo5enlEbHBpS3BaSjRMYUJTSW9nT2ZKOFVPcnFYNldyazNqaDVGbXZ4dzZRWnBFTG9uam9kZ2RtX0I0ZW5zRlpaSGtQZTlvcDdlckNpb2RIU0ZidGtqUUhuYzk0d3B2a1dCU3Nna0QzcllWaFRMS1lBdlJaRVV1c1Jnd0pjM2lNWG0zeFJnQ2lGeHVyek5RanNWcmNkdDFkRW5JWkNRSjlCcExIMkRoR3lEbjhQdVVpWlVmaW9xZEpiaGNZeGw5cXJLdFMweS00anZTYUZmVVQyOVBCS25tQVhnRmprZ0xKcGhUWld1TzM1VEoyNEhxVDZJWVNwS3VyUGJUNzhOS2hwU3hWY0pValZVVlXSAaACQVVfeXFMTUMzbDVRMm03WG9PNkx6OXp5RGxwaUtwWko0TGFCU0lvZ09mSjhVT3JxWDZXcmszamg1Rm12eHc2UVpwRUxvbmpvZGdkbV9CNGVuc0ZaWkhrUGU5b3A3ZXJDaW9kSFNGYnRralFIbmM5NHdwdmtXQlNzZ2tEM3JZVmhUTEtZQXZSWkVVdXNSZ3dKYzNpTVhtM3hSZ0NpRnh1cnpOUWpzVnJjZHQxZEVuSVpDUUo5QnBMSDJEaEd5RG44UHVVaVpVZmlvcWRKYmhjWXhsOXFyS3RTMHktNGp2U2FGZlVUMjlQQktubUFYZ0Zqa2dMSnBoVFpXdU8zNVRKMjRIcVQ2SVlTcEt1clBiVDc4TktocFN4VmNKVWpWVVZV?oc=5",
+      "source": "MSME credit",
+      "publisher": "bfsi.economictimes.indiatimes.com",
+      "region": "india",
+      "sectors": [
+        "Financial Services"
+      ]
+    },
+    {
       "id": "4098def18433",
       "date": "2026-12-07",
       "published": "2026-12-07T02:15:10+00:00",
@@ -64,6 +937,19 @@
       "region": "india",
       "sectors": [
         "Consumer"
+      ]
+    },
+    {
+      "id": "bb51e4184c77",
+      "date": "2026-12-07",
+      "published": "2026-12-07T00:30:00+00:00",
+      "title": "India's next education revolution must begin inside its classrooms: Inderjit Dehal",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTTA2QllRbmtwY0o5UW1JMVMzMEIwRlU3c2VLZ045U1JJNUhta3RxUllFSWdsNFMySWR3aHNEcElpSzJIejljVjE5M2pZcG01Y1dHRlFJVl9uV01fc0gyNGZCM2poUTctQnNjbE5lX1IxNjFZVFNfNlFfQkREV0YtYXEtWVg5aWtBUkhnblZQQ3MtX3pObUc0WjI3eXpZOWtDMjRfcDZ0TWdaZFY1SVk0bTMxTnBaUXBzVUEwZW0zVWlOdUJHQmpXX0FhZTFHUlk0cl9XNGJIMy0zdzl6TlhaUktaYWpvV1Z0Y2l5MDBXSHlnYmliQmfSAfYBQVVfeXFMT00wNkJZUW5rcGNKOVFtSTFTMzBCMEZVN3NlS2dOOVNSSTVIbWt0cVJZRUlnbDRTMklkd2hzRHBJaUsySHo5Y1YxOTNqWXBtNWNXR0ZRSVZfbldNX3NIMjRmQjNqaFE3LUJzY2xOZV9SMTYxWVRTXzZRX0JERFdGLWFxLVlYOWlrQVJIZ25WUENzLV96Tm1HNFoyN3l6WTlrQzI0X3A2dE1nWmRWNUlZNG0zMU5wWlFwc1VBMGVtM1VpTnVCR0JqV19BYWUxR1JZNHJfVzRiSDMtM3c5ek5YWlJLWmFqb1dWdGNpeTAwV0h5Z2JpYkJn?oc=5",
+      "source": "Edtech",
+      "publisher": "ET Education",
+      "region": "india",
+      "sectors": [
+        "Education"
       ]
     },
     {
@@ -183,6 +1069,19 @@
       "region": "india",
       "sectors": [
         "Agriculture"
+      ]
+    },
+    {
+      "id": "d787a8c7aeb3",
+      "date": "2026-12-06",
+      "published": "2026-12-06T16:56:08+00:00",
+      "title": "DNA Ladders Market To 2035: Genomic Research and Diagnostics Fuel Forward Growth - News and Statistics",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV0M4VU83UWpiY0hUcXR0Sm5EN0ZNQ0JmMENhOWYxNDg0MXA3dXBYbDFqdkY2b0Fybnd4STdNYzVQSzYtZy1yNVN3dkt3cnZuV0ZWWTh1Ujd5XzhTNkd4Y3VTeXh5RFZlYlUyY3N0MUtyNXh6QkJkcTJObTlmNmhZLUctZHRsclNUdDhCRHBqSjY2T2M1Z1ZpeGlwZGd2bW5nV1NnR1dTamVSeEdwOE13N2ZKM3EybUpPNWFxSGZoMFJXQQ?oc=5",
+      "source": "E-pharmacy and diagnostics",
+      "publisher": "IndexBox",
+      "region": "india",
+      "sectors": [
+        "Healthcare"
       ]
     },
     {
@@ -11456,45 +12355,6 @@
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa3JnSEs2OWE1UWZLZllrbnBwRzYzdUZlU1dWSGFLRkM2cDlLUm9RdmxaSDYwNEhoNDl6WmhFTFV0clBCaUN5Z25fV0x4d09LUlhxWFlnZEJZOVB5TEpWYU14NlJWMlprdlVxSlczUmpTak5RZVktRFBSSTlicGtFR2ZUNVZUc3AwWDkxRE1HdS1tWUhQZzNpZFd3WVROVFo4T0gwZlpDVVpLV2QwdG1kRThkbUNOVXdlcWhBN3hzYWptbDdOWHc?oc=5",
       "source": "Dairy",
       "publisher": "Dairynews.today",
-      "region": "india",
-      "sectors": [
-        "Agriculture"
-      ]
-    },
-    {
-      "id": "89e4ada9934d",
-      "date": "2026-11-24",
-      "published": "2026-11-24T18:00:57+00:00",
-      "title": "NDDB & its subsidiary NDDB Dairy Services receives global recognition at IDF Innovation Awards 2026",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOR3JTOWxUTWJ4SWZ5d3NEeTdnb3ZaMVVocFpEN0hpVzZiVHpXbEFwVTRuQVlIUU1lUmgtZlA0amt4NXlOZFFjMllqVTB0RHdpSWJuLTRpNXQzVmxZRnQwZnktMFJWRThacEowMWxXWjdyU3FFVlY3cXE3OEU2OHExRkY2V2YwbzRHZTBpUllNYXFXRVJUeFBsYVlmMkd5R2RmZEJCdmNULUkwalhFeWQwZ3NwU2llVnJXOGpqdWhTbmhSUHVpYVowcWxDMkphOHRnemwwcVpVdTZGcjhSVnlV?oc=5",
-      "source": "Dairy",
-      "publisher": "AgroSpectrum India",
-      "region": "india",
-      "sectors": [
-        "Agriculture"
-      ]
-    },
-    {
-      "id": "91f9ec423ae1",
-      "date": "2026-11-24",
-      "published": "2026-11-24T14:37:28+00:00",
-      "title": "NINE INDIAN START-UPS CUT EMISSIONS THROUGH CLIMATE-TECH PROJECTS",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLWo1R0hjR0dsWVo2eE53QnRsSWV2TURtQTI4MjBhNzhVQlJNNnFweTFrdmNKRDNyaUNxa3Q4alJHQlRzMFhSbmw1ZE4xcnhwUDAtZF9OZ1dXSlV1cjg2RzM3b0pyMHE2ZHNna1RzQlJ3SDlQZV9wZG5zY19FWXpOU3ExMjVtcDNyTUFhSUVhZFhOVVZBWnJ1QzI4alJhVjJrb1B1bE5kcWJoY0F1N0pHd1JPbGJlWGxrXzJ0MTFiVFIzb0NIckE?oc=5",
-      "source": "Waste and recycling",
-      "publisher": "Magzter",
-      "region": "india",
-      "sectors": [
-        "Sustainability"
-      ]
-    },
-    {
-      "id": "0d26d75a0a96",
-      "date": "2026-11-24",
-      "published": "2026-11-24T11:34:51+00:00",
-      "title": "India: Jeevika livelihood initiatives involve approximately 198,000 families in dairy farming",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMTAxMC1fblJXMTZkWkdqREJLbWVFQU0yZ3J6WDdFV3lpWHJtNmNyOFdaSGJiOG9BMUFvRjZ0Tnh2WDZFRldrYmRGMFFHX2o5REdMNVVlclMydmp5MmhCV2w0TG90RlIzMC16dnFOclNZcWQ3bUJuTTR5QjBqaUpCNVVCbjE0V2FBR1U1VXI3RHBXNzJOT1o0U08tRWo4X1lVMU9EcjZSeFlxeU9MeWQxdDRDU1d2MXlXOV9yc2V2Tk9xSmtuUmEwT2s4NFFxSFJiQ2diRE4xbE0?oc=5",
-      "source": "Dairy",
-      "publisher": "Dairy News Today",
       "region": "india",
       "sectors": [
         "Agriculture"

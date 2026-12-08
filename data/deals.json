@@ -2,6 +2,341 @@
   "schema": 1,
   "deals": [
     {
+      "id": "arkle-energy-2026-12-08",
+      "date": "2026-12-08",
+      "startup": "ARKLE Energy",
+      "website": "",
+      "sector": "Deeptech",
+      "industry": "Battery production technology",
+      "stage": "Seed",
+      "amount": "₹20 Cr",
+      "amount_inr_cr": 20.0,
+      "investors": [
+        "Gruhas",
+        "pi Ventures"
+      ],
+      "lead_investor": "Gruhas",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Inc42",
+      "source_url": "https://inc42.com/buzz/arkle-energy-nets-%e2%82%b920-cr-to-expand-battery-production/",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/arkle-energy-nets-%e2%82%b920-cr-to-expand-battery-production/"
+        },
+        {
+          "name": "ET Entrepreneur",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxONHRvdTdKNEltOUpwakNKQ1hZMUtkODZqaF8tTUMyLW5XeXlaaHdoWWpmaFVUcG5SUk9EVk5aRTBVczhMSEpnXzNsazY3N1Nmd3VPNW9qS3BtZi1BeXczVGRxbDhINGtsb2pPbTBLTHBhcDN4QjZWNW9MRU8wYmt1R293SWNGaWgzdDI2RkZnTWhRVEJmdy1FdDZEZnd3cks3MHNVbjBMSWVveDJ2OVlpUEp3OVlvd01GaDFqLWJCQW10Tlp4QkV3Z1dGLVNXTUVSQi1vQTRwRE02VTFpQ1VlQjlfamgzUzIyeUdCcFU2dm9OWlZnUlHSAfsBQVVfeXFMUHhFNVhpX2NFNzRkOW5KazNGa1BwVXBuY1k0Z2cwV0xwLWpLNW1CT3ZFMWlWbnNuUHJ0UUhOS0pQdGpUcExMRjJVVDRIa1JVeGdrTllEeU5zYXlZcE1DS2p2eFM5RFlpcUJTTVZQV01LbHJ5Y3NNNnY3UEM0RTBncWhnNS1CVXVyTUJrZDZjbklmVzJFWWVWVm1GM3ZZVHZSUVplZUNuMkJ5MW52a3pGOWMwZTNvUWtTX0pRUEI0bU9IbGxIY0NWcVRUX1Atbkh4MXd0X0xjTGlEMlc3M0VyNmlwZENGWlJCSndlYXpYWDZNczBWa3QzM3RmZ1U?oc=5"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYmRLVHB4a2ZDX3p2dTY1aFNicEVRRnhCUGVCS3dXbUNQX3oyWUVYX21NczJCeGdQcjdqbHN1eXpkLXpWQmVZbGdtSE56MG9FM045MGdDaUcxRl9NNVhIZEczZ3BhNzhZbzFMemNWVVZ2N1ZLVkNpeDc1cUFyVjUzWUlILTJNd3FrQ1Q1WENCZ3lUNTBIYWpENzBMZ19KeTUzNWUzbUMweDdhSURLSFVkMEh6Q3Q2Uy1kNDh2bjFqaW92cG5lMnJSNDdjdXB3STdoM2pnQlh0QlliZ9IB3wFBVV95cUxOR0h5aFp2TENqV1lLMDZhY1ZIeEZiYW1uck5lbmJXQWVUbEtDUWJTTDBKcTVtR2YyYlllRDJjcHQwVjJsT2JKV2RrNXd5Rndta2tCWnBWZ05xZXhQVUJsUDdOaU1samgycjY2V0VmSHB4NVJIdzJUa3JXaDVpbW5CV3NzcWVvX3I0ZHF1WUszMHdLdE9Cam1RN0E1TkFON2FPNGtud055TVMwZlRmV1hoRHFWSDk5aUhERUIyX1dLTkF3VFB4SVJVUGJQZXl5UEhnQTM1eWowOHNDeXg4WE5R?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-08"
+    },
+    {
+      "id": "comify-2026-12-07",
+      "date": "2026-12-07",
+      "startup": "Comify",
+      "website": "",
+      "sector": "MSME Technology",
+      "industry": "AI customer engagement platform",
+      "stage": "Undisclosed",
+      "amount": "",
+      "amount_inr_cr": null,
+      "investors": [
+        "Lenskart"
+      ],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Inc42",
+      "source_url": "https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify/",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify/"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/lenskart-backs-ai-customer-engagement-startup-comify-in-maiden-funding-round-12874060"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaGVxSThjWXFQSWN3Y3g1SXFNSTZ1eTlrdGxlRGloNHdJdlNXTjVQUC05UGFuOEtWU2JFc0QtNGZyRnQ3VHA0WWtDdkhIQk45c2ktNUZWTFB1NmV2NnAwUEduUmlMQ2xoRjVjSnhQQnRVOTFhcnJSZ0hzbjZRSHA1UnFYZDlHUk91Z3lENVV4ek5mQ2s0QzZ0U3hwU2pjX2p6TE5URmkzOTVVbF9mUDVTb2k2UHdld9IBtgFBVV95cUxNaGVxSThjWXFQSWN3Y3g1SXFNSTZ1eTlrdGxlRGloNHdJdlNXTjVQUC05UGFuOEtWU2JFc0QtNGZyRnQ3VHA0WWtDdkhIQk45c2ktNUZWTFB1NmV2NnAwUEduUmlMQ2xoRjVjSnhQQnRVOTFhcnJSZ0hzbjZRSHA1UnFYZDlHUk91Z3lENVV4ek5mQ2s0QzZ0U3hwU2pjX2p6TE5URmkzOTVVbF9mUDVTb2k2UHdldw?oc=5"
+        },
+        {
+          "name": "Indian Startup Times",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMllLMEd4MG9EV09Oam5hMUFKSXZROTg2cDNxVTUtNUs3Y3FnSUxJMUtNZnpETVJnQUYydGIzTktlM0M2bldDLUdVN2pvUkNyY2pWODZRdFljWWVoa1J6MEl0S2xFdTc5OTRWbWlKQnpBc2hLMEZEVnprLUY4a2RhNXVYZkV0Z194WXBMY2ZSanJjTnhPelc4QTFNaFdfMFlDZ1BSWkpjRGlRdkxuQVhJcHNRbm9CZ1Nn?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-08"
+    },
+    {
+      "id": "moving-2026-12-07",
+      "date": "2026-12-07",
+      "startup": "Moving Tech",
+      "website": "",
+      "sector": "Consumer",
+      "industry": "Ride hailing mobility platform",
+      "stage": "Undisclosed",
+      "amount": "₹27 Cr",
+      "amount_inr_cr": 27.0,
+      "investors": [
+        "Michael & Susan Dell Foundation",
+        "Narayana Hrudayalaya"
+      ],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Inc42",
+      "source_url": "https://inc42.com/buzz/namma-yatri-parent-moving-tech-raises-%e2%82%b927-cr-to-expand-mobility-network/",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/namma-yatri-parent-moving-tech-raises-%e2%82%b927-cr-to-expand-mobility-network/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/namma-yatri-parent-moving-tech-rs-27-crore-michael-susan-dell-foundation"
+        },
+        {
+          "name": "Indian Startup News",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZjVveHVsa2NJZ2c2TFpOVHl5UW9wNlhQVGZyODRWSGhZakJGTzhHMnNjNXFncm80UmJXb1FEZk9sVWYyOG9zaUQtdmJQZmlQS3RBMk02MkJsc1pyMTA2TUtDWE5pMnpTNUdqeHBBNzdpUUdSYUZGRFFoT2Z4Q3M5dUlyQ0Y4Vk11RVdRT1MxN3FuM2ZjT1JCUzFEQzVsY2RmR2ZXS3JuQlJLSlRBblppVE9Hb2pRbWpIM0NNVXlQM0FZdXZoN05YV9IByAFBVV95cUxOZjVveHVsa2NJZ2c2TFpOVHl5UW9wNlhQVGZyODRWSGhZakJGTzhHMnNjNXFncm80UmJXb1FEZk9sVWYyOG9zaUQtdmJQZmlQS3RBMk02MkJsc1pyMTA2TUtDWE5pMnpTNUdqeHBBNzdpUUdSYUZGRFFoT2Z4Q3M5dUlyQ0Y4Vk11RVdRT1MxN3FuM2ZjT1JCUzFEQzVsY2RmR2ZXS3JuQlJLSlRBblppVE9Hb2pRbWpIM0NNVXlQM0FZdXZoN05YVw?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-08"
+    },
+    {
+      "id": "pathnsitu-biotechnologies-2026-12-07",
+      "date": "2026-12-07",
+      "startup": "PathnSitu Biotechnologies",
+      "website": "",
+      "sector": "Healthcare",
+      "industry": "Cancer diagnostics technology",
+      "stage": "Undisclosed",
+      "amount": "₹105 Cr",
+      "amount_inr_cr": 105.0,
+      "investors": [],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Inc42",
+      "source_url": "https://inc42.com/buzz/cancer-diagnostics-startup-pathnsitu-raises-%e2%82%b9105-cr-to-expand-globally/",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/cancer-diagnostics-startup-pathnsitu-raises-%e2%82%b9105-cr-to-expand-globally/"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/news/cancer-diagnostics-startup-pathnsitu-raises-rs-105-cr-from-healthquad-12872580"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPanpVU19ueWVXUTV4WVFOWUx6eHFHc0FiZVNNR2gtbG9KR0xzZjh5ODRRNnJZZ0hPSXNiRkV6RTVWUkNJMHB0cUZKYkJJX1VpZEpNaEJKTGh6cDBEcC1OODQtM2ZkdG5qX3JYV185U2dISFh1dk1pby1wVzN0aGc3djl6M1VJWDR6Y2ZJYU5samJ6SVk3dFZSNjM5MldvVjBfWC1oNmMwb9IBpwFBVV95cUxPanpVU19ueWVXUTV4WVFOWUx6eHFHc0FiZVNNR2gtbG9KR0xzZjh5ODRRNnJZZ0hPSXNiRkV6RTVWUkNJMHB0cUZKYkJJX1VpZEpNaEJKTGh6cDBEcC1OODQtM2ZkdG5qX3JYV185U2dISFh1dk1pby1wVzN0aGc3djl6M1VJWDR6Y2ZJYU5samJ6SVk3dFZSNjM5MldvVjBfWC1oNmMwbw?oc=5"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdmphOXdMbXJNUkRCNTJKVDhSeXd3b0RmVkZLanlLTVB3cWNjc3U0NlZiQlV4SWRXNnBXTEwxSF92THZFVnZVT2pIbEwxMGZ5eWRrcElFSW9meGtqSnpaMWJMT1Y2SXBWbUNLQUxxRWJiNE00V2d2azY2RkEzZndzZUpsTjM0WnpuQnVNR1pYV0Z4THFDTzk4MWZBTXNOWnFrOHQ4Zg?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-08"
+    },
+    {
+      "id": "hesper-ai-2026-12-07",
+      "date": "2026-12-07",
+      "startup": "Hesper AI",
+      "website": "",
+      "sector": "Financial Services",
+      "industry": "AI insurance claims technology",
+      "stage": "Pre-seed",
+      "amount": "$1.5 million",
+      "amount_inr_cr": 13.2,
+      "investors": [
+        "Afore Capital",
+        "Y Combinator"
+      ],
+      "lead_investor": "Afore Capital",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Entrackr",
+      "source_url": "https://entrackr.com/snippets/hesper-ai-raises-15-mn-in-pre-seed-round-led-by-afore-capital-12874308",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/hesper-ai-raises-15-mn-in-pre-seed-round-led-by-afore-capital-12874308"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ1hRc09XRjBEWTFOYjZjOUVQZGtPS2hCUmNMbjJYN01mYk85a0pqXzYwMmc2YWFPZ0ZjWkFYeGpNVi13X0NUT3JSdVNZZDBYLWZJdUhINktZVV84S2N5Y1J1bzdEZXVYYWtsY0J2eDdOMTNsWktkb2V6MWZJZ1pMd0lEcURXN3ZwaVdMWkZHUTZTd2hNdzByWGJLNmd3a1BvdnfSAaIBQVVfeXFMTWdYUXNPV0YwRFkxTmI2YzlFUGRrT0toQlJjTG4yWDdNZmJPOWtKal82MDJnNmFhT2dGY1pBWHhqTVYtd19DVE9yUnVTWWQwWC1mSXVISDZLWVVfOEtjeWNSdW83RGV1WGFrbGNCdng3TjEzbFpLZG9lejFmSWdaTHdJRHFEVzd2cGlXTFpGR1E2U3doTXcwclhiSzZnd2tQb3Z3?oc=5"
+        },
+        {
+          "name": "Indian Startup Times",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ1lweGVtZWc3R1hrX1EwaDdneHhXSk9NMU5VcWJlVVAtWFRCRUZSQy11eHhON2tlOVhWS1M5UjJnWjZHSV9LTFFQU1J4MDRrTnNDNmwxdnRkcHlGSDlqaUY1amE0Uk51VXFsc1QwQUFmeGZhUHRIZUwzY05TamVqZDk0M3RFb0JSYXRZeDQzVlNmeHJqMEJ4bzN5eXNPM2hKeEN6Q3lERUNXeTM0dHVkLU9ZNlU3SlU?oc=5"
+        },
+        {
+          "name": "Indian Startup News",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN3kxbGJ5RnRhYnpzeEhCNUl0ZzJVc0syTUdRTHRUWjJCZzV5R1o0R05FRXhIaU1yZTlhNXQ0TzY1ekhIenA5R0ZLSHJTNGdYeFJiTnNWb0JMekdPanhNQmNzMlQ1TkdwSE1RZ3NTQ0EyUzVVWGtzNWRLRHEzd3VWVnlsZkdaTnV2RG1qenpOVEZuVFdRYXR2ZFdHd3NON2dBTUZtc3dNbHZ3d2hYWWhfNDFIV1lLckJ1RDZ6OWp3ZWZMR1k5TDlnOWl6Ri1hUdIBzgFBVV95cUxPN3kxbGJ5RnRhYnpzeEhCNUl0ZzJVc0syTUdRTHRUWjJCZzV5R1o0R05FRXhIaU1yZTlhNXQ0TzY1ekhIenA5R0ZLSHJTNGdYeFJiTnNWb0JMekdPanhNQmNzMlQ1TkdwSE1RZ3NTQ0EyUzVVWGtzNWRLRHEzd3VWVnlsZkdaTnV2RG1qenpOVEZuVFdRYXR2ZFdHd3NON2dBTUZtc3dNbHZ3d2hYWWhfNDFIV1lLckJ1RDZ6OWp3ZWZMR1k5TDlnOWl6Ri1hUQ?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-08"
+    },
+    {
+      "id": "the-sweet-change-2026-12-07",
+      "date": "2026-12-07",
+      "startup": "The Sweet Change",
+      "website": "",
+      "sector": "Consumer",
+      "industry": "Natural sugar replacement brand",
+      "stage": "Pre-Series A",
+      "amount": "Rs 7.5 crore",
+      "amount_inr_cr": 7.5,
+      "investors": [
+        "Rajasthan Venture Capital Fund (RVCF)",
+        "Beyond Seed",
+        "Indian Angel Network (IAN)",
+        "Rebalance"
+      ],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Entrackr",
+      "source_url": "https://entrackr.com/snippets/the-sweet-change-raises-rs-75-cr-in-pre-series-a-round-12873304",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/the-sweet-change-raises-rs-75-cr-in-pre-series-a-round-12873304"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcTJVWW1EajhDX285RkNxYXdSRHBoYUZnTG91aHBDTzFWWXYwMjJVV0tXQ1JsSDcyd243Zkk1NDE4WUJVNzFLSS1adjFlbmwxc3p1NzJQMG11V1FzYmtGTUYyN1JWa0hQQmQ0YkV2RE1HZVpkTXlBelZ2SF9xa3JlcU9pa0ZSTnVmaS1VbUJCbV81SHR4VkZqetIBmAFBVV95cUxQcTJVWW1EajhDX285RkNxYXdSRHBoYUZnTG91aHBDTzFWWXYwMjJVV0tXQ1JsSDcyd243Zkk1NDE4WUJVNzFLSS1adjFlbmwxc3p1NzJQMG11V1FzYmtGTUYyN1JWa0hQQmQ0YkV2RE1HZVpkTXlBelZ2SF9xa3JlcU9pa0ZSTnVmaS1VbUJCbV81SHR4VkZqeg?oc=5"
+        },
+        {
+          "name": "Indian Startup Times",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM0RMbGxMdkdNeG5VNlBiUF9aVW1VNWZhSjRKUFRHV003SENGT1V4eU15SVdCN2VMT01DeVk4NnBxMWs4QlhCZUx5dWZYRFdWbUVvTGdRTmVkdHJRdWRmdmp0RUF1MjZfSE1RUVJDbDZsMHlJZE1OVFRJa0NzVk1wVUc4UTVTRDU3NUF3S09JdzlBek1NM291RGlndE8wNWh5aXZldG52SWlmSWc?oc=5"
+        },
+        {
+          "name": "NUFFOODS Spectrum",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMGZfaGRBS1dieWJveE5IblZ6Q0g0bndDWlN0ZlBoNkFmdUhleWpXTC1OMG5Qa2IzeXVrX04tVlh3NU9zNWVWemhVTmtyZmlESEhGcFFUY0phXzZ4WE5KQzBaOXNvNGdpUEFic3psMWpXVHNOTHo0SG9pZEhrUEVpWnNtZWRaekFwbW9QRDBNSlNySlZVV0h3WjF5dzMxbXRic3l0YlRxcklMSGpOdFhEcDI0NHd4dw?oc=5"
+        },
+        {
+          "name": "Dailyhunt",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSG9OblZYMXJfYndoNEt5cmxsR2NQSnM5d3BEMkpkVjlLOGlDMk5LdnRKWWk2cXlydzRLMlR0dlhNTXUxVDR3WV9CaXBhSGVJU1JOamswRzVoOVlCLTZiczNuNTJRWlhaT2lWY1RrdW5CUHN0RndoMjNkSjRXbTF4MGdFNmhRd2FJaXI5YW9kSlA1YWUwVFFsR1NYb01PNnhqWDl4WGFVY0ZHRVZmalVGMWo1ZzJxcE1UQVE5ZVJVcmVDbkE2RzhGUHFHUTFOMl8wN25iRExqY1RyQTQtcWIw?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-08"
+    },
+    {
+      "id": "algorithmic-biologics-2026-12-07",
+      "date": "2026-12-07",
+      "startup": "Algorithmic Biologics",
+      "website": "",
+      "sector": "Deeptech",
+      "industry": "Antibiotic resistance diagnostic testing",
+      "stage": "Undisclosed",
+      "amount": "$499,651",
+      "amount_inr_cr": 4.4,
+      "investors": [
+        "Gates Foundation"
+      ],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Entrackr",
+      "source_url": "https://entrackr.com/snippets/algorithmic-biologics-raises-499k-from-gates-foundation-12872865",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/algorithmic-biologics-raises-499k-from-gates-foundation-12872865"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-08"
+    },
+    {
+      "id": "blur-cosmetics-2026-12-07",
+      "date": "2026-12-07",
+      "startup": "Blur India Cosmetics",
+      "website": "",
+      "sector": "Consumer",
+      "industry": "Cosmetics brand",
+      "stage": "Seed",
+      "amount": "",
+      "amount_inr_cr": null,
+      "investors": [
+        "The Chennai Angels"
+      ],
+      "lead_investor": "The Chennai Angels",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Business Standard",
+      "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdXdqUXV1U2E3cEFUVXkwaW9BSUg0d0xfcTM5RzFVR3ZQNWYtNFdsSHV4ZTBMSHppRUNiUmRsZ19ZVnFKR25pN3lILUU4QndFWmRNSUdwWkxYeDItOVo0eE1mdU5ScUhLaWVVeUNCWXUwR3BmODJvbHoxazRkdWN6d0hfZTRRN01hMlkwNGFJU3dLOW9zRjVQWUVIY0hZcUdrVTBLbTVlUUFrWDBaSGRNSmt0YkN5Xy05Qmp4OGRDUXM0cEZzSGxTd1lzZDdNUDlTQVo3aWNwT0VTN2lQR2NPM1NobDJfbXRFeHdMRNIB8gFBVV95cUxQUHN4YXBobk5FRmdLRmFxaDFKcmlndGxGYXV5RHlkdTVRNFhiSWdLc1F2VTFFMzEtMUktc3dSTkctQlpQWHY2blNHSkZpNW5RYXdhTEFzd1U3Mm52VUNBd0NMWUJQNTd2OUFzdWpmOFAyckszWEJsMUNOcG1WMzM4TkJjc1poVXFIX2NHU3lNbWhQZkNPQjZFRC1kLXYwOHZzWWdTU25lc1MwMS1GSmVPYm5NSTdZOXE4aHhUTDYtTm1KdnFDb1pscmF4OERTMGotTGtLbmNSTUdfallhc0xoWWhlVDdoSmpwaC04V0dXOFNJZw?oc=5",
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdXdqUXV1U2E3cEFUVXkwaW9BSUg0d0xfcTM5RzFVR3ZQNWYtNFdsSHV4ZTBMSHppRUNiUmRsZ19ZVnFKR25pN3lILUU4QndFWmRNSUdwWkxYeDItOVo0eE1mdU5ScUhLaWVVeUNCWXUwR3BmODJvbHoxazRkdWN6d0hfZTRRN01hMlkwNGFJU3dLOW9zRjVQWUVIY0hZcUdrVTBLbTVlUUFrWDBaSGRNSmt0YkN5Xy05Qmp4OGRDUXM0cEZzSGxTd1lzZDdNUDlTQVo3aWNwT0VTN2lQR2NPM1NobDJfbXRFeHdMRNIB8gFBVV95cUxQUHN4YXBobk5FRmdLRmFxaDFKcmlndGxGYXV5RHlkdTVRNFhiSWdLc1F2VTFFMzEtMUktc3dSTkctQlpQWHY2blNHSkZpNW5RYXdhTEFzd1U3Mm52VUNBd0NMWUJQNTd2OUFzdWpmOFAyckszWEJsMUNOcG1WMzM4TkJjc1poVXFIX2NHU3lNbWhQZkNPQjZFRC1kLXYwOHZzWWdTU25lc1MwMS1GSmVPYm5NSTdZOXE4aHhUTDYtTm1KdnFDb1pscmF4OERTMGotTGtLbmNSTUdfallhc0xoWWhlVDdoSmpwaC04V0dXOFNJZw?oc=5"
+        },
+        {
+          "name": "IFAB MEDIA",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51a2ZpbHBKNEVaeDRodGdFT3VubDB2LTU3UlJBVHNjMGYybnpuRngzc3lvRHN1NTNCYjk2bFFXcHpZUEt1SnFpSi1TVmhIMkpINHJLN2FtbVc3UU5qTmhxTk10MmFXQQ?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-08"
+    },
+    {
+      "id": "pepagora-2026-12-07",
+      "date": "2026-12-07",
+      "startup": "Pepagora",
+      "website": "",
+      "sector": "MSME Technology",
+      "industry": "B2B platform for SMEs",
+      "stage": "Undisclosed",
+      "amount": "$1.8 Million",
+      "amount_inr_cr": 15.84,
+      "investors": [],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "CIOL",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZy1WMGxmb3BDdV9iWTdTRVJUVXR3Ym5KTk9XVXNGdzdvb1EtMExYVE11b0xKZzhfUzhiaWgxRUNCOVktVlNpUG1ZSG1JMy16TEMtenljbzQzV3FkMnBaZU0yanJLOFVjcTBpcklIN2N4WHk1N1ViZXltOTBBb1JEWWRhUWx3X2JCSWNnZXBoaTNSN0owbUFpbnJJeVFtZHBwNmN2aXRHNWlNaUdoZFZVNVhYNEXSAbQBQVVfeXFMTmctVjBsZm9wQ3VfYlk3U0VSVFV0d2JuSk5PV1VzRnc3b29RLTBMWFRNdW9MSmc4X1M4YmloMUVDQjlZLVZTaVBtWUhtSTMtekxDLXp5Y280M1dxZDJwWmVNMmpySzhVY3EwaXJJSDdjeFh5NTdVYmV5bTkwQW9SRFlkYVFsd19iQkljZ2VwaGkzUjdKMG1BaW5ySXlRbWRwcDZjdml0RzVpTWlHaGRWVTVYWDRF?oc=5",
+      "sources": [
+        {
+          "name": "CIOL",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZy1WMGxmb3BDdV9iWTdTRVJUVXR3Ym5KTk9XVXNGdzdvb1EtMExYVE11b0xKZzhfUzhiaWgxRUNCOVktVlNpUG1ZSG1JMy16TEMtenljbzQzV3FkMnBaZU0yanJLOFVjcTBpcklIN2N4WHk1N1ViZXltOTBBb1JEWWRhUWx3X2JCSWNnZXBoaTNSN0owbUFpbnJJeVFtZHBwNmN2aXRHNWlNaUdoZFZVNVhYNEXSAbQBQVVfeXFMTmctVjBsZm9wQ3VfYlk3U0VSVFV0d2JuSk5PV1VzRnc3b29RLTBMWFRNdW9MSmc4X1M4YmloMUVDQjlZLVZTaVBtWUhtSTMtekxDLXp5Y280M1dxZDJwWmVNMmpySzhVY3EwaXJJSDdjeFh5NTdVYmV5bTkwQW9SRFlkYVFsd19iQkljZ2VwaGkzUjdKMG1BaW5ySXlRbWRwcDZjdml0RzVpTWlHaGRWVTVYWDRF?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-08"
+    },
+    {
       "id": "trackk-2026-12-07",
       "date": "2026-12-07",
       "startup": "Trackk",
@@ -45,6 +380,18 @@
         {
           "name": "YourStory.com",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZy16cVRhSklPeTRfTW1YMWNQSDBjWFl6cEFHOWJzcFdhb3R2NVVINzZkc1MzRHd5WjEzX1JqbVVQRTZ5TExpRURLR1cyQmJrSTBQMW0yTWN5NGJHSVVpMGhrWWxyNUY1MDh5WjBrQ1NOWHZILVdSSUV4NF94b01icDVtU1ZMSmFLMlJzSWtpS2xGUQ?oc=5"
+        },
+        {
+          "name": "Mint Companies",
+          "url": "https://www.livemint.com/companies/news/samay-raina-joins-z47-lightspeed-and-info-edge-ventures-to-back-trackk-gen-z-focused-investing-platform-raises-rs-74cr-11796643163544.html"
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DTzFvUGlPTWpZanBNeVZWcXFRd3dXVzJCcmk4amZ6TUMyWE1WOXRVcFhqT2hDRzJNTzlxQ25uY01maHFySzlBdEd3ZVFkckNnMlUwcmhHQjBGaDI2OTB5cXFBbnlLT0FmNVBXUXdWb2VuMDJoR0E?oc=5"
+        },
+        {
+          "name": "CIOL",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPell1bDYzam1TTkU2VzZjaGhEWU5YeE5kU2o2VXp5VU1WdFkwVWxfYk9RVWN4cV9CbDdxa212MGE4UmJ0eTdyYW0xOGtCbmNzdUo1SVhrdDJmUHMxaUEweEdhYnNHUFNyZm5iWXlvQmprYTcwU2hWZHZhNDZUT09xOFZYT2VtZ1ZlLTRMeUFsT3VOcjMyc1BoMWFyeXRMZFdOcHlXZFJla25YZDloWktV0gGvAUFVX3lxTE96WXVsNjNqbVNORTZXNmNoaERZTlh4TmRTajZVenlVTVZ0WTBVbF9iT1FVY3hxX0JsN3FrbXYwYThSYnR5N3JhbTE4a0JuY3N1SjVJWGt0MmZQczFpQTB4R2Fic0dQU3JmbmJZeW9CamthNzBTaFZkdmE0NlRPT3E4VlhPZW1nVmUtNEx5QWxPdU5yMzJzUGgxYXJ5dExkV05weVdkUmVrblhkOWhaS1U?oc=5"
         }
       ],
       "check": false,

@@ -1,6 +1,66 @@
 {
   "items": [
     {
+      "id": "f7bf8a7dca27",
+      "date": "2026-12-08",
+      "published": "2026-12-08T01:00:16+00:00",
+      "title": "Chip Reliability: IIT Bombay Startup Uses AI to Predict Chip Failures",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON0pZTjV2MHFzcWdvZVV6eWlVUnFSRWljSk4xS0tDMUhuYkpTSWl5bW9vQ0RkLUdoRG1QVkdkUTBXc2JETGRhNHB6Zi0zQnF3YWFXcGRwWEFHay1FOHZIbENOc2hmdDE5bVpZOWlfWkNZZFZNMVhOT1ZYZ1lqZ1IxVXJrdjc5WXhqNlFr?oc=5",
+      "source": "SINE IIT Bombay",
+      "publisher": "theopenpress.in",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
+    },
+    {
+      "id": "cd0f1f0f8e9a",
+      "date": "2026-12-07",
+      "published": "2026-12-07T11:38:13+00:00",
+      "title": "Madhuri Dixit’s son Ryan Nene secures Y Combinator backing for AI startup",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZzRXQmxPWVhMQl9mZVNtcU5Hb2VHam84ZU9ZdE5UTjdRSWoxUDMwQjFFekEwb3hsMWhqZVF1a2h4MTFXemxhTTFVVUk2ZWNzaldMYXF1cjk5amtQZG12SzBLcHlEUE9vNWVvYnhLMmlEcXE1cHJ2WFNMQVktMkpKbGhYOUZTYWhQUDlrWlBTSTFvSDNXNmMxNWRQdGJEVWJLc1p0QVEzSUdKeVlhbmtzTQ?oc=5",
+      "source": "Y Combinator India",
+      "publisher": "varindia",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
+      "id": "46210dff2e5e",
+      "date": "2026-12-07",
+      "published": "2026-12-07T08:49:26+00:00",
+      "title": "Madhuri Dixit’s son is building an AI startup. It’s already caught Y Combinator’s eye",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM2dZcFdMT3djaWFPa21rejBHbmk4ZV9UdTVfOUIyaTN6Z2hDOU0tSlFITlU2YzhucWpOdWNkODBzSlQzWmtIamVZNXBmWndYQXJmNmd1YkxCU0FoTEtkcVJIcWdfNTA5WUdGMUZNZXhFSUFNVlllSWhpUjVhdTVYZHZMaERqaHJUdGVUWVZ5ZVpOWXpMc1phTmNvWnYtUjg4eW82X204aTU1enNhMEFNUEZPdUxMcmk1amfSAb8BQVVfeXFMUGpJZXpmOThpT1JNTTNKcFlFV0xxRktxUzlRU1pjQlZYdWpNU1J0VGJNQ1NSaGhMWVZLV18tZHJxWW1kc2NnYzh6bzE4aU0ta1RVVThVTVNPd2pHd29PcjFVSkNuYktuQ3NYWlhhVXV0bXkzX2NWa2FsYkJ6eFNFMFN0UW5Oay1VSGxNaDZoa0x4X1k4a3dfaEZoaklINFRaTnJENjd1M3pEeFZlNTJuQS1xblRyX1JoNHlLOVNfWkU?oc=5",
+      "source": "Y Combinator India",
+      "publisher": "ThePrint",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
+      "id": "8cff299a133f",
+      "date": "2026-12-07",
+      "published": "2026-12-07T06:06:43+00:00",
+      "title": "IIT Bombay-incubated Thrivia targets India's small travel operators with AI booking platform",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPZkF2Qno2TUtaMVlZd1ZJZUx2eE5xN2hoU2hDZWVSelo4UnZTYWhJLW95QU1zNUx0cnB6SDVxNHB3N2VnUk91VVljaTA0cnFfc052NS1vMTc3cldCOURBdGpXaTVxdW56UHVEX2tMSDFSWEtXY0V1Q01LTldlOVp0d0R4LUJ5S05ld0J3OHc2VWl1SzZOZDNCSi1ock1HMzlEeW9mMEFyLWVrZ20tOXFBaFE4VmNsaTdvemQwNHQ2V1ZEV3VMOFh6bEhxb3dKbm1RRzJxODZQUHRxdUxzVlVlYzlqYjdjX0dSQ0dWNlBJZ3dPRnduLUd5VDNRekdmMEJlSVRGeVliNENUX2ticlHSAZMCQVVfeXFMUGVscWJ4VEVPR1VZWTV2M1ZFbEtzNkNGaENwVkFpMVYtTng3QW9fTkFGeDZGemVWam5PYWNLSkNoUVRzUFJsTHlUYmJ1d05IVEwtVkpNTC1acE4zTFc5OE44QmlVNFNpbE5takNYSmVfTmgyRjFqZXdyOFVPbWJmRFp6U1A2VmFENEx1UU84S1ZIX3VoUjRvelM5RFFxZFV4cjVOamVrcmt4VDN3NXV3bEFFR2pjUHVpRFlQcmViSG9FM2RIUlFnOE1WRXpkYnV6R0F0dnZJMG9MR2NfSk5EVm5NREZLREFNR2RJSnlHUk5LWUVnSGhJWnZkT3ZKWXJYYWpOZnN2Y1VENEJwckNMNzgxdVE?oc=5",
+      "source": "SINE IIT Bombay",
+      "publisher": "ET TravelWorld",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
+    },
+    {
+      "id": "f74760420644",
+      "date": "2026-12-07",
+      "published": "2026-12-07T03:41:17+00:00",
+      "title": "Madhuri Dixit, Y Combinator in one tweet? Internet calls it a 2026 bingo moment",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWXJrZTFGR2xKb1VvRWZDb2wwck5FVVlRWFIzSDlzWW1qTnRfalBfQ2RxbEcwVEVhaFlQQkJwOElkYXlLU0ZiM01zajVzR3pnUFd1SlJqNFh0clY1elNiSnpSQzBQRjhSbl84SjJ6aS1qemdpeVZfWEg0RUg3MXVXLXlNdUZBU3VmcGh0cy1aYUhyVWVvNENqOFRDSGRYd00weUJ1c3k3OEVSV3AxdHNTTTNkbXM2aVlScGJnSDROY1RJa3BzdkJ4Q20xbEFUaFhpM1JMSlh4Z2ptZ9IB3wFBVV95cUxObU50TzYxRGZLUFlYcGJ4VDE4eURGLTVURGIyVEpQeTRZWEFGOEtkOXhxQzMyVGxxeHBlYkgwUlpCbXozSkk1aVdaM1lYamQ3LXZsTlZHZnpyM3BJaFNBRHA3YldGbjVPREd1blRhaGFpT1FIM1UtS09oUzJyMThoZDhBWE41SFczN19xWGxvV3RwWWxVVXhzaTFoaTdiWW82ZXNQVFFha0VXaDIyZmhGWi0xeHp2UUxSX0NWTXhFajk3cVkxbDhzUWJOTThhQXJCNWRtYnhfX0o2LV81Slow?oc=5",
+      "source": "Y Combinator India",
+      "publisher": "India Today",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
       "id": "cc5482802833",
       "date": "2026-12-06",
       "published": "2026-12-06T11:49:00+00:00",
@@ -11,6 +71,18 @@
       "region": "india",
       "sectors": [],
       "kind": "accelerator"
+    },
+    {
+      "id": "be0a31de1d80",
+      "date": "2026-12-06",
+      "published": "2026-12-06T08:50:31+00:00",
+      "title": "ENS Enterprises Gets A DPIIT Boost, But Is There Any Business Guarantee?",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQmptbjU0bVFrcEhDOHNDSERQLWdadVZ3RE5aUGluNUdGWFgzVGNDSDdBUVNxVDJCLXRubmM1eDl1U2RxX3JhVEJNRmtQZE05dTV5NUNQcUVTdEN5MzdvOHJoS0ZpbEFNSVlnNE5Qa0V1aXV1NFRuQzMtYlZPM2tLcTNR?oc=5",
+      "source": "DPIIT National Startup Awards",
+      "publisher": "Sahyadri Startups",
+      "region": "india",
+      "sectors": [],
+      "kind": "grant"
     },
     {
       "id": "673066e7973a",
@@ -32,6 +104,18 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMFp0UW42X0V6VHgzcFFSZ1ZZMkRpZnE5NEhOdVM2ZTJPSVVZd1ZnMkxiUnZHR3oyMlFZNk1LdVg2Ui1rcnlEZ29vZ1lRenhiSmNWRjV5QkpzU09yTnQxbF8tVHBhOVZGSi1MeU1rTHZzazByQ1BscXIxYnRhSlloeXZGbWp2OWFtRzFibUpidVBzUkZ5SGtVUU14MG01Q2I1eU9mdjcyMGthdXhrUFE0bHZoMm1OV2kzbUtr0gHDAUFVX3lxTE9Yc0pxb1ZZX1E0dUFkaFFBdGFrMXZYWHZaZGkzQ0JLT3BjZE42UUxScFNVZWZNdUg0c095SWY5VTltWG84VEpueEFnclM3Ui12T1RjZlVDOXM4dEtaZVBXSWp5ZVh1eEpXb3NTQXJJRi1sWklTYVoySnliMEY5VFV0MGw0TElQTFBjMDBzempad3o1bWR0dWxlcldVUmV2cGZ3d1JJRnJFd1VVOUw3dXFadllSbUdXMTVWT0JZalNGZzBUOA?oc=5",
       "source": "Y Combinator India",
       "publisher": "NDTV Profit",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
+      "id": "31f7c4344a56",
+      "date": "2026-12-05",
+      "published": "2026-12-05T08:42:18+00:00",
+      "title": "Meet Ryan Nene, Madhuri Dixit's 21-year-old son who is building an AI startup backed by Y Combinator",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeW11eTgyTjVvRWlYNktZUHJmd1RYTDdwR01aaGl0U3J1eUJMaUV4bldkcXhoUmRueHVELTNSc2pCMG5UeVZ4OE5wTVJrdndobTlFblpEQ3daMXY4YzJSVG1zSWRvejRBZlNpVXVkQUROem9QOGdTcGxZd251NEZMRTVaMy1tNWZuV016MnJyVXVJV2JUb0thbktJZFQwVzNSaVhuNnJSX1RMWlF1aEJ5TEphbGpqR04xY1ZCanpsZEpJOEZuYUUtQnFVMXFlZDltVThXQmp3U2FHTC1BMk9qS2MwZHFkbk1YMEE?oc=5",
+      "source": "Y Combinator India",
+      "publisher": "Moneycontrol.com",
       "region": "india",
       "sectors": [],
       "kind": "accelerator"
@@ -107,6 +191,18 @@
       "region": "india",
       "sectors": [],
       "kind": "accelerator"
+    },
+    {
+      "id": "01d2435b1c8d",
+      "date": "2026-12-04",
+      "published": "2026-12-04T10:34:09+00:00",
+      "title": "Call for Applications: DST NIDHI-iTBI Ignition Grant for Innovators (India) - fundsforNGOs",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU0xjRVlrcjl3N0NsTmo0LWdsOTVhR211S3RveEdxZFVoM3V6bllaZzRBeVlidXE4QmppbGxDMElvbnJwRHNNVGNYUGxZTGh0WTZaMmNvNlBlV2VmWkh6Yjd4R3poSDlWZ2E4WXVtSVlVX0JwSXJBNGpmRXpXRDFGcV93bEMtV2x1OHFQWE9hWGxRdkJQN1FhanFvNk44cEdYNzhSOGZlNDZMRVg0ejFrWnRldHV1d9IBuwFBVV95cUxONHFubkJIamF4ay1hdkNaaUR1SE9lbmdZcDNPNlQ3bDBoT0ZNMHA5U00zS1VxNExIRkZyNmNwd3RDWlZZcXJmUnZkdHl0ZG0zUUhuZVNKd0dTVWFHdWFaQ25Nc0FpNWZZSEl2aDhpQVk2SDZTaEZqNnM5MTlkZU5jQkx4eGN0MVB3Tl9YeFdhS19nRTI4cksweHN1MjZudXNGV21nOU5UdHVQZUFQNnljdWY0ODFzNUd1dHFF?oc=5",
+      "source": "DST NIDHI",
+      "publisher": "Grants and Resources for Sustainability",
+      "region": "india",
+      "sectors": [],
+      "kind": "grant"
     },
     {
       "id": "c6a23509d857",
@@ -480,32 +576,6 @@
       "region": "india",
       "sectors": [],
       "kind": "accelerator"
-    },
-    {
-      "id": "0af78ad16f4f",
-      "date": "2026-11-24",
-      "published": "2026-11-24T01:43:10+00:00",
-      "title": "T-Hub: Where startupdreams turn into businesses",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91c2xNaVBmNC1MLWtrQzZWX1BrQU5XRUthU2lpdzB3RkdwWVRLMElCQm1sZUVaTV9wUldfRzhXZjlSb3VFZWJTbG8wWXVMNlhvRGJ3?oc=5",
-      "source": "T-Hub",
-      "publisher": "Daily Sun",
-      "region": "india",
-      "sectors": [],
-      "kind": "incubator"
-    },
-    {
-      "id": "c4c21212ff3a",
-      "date": "2026-11-24",
-      "published": "2026-11-23T18:32:57+00:00",
-      "title": "Indian Navy to Induct 12 Armed Unmanned Surface Vessels with 12.7 mm Guns and 'Genesis' AI from Sagar Defence Under iDEX SPRINT",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMnNDWE1qcU9vbTNIejdxVklGNFdVTHZwRHE1ZmpUQU9iZ3lmYnRyb09YMzdTdzlPdFQ4N0RsWFJNUUVYclhjRlpidV9zaVQ2S19MeUlJeVQ3WXp5cEtodEdLMlFJbUdBdzMyTmNhVE02VUVsZXJtcG5CN0VrWXgwdV94bFhWTVNPQzZiRGlyNXc4S19VQXVnRFlrSkRaRmcxWXNFUllodkpiNGJNZEhCa2hqZWJnNEd2dU5YVzVpdjZibnU0clpPMVdsOUI1Vi15Yk9Qdy1XWnBsYmF0UEJnN1NjNmxod2paWHZaU2dyRkM?oc=5",
-      "source": "iDEX winners",
-      "publisher": "Defence.in",
-      "region": "india",
-      "sectors": [
-        "Manufacturing"
-      ],
-      "kind": "grant"
     }
   ]
 }
