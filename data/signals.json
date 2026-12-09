@@ -1,6 +1,80 @@
 {
   "items": [
     {
+      "id": "bc7500345e10",
+      "date": "2026-12-08",
+      "published": "2026-12-08T18:28:25+00:00",
+      "title": "What is Relsym Solutions? IIT Bombay professor’s startup to develop technology that can predict chip ageing",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPcmxSWFkwY1dmTzY2NGdYYXRFaWNBSUVLZW5nUWItUG9EcDhib0gwTjBDcmZVcWxrWFdnOEIweTFjdmVKWHdiY0xhV0xwaVNHYVJrdmUyaTlmS3R2ek4xeXB3c1h2ZEN3dGxHUVkyRTR5OEtBdmNVcUx2T3BfUTNBR2VjeS04V2Q5WTVOMjJvRkJEQzlCRjZicUNrWnV4OUtyTmJjTThzLVA3bW9hOEdQNFcwMWJRaHNRdk9tb1ZHa1l2RG5NcjRwdllZWVR6VThHT3JWM2VEam5ralNVS0xmbVRRaUNOYlloNDlXSnRLLUdkekttNDI1NjNtTTFEWmfSAf8BQVVfeXFMT3JsUlhZMGNXZk82NjRnWGF0RWljQUlFS2VuZ1FiLVBvRHA4Ym9IME4wQ3JmVXFsa1hXZzhCMHkxY3ZlSlh3YmNMYVdMcGlTR2FSa3ZlMmk5Zkt0dnpOMXlwd3NYdmRDd3RsR1FZMkU0eThLQXZjVXFMdk9wX1EzQUdlY3ktOFdkOVk1TjIyb0ZCREM5QkY2YnFDa1p1eDlLck5iY004cy1QN21vYThHUDRXMDFiUWhzUXZPbW9WR2tZdkRuTXI0cHZZWVlUelU4R09yVjNlRGpua2pTVUtMZm1UUWlDTmJZaDQ5V0p0Sy1HZHpLbTQyNTYzbU0xRFpn?oc=5",
+      "source": "SINE IIT Bombay",
+      "publisher": "Livemint",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
+    },
+    {
+      "id": "b229b3922181",
+      "date": "2026-12-08",
+      "published": "2026-12-08T16:16:45+00:00",
+      "title": "OU, T-Hub Sign Pacts to Boost Conservation, Start-Ups",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTUlPLUN4ek5vd05VYTZaZVNuWTlNcHJhMjlEWTAwZExWRC10WmtmZ1B6dFBidUh4OGM2cmNvZW4wY0plZnpUVUFfalB3VHI5eHdfYUsyVXFrNGx5MWk0d3FLaVJRX2FaOVhLS3B0X180OGk2UlBnd2ZpZHpRcnlzZkwwNVhDRDE2X1Z0VUd0UnRPWlRkTFRjeTRwYlJOZ2IxRV9IeFBEdWJURERPR3psaTk5WU9OcnNX0gG-AUFVX3lxTE9GbkIzNV9XaWFXX1BJR2w2bXNqY3dLd01JRzN1VlBzcjZ4OWlvUUpwUmdHcXpJQmkwRXRlOFFOWjRzNW9jcF83TXdiOW1NNF9SS1JxMHdyWG9QOTBfdHYtZm1NdHlsblpBRHlZSU96TWI5QzZFU0dlX1hOUWhkaHpnT21nSXBVTTN2YzMwZnlGaUlhZmZWNUY3TE1NQ25oemxmSGJ6aThlbDl6OFMxZWJHdFJMd2tJOUdhblJnNlE?oc=5",
+      "source": "T-Hub",
+      "publisher": "Deccan Chronicle",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
+    },
+    {
+      "id": "8831995ccc57",
+      "date": "2026-12-08",
+      "published": "2026-12-08T14:17:28+00:00",
+      "title": "MGU, T-Hub sign MoU as Telangana pushes universities to become innovation and Startup hubs",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbzlMb3RSYi1KQW9kbzJTMVVQaHhhbEJDMnFyZDlaLTJwTEo3ZlZ1OHNVam1UOWhlLUFpNFRQbGkzQlhIeEVBNmlSUjlFWjRILTRGT2tValdTSC1xeGVzWmZOTk44QUV0ZktRb2h3Vkk4MGJ0UVVMSzZQVGdWWHBKT1ZULUkyOHpxXzVMMmh4LXFDWWpqLWFqbzVKeGR3Nk5Ob0NObGRyWEdPYmdiUDd0Z3F1cVRnLTZfZkpmN01EYlRhNWxKQkFiVg?oc=5",
+      "source": "T-Hub",
+      "publisher": "Hindudayashankar",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
+    },
+    {
+      "id": "be6db9f379b8",
+      "date": "2026-12-08",
+      "published": "2026-12-08T11:58:02+00:00",
+      "title": "This IIT Bombay professor-led startup is building physics-based software to predict chip failures before they happen",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcktDU01xRzlZWkpHNFk1Q0pLbE9WcWcxV1hqMTFzemhoVV9xd0x2OEtja2t2LTJnUjg3X19sSnFtbmJmR3psa3pMOUNaWF9PZF9YektGdEREX3FjMlZaRjd0NEF4ckRjajZKdkxGVWFNaFA4OXM3a1hyT05SRVJkay00cjF5ZU1SSHl5bzRaTTcyNHN0b1ZybnlsSlJ3TVFhYmw1enBkbmFENVM1Sk4xZXcySmN4VjNzMlhmcG15OW0wc0loUWhoZkRB?oc=5",
+      "source": "SINE IIT Bombay",
+      "publisher": "Startup Pedia",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
+    },
+    {
+      "id": "558820fe1f56",
+      "date": "2026-12-08",
+      "published": "2026-12-08T11:31:00+00:00",
+      "title": "IIM Calcutta Innovation Park and IDFC FIRST Bank Select 16 Startups for Sustainable Innovation Programme",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaDJPRm1rRnNCSk0xZHREYTN1eVdueGZXUGNkNC12cVlEa2tzdktQVTBDemtEN1RMdGxpRHVUVDVPYnRLY3Q4UnRWR1dubkRmVUhubGlLblU3aWI5eUo3aHlqeGllbWRwNFNrZ1JUVFI1SkRsczE1R0E3c3pjMm55QzVFVnBVaFZHV2NMZ0plRWNPYmk0OThjTGNfU2wyLXBXazJlaU82MGg1ejV2NVY2WE1hQkw4QjJ1Q2xrc3hPeTh5bEg3WXFEVnZkT1F1YUdTSEprbFpSaw?oc=5",
+      "source": "IIM Calcutta Innovation Park",
+      "publisher": "The CSR Universe",
+      "region": "india",
+      "sectors": [
+        "Sustainability"
+      ],
+      "kind": "incubator"
+    },
+    {
+      "id": "dcb3b62ab503",
+      "date": "2026-12-08",
+      "published": "2026-12-08T11:06:00+00:00",
+      "title": "IIM Calcutta Innovation Park and TRLM Select 150 Women-Led Enterprises in Tripura for Incubation",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQU2R0UmxfUFZXU2FBYzZpLU9Ib0pJMThRZjh3ckFvM0FJOV9VSFYyVFZMNmF2OXY1NGs5WGFxODJGOGhPd1NFMG5NOWc4QzVUOXBmWmdRdEZ3RmVYdHRZUUhhZFFfRWpiaWowMlhBU0xKR0xkZzBoR21uTDluSy0yelBQbGQ1RTV3UDEzOTZuSi1PQS1wZnlvbHBDZ3dzTzR2amRaQ0xEUzNOTTRfSlU0ZFNUMWZNSlhYTjhEWFphM1Rsc0VuSU1LOUhOOXE?oc=5",
+      "source": "IIM Calcutta Innovation Park",
+      "publisher": "The CSR Universe",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
+    },
+    {
       "id": "f7bf8a7dca27",
       "date": "2026-12-08",
       "published": "2026-12-08T01:00:16+00:00",
@@ -13,6 +87,18 @@
       "kind": "incubator"
     },
     {
+      "id": "1eee88cfb75f",
+      "date": "2026-12-07",
+      "published": "2026-12-07T15:17:33+00:00",
+      "title": "Centre Releases ₹3,000 Crore Under RDI Fund to Boost Industry Participation in Research",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd05BU3VYb1Q1TVQyQjFneWFuWTM0cEdMeW5YRXN0eDkwNFZyWTMyQWd0c1BocVZYbEhVbE1IZmFsejZXVHJUSlg5V1dETGZDRG1ES2p4OGVpWWRnTm1sOUllNVhOeHZDUnpkMEV0akdHXzFpeGNmZFotSWhCS1BqZDdoMjNGZXhlNW50eFlJU1YzQVBLbGE4M3pUN1BCQkMzUF9QU0ZWenVERXQ5MzVyUlF3UHVfWVUtc1JFMmdQY0M?oc=5",
+      "source": "RDI Fund",
+      "publisher": "Kashmir Convener",
+      "region": "india",
+      "sectors": [],
+      "kind": "grant"
+    },
+    {
       "id": "cd0f1f0f8e9a",
       "date": "2026-12-07",
       "published": "2026-12-07T11:38:13+00:00",
@@ -20,6 +106,18 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZzRXQmxPWVhMQl9mZVNtcU5Hb2VHam84ZU9ZdE5UTjdRSWoxUDMwQjFFekEwb3hsMWhqZVF1a2h4MTFXemxhTTFVVUk2ZWNzaldMYXF1cjk5amtQZG12SzBLcHlEUE9vNWVvYnhLMmlEcXE1cHJ2WFNMQVktMkpKbGhYOUZTYWhQUDlrWlBTSTFvSDNXNmMxNWRQdGJEVWJLc1p0QVEzSUdKeVlhbmtzTQ?oc=5",
       "source": "Y Combinator India",
       "publisher": "varindia",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
+      "id": "03fe5df05ff4",
+      "date": "2026-12-07",
+      "published": "2026-12-07T10:23:37+00:00",
+      "title": "Sequoia To Y Combinator: VCs Whose Funding Doubles As Instant Startup Credibility",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT1ltRHZzZU5sWDhWQlhSNnlpeEJvU3Q3ZGRBM25LWnZBa2NoeEJCTUZNY25Mb1VnY3pHX0YwTERoS0E0al9NM0J6cHR6YndSSFowNkxBcVY3anM5SktWQWY0dHJyZUt2QnI1Z2RnUzRGOFM4eVJPSkJ1OUtpa0hFMjFvMm5lRVgxRDJ1NVBoSnphOVM4bUJjS0F3bkk0SFNvU0s2WlVQWTdDcThvM2NMalM5SHYxWTVCaTk0aWkzWTBQYlHSAcsBQVVfeXFMUG43emJyM0ljSnBqTGV3NXY5bDJWQzB4ekJsMms1MnlhXy1SdzlENkNRRmdsMUJhRm1zWnBnMVFkNllQV0tqMmNKb3JzWXJwLWxoOElHMVVJbjcyeGh4NmN5VE1BVTZWZVNvTzNUSnZOaGxjTEJJR0x6WE9yeGdXQjNjNlYxSFVLcTNYeU41NWJVdFF1OEM5ME1PUlNXQVZpNnhMWTJnY1ZxY0pLNjVpRF9WRUFIV29ZM0pJaDB1U3RXeld0NWhwYThjUW8?oc=5",
+      "source": "Y Combinator India",
+      "publisher": "NDTV Profit",
       "region": "india",
       "sectors": [],
       "kind": "accelerator"
@@ -126,6 +224,18 @@
       "published": "2026-12-05T05:41:06+00:00",
       "title": "Madhuri Dixit celebrates son’s Y Combinator win and the internet brings its best jokes | Trending",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNREl3SjBKX2FiNEpONFFOWkxWX1lWcUtCVGxoc1NySDEwR1NMUHRNdnBtQjhLSFFtRzNQMlZaa21WUFRZeFJyOTRMa0RFZlNTcU53OUliNkRKYXFqMEk5V001bUx6UmdzYWhENFFuVlVZZzhiLTZmVFNObVAxcFdGRHVHei00MFpSSnVFMW95TXpSU3pJOEw1NHZmOV8zVkYxbGVzOUVlWUpDblBia1cwQkZXaVBoYmk4UDhZTzhYcU9jM09MUU4yNU5yeFhITjIyQ2VRR2k2ekRveWFhZEQ4RdIB5gFBVV95cUxQVnJ4cnVvOHVFQ1gzMFdTQ1hST0h5VktwMERNaWthN0kzaGpDdnY5c0c4RTZYaGdaODdhYnRMLW1MYmFSLS1EYXF2MVZYOVA3TVhvdXNWNGNPYzFLcENZcEhEdENXMEgwUWsxRmZ4Z1RvcVczamk0dmgxc2JJLVlRYm14ZkxTSVlYdGxGQ2JST1E3dk5haDFmN1Z6WVhkWlFGbW9Wc1hodTZkRmNpU3ZKVE4xNExaQkRTZC1EZWNTUXlEdG1jNnZEcERHNUFDSVUzZFp1UTdVdDJ6cWdHUzJSbHpTZGZRUQ?oc=5",
+      "source": "Y Combinator India",
+      "publisher": "Hindustan Times",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
+      "id": "be5d67f5d4fc",
+      "date": "2026-12-05",
+      "published": "2026-12-05T05:41:06+00:00",
+      "title": "Madhuri Dixit celebrates son’s Y Combinator win and the internet brings its best jokes",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNREl3SjBKX2FiNEpONFFOWkxWX1lWcUtCVGxoc1NySDEwR1NMUHRNdnBtQjhLSFFtRzNQMlZaa21WUFRZeFJyOTRMa0RFZlNTcU53OUliNkRKYXFqMEk5V001bUx6UmdzYWhENFFuVlVZZzhiLTZmVFNObVAxcFdGRHVHei00MFpSSnVFMW95TXpSU3pJOEw1NHZmOV8zVkYxbGVzOUVlWUpDblBia1cwQkZXaVBoYmk4UDhZTzhYcU9jM09MUU4yNU5yeFhITjIyQ2VRR2k2ekRveWFhZEQ4RQ?oc=5",
       "source": "Y Combinator India",
       "publisher": "Hindustan Times",
       "region": "india",
@@ -537,44 +647,6 @@
       "sectors": [
         "Education"
       ],
-      "kind": "accelerator"
-    },
-    {
-      "id": "a6ea761c910f",
-      "date": "2026-11-25",
-      "published": "2026-11-25T11:28:40+00:00",
-      "title": "16-yr-old drops out of school to launch AI startup, gets Rs 4 crore from Y Combinator",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcnk5QVZCMWl6bmh0ajJGV0tmdWkwOVJWRGZLWnJiejFHdUo3WWk3QUJJLTZrbFVWaVRJcWVVdm1QRno1aWxieHJ5SllkYi1Ud3BrdHBnVi1jLXAwOVQxWTNMUUs3MHVVQk9KbGdBal91ZzQ4WFRJaGtJLVFES2Z1ZzRwUHZKZXRhLVRNSGxMYjVEeDN3eENDMUZDV2g4SFdkN0lZT29CUU1sU2xOXzFsMDV1R040RE5rTUdHWjFJbUNIWEJpU3hrdlJWLTlpZVZQUHF5ZFdGWkJZcTBaUWFTUmNLUUlwd9IB6wFBVV95cUxNbzZEQXhPVGxKX29qTDltUzZlaVlHNTJ4amZRYXI4WllvWGFRNXlfWXJwRjY0ZXV5UC12QlVyYU1BN1pUcUh5VnNNVDZzVGkyNzdjZnFST3VlRXdyRzJncE14dmNMMDNabFhja0NhdEkyX2JqaTZyR0huS0tQOS1SVjZid0tZaDNZeTZOa2xHNW5obXdvMjVOLVhtT09nWWozYXg0aVNnSHkwV1cydmk4bjZpaXkwUl9hN2JpWEpXQ1UyS3YtdVRKSXlHNVgxbEV2bHU5Q3ZSNG5IbHV2bWpBQTlYSzIyeG1iQTdZ?oc=5",
-      "source": "Y Combinator India",
-      "publisher": "India Today",
-      "region": "india",
-      "sectors": [
-        "Education"
-      ],
-      "kind": "accelerator"
-    },
-    {
-      "id": "28721bdb376f",
-      "date": "2026-11-25",
-      "published": "2026-11-25T06:03:58+00:00",
-      "title": "Handloom Hackathon 2.0 concludes at IIT Delhi, showcases technology-driven innovations for India’s handloom sector",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdHlNRXFuX2RJM0tTMVlGc0Q4YmxIdEtzT1hHX28yWUI1Rmw1cVBtRHNTRWVGS1BRYkVFYUxtLTJDblk5UEZ6VnVBeGptRjI5UWlLcFBFRmNjYkUweEZNQUd0MHZuYTlZdGY4S2FpYjZuc2VsckR1MmNjVXVUSnNqaWhSZlIzYm9XMFUybS1oal9NX0RMdVZMcUxZV0V4U3FkX0N5eWFPM0RwbFNQZVhwbjVHSkxNNmhLU1J3Vm44TXJvWnVSYXExR3hjenlDSDItZHBtbw?oc=5",
-      "source": "FITT IIT Delhi",
-      "publisher": "DD News",
-      "region": "india",
-      "sectors": [],
-      "kind": "incubator"
-    },
-    {
-      "id": "ad037649116e",
-      "date": "2026-11-25",
-      "published": "2026-11-25T06:00:46+00:00",
-      "title": "Why Y Combinator is backing fewer African startups -",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVUI5NExSMU9Tb3ItT2xDWC1lVGJBVEduR2lMVWVma0lKaFNuMU9oNllHd052QjgtTEJRTFhtLTVFNU9faHQzamJlV2pPdTlyeTAtVjB2dWxCLUZSSmFnNVpTdExmYTFNSFpHUXljUktUSzl0WEFoWEJxaVpObUlxM2dPU1ZhdUdfV2ZHeUlEajlXZw?oc=5",
-      "source": "Y Combinator India",
-      "publisher": "Disrupt Africa",
-      "region": "india",
-      "sectors": [],
       "kind": "accelerator"
     }
   ]
