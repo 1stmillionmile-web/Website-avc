@@ -1,6 +1,46 @@
 {
   "items": [
     {
+      "id": "4c314c8f3574",
+      "date": "2026-12-09",
+      "published": "2026-12-09T16:24:28+00:00",
+      "title": "T-Hub, Johns Hopkins University affiliate Jhpiego to collaborate for public health",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYXdkZ3lxc0kzcTctTXJDVzIyZ3lRQ0l3dnJRMU5yUW5xZTdIN2VmUkxIam5nMnBFZWFHYXp0aHpONkVySGRiWnJDS3hDb0M5UlFTVUtCSVRjQXVhUGdKV1lFNUFuVHYza0kzb3FMYjFuVUszcHUwWHJNS21PLWhlX3JNd3hZdTZ1SjN0ek1jTzFsLWUyQnMzUHlkbWw5OXBrVUF0QnViYmpUZmFjNUUzVHhuaEhhbHFmbDFhTTljUEE5U1Bkb3R0OHZENlBaV1d0OGNJbjNUVWZ4aVZzbDhOSnFB0gHoAUFVX3lxTE52NW52NEp2WU5SOG9iUU9ITzJOUmdrTWVCT3VpZ0tfcHVSNWtWVXlBY1JxdFNqVjlhUGRXYVZ4a3p6SW9fWkk5LXlEaF9tb3ZGc1doWmNjTUZVTWpqU2RGMjNVQzlJamJXekJXUVNrSGtmUkpBYk11ems4VWEwYkFXWENuX0VqYkVuTmdzaXA2dnViOXVxX0ltZUROVUpDWkJZRVMwMzNlMUNGekt1YmZOUTVlbjhEOEFnUjRyS1pPTVRmdkxoMlEwN0V4dVNXblZrTjgxeWt6TFRUVkpjSEVTVXJwXzNqRk4?oc=5",
+      "source": "T-Hub",
+      "publisher": "The Hindu",
+      "region": "india",
+      "sectors": [
+        "Education"
+      ],
+      "kind": "incubator"
+    },
+    {
+      "id": "438507355f41",
+      "date": "2026-12-09",
+      "published": "2026-12-09T12:59:10+00:00",
+      "title": "IIT Hyderabad start-up develops indigenous propulsion technology for defence sector",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOamRpcEdtczZMZXlEUk50RnVkdm9CRHhtSjlfakxSZGp3bDl4bFhWczNpTHlzY05ya0tNR0RtRU9hS2VJOF92aVUwSkNuM3dEYWRaaHdDNXhFWDBpYUxqelFmcm4tNnRVSXNWMnBLLU1FRWU2RmZDMkZidkFiV1dpazJfcmxHRGNoQWlMRWJ2TGVGX2FTVGc?oc=5",
+      "source": "IIT Hyderabad i-TIC",
+      "publisher": "Telangana Today",
+      "region": "india",
+      "sectors": [
+        "Manufacturing"
+      ],
+      "kind": "incubator"
+    },
+    {
+      "id": "a72cc0a6ce74",
+      "date": "2026-12-09",
+      "published": "2026-12-09T08:00:40+00:00",
+      "title": "T-Hub and Jhpiego announce SAMBHAV to address pressing challenges in public health",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZWdRb1NIN2t5cGZMQm8xVFBJbXkzamhqeEI0YlAyckFsRFRFSkg1aEdtZWhjeEZEeVhnS00wRlV1b2VWZlo3OFlVSGhJTDUyeWQ1ZUZtVWlKNnk3bzlqTmpZLXg4SG5IYVFWVU5PbXdsSFFFLTMxbVlya2RRZHRCZWtMLVc3VzFuSFNQclVzb3hiWUlhejVWVUZIY2ROY21QWUZtNHRER2lxSFdBYVE4NkR1UGh0aDJEanNBR1RKeDdHaXlB0gHXAUFVX3lxTE1zcXVMcU1OencxLVlCbUo1TzZ2dXhUNVZqSmx6V3MzLTRpVVhJd0huQ3BRYzQ2RldkZVFranhZSWZEN2c1cW9mMG9qYkFPTEFJMjY4SzJrTEhaVWtHLVdaTEFQUDlSaDhtQzRPQUs2Q3o1RXRIVDJfSlMtLTF0cWh2bmVaQmE4Wkx0cDRSRmR2XzRaMUpEVFd4MFVfZUZtOHBzeGdtVGxqTkVCbWJGZzByZEYwQTY5ZWszRi1YN0k1VGJLOXRWaTd0c0ZZRjRoVzliVHg4Z21J?oc=5",
+      "source": "T-Hub",
+      "publisher": "Indian Pharma Post",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
+    },
+    {
       "id": "bc7500345e10",
       "date": "2026-12-08",
       "published": "2026-12-08T18:28:25+00:00",
@@ -25,6 +65,18 @@
       "kind": "incubator"
     },
     {
+      "id": "03a0e3cd397c",
+      "date": "2026-12-08",
+      "published": "2026-12-08T15:05:25+00:00",
+      "title": "Imperial and India's C-CAMP announce Indegene as first industry partner of Indo-UK Life Science Corridor",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNejdlX3ZBb1hoOVlUSHY5TFFwaU41czgtTTQ1dVQ2bDNsUGctRFp4cmV1MlJEMTlqQWFZdWJWdVFNbGNJOXVra3JXZUtxRlBBRjNzN2FNYUlQQTZPQnJHRmVQd2cwVkxxMmh0YW5CLWFOTlNkN2R5OUFqT1NaY0xjQk43aEp2TGtjYlNIS3NzUmVEVVV3cldCbTdsOUNaTlZNbklZVXh5ZkFrWC1NMmlLUl9qa3dMWjZXQXR1QUZ6MFlTenppUzc4ajdEYTdOalpzWjhZeVBMTWlzTEVMZjNQVFV4aHJ6cW5xNnc?oc=5",
+      "source": "C-CAMP",
+      "publisher": "Imperial College London",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
+    },
+    {
       "id": "8831995ccc57",
       "date": "2026-12-08",
       "published": "2026-12-08T14:17:28+00:00",
@@ -34,6 +86,20 @@
       "publisher": "Hindudayashankar",
       "region": "india",
       "sectors": [],
+      "kind": "incubator"
+    },
+    {
+      "id": "a78a395af2e7",
+      "date": "2026-12-08",
+      "published": "2026-12-08T12:59:19+00:00",
+      "title": "From IIT Kharagpur to Healthcare Innovation: How Innovodigm Is Rethinking Vaccine Delivery Through Microneedle Patches",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNV0lUSWFBcjRvemhJTHVUOVNfbS1ZRWlCTkV1V3BMUDNzUXI2d2daTkRVZ1otMXBUMGZBdmRyMWUtVWdwMkNxZlMyeW1palp5VHhtRWJDeVBaUGYxMFBld2lWaXlLZndOVGFZb0dQRzU2VXYyOWFMa18tU3ZmZlQtOXQ2Z3N2d2MwY1RDSFRYOWR3MEZyNjBxZjg2LTh2LWFrcUdiU2lVQnVsOExsZ0dwN2tXdmwxbVVRWGxnVmhtTTZkYTNERlpLRm1hZmhBbHZzbkxXUDJ2WkYzZ1NRcHBKVGtYQ1ljd3NrSko5blhxZDM2WC1yc0k4?oc=5",
+      "source": "IIT Kharagpur STEP",
+      "publisher": "Indian Startup Times",
+      "region": "india",
+      "sectors": [
+        "Healthcare"
+      ],
       "kind": "incubator"
     },
     {
@@ -327,6 +393,20 @@
       "kind": "grant"
     },
     {
+      "id": "d03d3adef5a5",
+      "date": "2026-12-03",
+      "published": "2026-12-03T16:34:19+00:00",
+      "title": "BIRAC–RDI Fund selects first biotech startups, funds Anubal among winners",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMXlwVXVYMldEUm5KT0tQMXdGMFZiVTBJNXZybWtWSU12c2JXaVFZdzFKQTVJMmJUbUhlVGF6VjRGODg0aGN3Nnh3cTJwaHJFeWZnMHh0NWE0Ry12YnZwVnFhSDlWNzhocTlRMHA1T01xZVVpeXVYR2NBVklGZUk3TFlnbkxZZV9qNkd3SS1BSXBKU0d6WVQ2V1Y5bElEUFE4?oc=5",
+      "source": "RDI Fund",
+      "publisher": "FlipItMoney",
+      "region": "india",
+      "sectors": [
+        "Healthcare"
+      ],
+      "kind": "grant"
+    },
+    {
       "id": "aaccce2a152e",
       "date": "2026-12-03",
       "published": "2026-12-03T13:00:00+00:00",
@@ -350,6 +430,18 @@
       "sectors": [
         "Healthcare"
       ],
+      "kind": "grant"
+    },
+    {
+      "id": "ab1dd5624a48",
+      "date": "2026-12-03",
+      "published": "2026-12-03T12:01:00+00:00",
+      "title": "BIRAC Announces the First set of beneficiaries of the BIRAC-RDI Fund Under the INR 1 Lakh Crore RDI Initiative, committing INR 485.20 Cr",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fY0EyeV9XSHVEYXpkbmMzdThCNl9ZWWFVQ0owQkduU0pkYnNVLWNmbWJpRURYR3JsZ1BVcnhLTjJoTW9rMl9MM1FkNm5kUDFNTEJmb0NnZ2ZmTjk4eDZqNGUyMGZRakxS?oc=5",
+      "source": "RDI Fund",
+      "publisher": "www.pib.gov.in",
+      "region": "india",
+      "sectors": [],
       "kind": "grant"
     },
     {
@@ -586,68 +678,6 @@
       "region": "india",
       "sectors": [],
       "kind": "grant"
-    },
-    {
-      "id": "4dda32f7da2a",
-      "date": "2026-11-26",
-      "published": "2026-11-26T13:54:51+00:00",
-      "title": "Google for Startups Accelerator: Sovereign AI 2027",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVWdnbDJiU1Fza1Z4Q2NCb0dRMlg5cTJNbXRpUGkwMnQ1Z2dwcjZIRURvekRqekg4N1dVX2xQTWZIUmtSci16ZnJMYm55QnVtYUZDb1ZlWGhuSDNhY0Nsa0kxV1UzY0lhZ19XVEJoWWt5VW5fRHR1NXBiUl9ueUF6OENmcGU1LS1mUVYzQXRrRGd4RXc?oc=5",
-      "source": "Google for Startups Accelerator India",
-      "publisher": "Opportunity Desk",
-      "region": "india",
-      "sectors": [],
-      "kind": "accelerator"
-    },
-    {
-      "id": "fdf170fecf89",
-      "date": "2026-11-26",
-      "published": "2026-11-26T11:31:50+00:00",
-      "title": "Norwegian AI debt collection startup Audun raises $3M from Y Combinator and Alliance VC",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRlU5bzlmanNkV3FVQXVxOGxTaDA3djhMWEljbWZoZWF2UHF2OGtINE5YLVhmbVRnRUlrUjlLV0lpNlRpdDQ0X3JVSV9GeF83V3k1X0tzeGQtVjV0WkhuYWNiYkJDS1VOcmM3SF9VUXFiaEVDcUlIUG40X1IxM1NBYVdBRjJPdERaWUxka2ZOQWJUQjBSdWVMU1ZkaUZhQng4bVU2UGFjNlJHRUVvOVozY2w0S3pldw?oc=5",
-      "source": "Y Combinator India",
-      "publisher": "Tech Funding News",
-      "region": "india",
-      "sectors": [],
-      "kind": "accelerator"
-    },
-    {
-      "id": "4a417a47ef16",
-      "date": "2026-11-26",
-      "published": "2026-11-26T10:08:26+00:00",
-      "title": "16-year-old builds AI missile startup, secures over Rs 4 crore from Y Combinator: Who is Henrijs...",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPR0I0WU1WUXNwUnJPWUFCN1hLcnJKNzNUbDlMOXZYaHdBeGQ5dWdJWWNEMWstbnFRRjlJRVVtZnhQWm9nUzhoelNUX2xmWXNzX3J6OXdVdnNTU0pTQVZTSVZSTXhXMm82bzBZb0ZEQUg0TFpKS0pUekljYTJ6Z1FuYWNwT2FaU1BoWTBEVFpxVm5PZmQ4WEdMOVhRN1VucUpMWmlyYXNncFF0UFpHelhxVldBSU9GSFhudGQ1V2ZSUVEtV25qbXo1bHBKSFZBSjI5U1liS1pJZEM2bHRQcWVRcWVVUGhnZ0J3YUZkNlFmRmcyODVObGJSa0pR0gH_AUFVX3lxTFBLV2w0MnMwYTJHc2ZSaENWclpMcTUzMGdfNl9UVmdEMmo0WktPR0tHNVFXQUd2b0FmOWM5SXZsZEZ0RGxrQk44WUpUZ3hkM01EZWhuVTBDUGVUZ1YwUnhlTDBZOE94SkZmVGNNdWNJUk94UHh5WVR1cmJMRXk5X2dyYmtoSjBzV2pvMUlkZHpSRVdYYTVCb04xcW1VYkE4RXhaLU1KYzBsamV1eEI1V0tzQjJzdU13YlFLMmREUkZoQ1BaU3ZFWm5QSTZqaEVRb2MxOGZrekpOTS1ZQzluUGh1ckplMmZQOXVYbVhVbEFfQnVWdkV4VjVYcHdpeGlJYw?oc=5",
-      "source": "Y Combinator India",
-      "publisher": "Moneycontrol.com",
-      "region": "india",
-      "sectors": [],
-      "kind": "accelerator"
-    },
-    {
-      "id": "2961786224f3",
-      "date": "2026-11-26",
-      "published": "2026-11-26T03:18:00+00:00",
-      "title": "Y Combinator backs 16-year-old’s AI missile startup with $500,000",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQckdZOG43LTBSYnpkTDJFbXB5Mk83SkZscGc1Ym1mc2czRGJxdEtBdnp5a1BNajBJeHlxcXNWQnVYQkVIQWN3RjYzcllRaXdZZ3ZwamhXZU5oX0oxN0gySWdqbXl6VUhPc3NiaTl0amFnUVNNeFQwWGJNajlBc2ZMOWZCU3NBRWs3VGNsbnltRGhEelNtU2h4amMyVVF3blU?oc=5",
-      "source": "Y Combinator India",
-      "publisher": "Superpower Daily",
-      "region": "india",
-      "sectors": [],
-      "kind": "accelerator"
-    },
-    {
-      "id": "947f50b30b12",
-      "date": "2026-11-26",
-      "published": "2026-11-26T02:50:00+00:00",
-      "title": "16-year-old drops out of school to build an AI startup, raises Rs 4.4 crore from Y Combinator",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTzIwZFJ3Y3hfbHRXX0tCZFpmNGk3NUxmY1hfTFRVMEZ3VWdYcDV4SXlMQVh2S1k3RFNJeVBQWXNINTBESEtNR1BUemRKTWRwOXZ4ekIzTkRTRktsNlgwMWNPOTdKTFFtdzlEMVY5SF80emo1SWlZNHBwWnhiMEFRYlRJc3J4VU92MEpFRDJJczM1QkxteGZWUjRoU3pZNl9LRHZEMEd2Nk5wWHRLY3lHZ0NJTU4td3lBWXdNWjBHWDVVb3NKYWdTamlRb1ZRdWFCLW1JNEVQb1pTOFl2V3ZGbDFpMURVdTM4NU1ib1BiMA?oc=5",
-      "source": "Y Combinator India",
-      "publisher": "Education Times",
-      "region": "india",
-      "sectors": [
-        "Education"
-      ],
-      "kind": "accelerator"
     }
   ]
 }
