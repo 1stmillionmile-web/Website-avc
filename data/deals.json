@@ -2,6 +2,339 @@
   "schema": 1,
   "deals": [
     {
+      "id": "tbx-2026-12-11",
+      "date": "2026-12-11",
+      "startup": "TBX",
+      "website": "",
+      "sector": "Financial Services",
+      "industry": "Banking infrastructure",
+      "stage": "Undisclosed",
+      "amount": "$30 million",
+      "amount_inr_cr": 264.0,
+      "investors": [
+        "Unbound"
+      ],
+      "lead_investor": "Unbound",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "The Economic Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOS1ptbllCTEdWSVUzYTEyRVhpTEtpRXllZnNPdmZVMjR0RFZJS3J4b1RSUWVKOWZ0Y0pfYnpqXzFCSW1RbU1fOTY2LWxyOGlQeF9qcWg5QlZub2VwWkRjMkNOaDBVMnBzbFR5MjdOMW14Nk1SMURkbU5QLWtWcWJtdzlHNnJNai1oY3dySmF2aE92ZWZUbDlKUzQtUnVTWGdsS0Eyd2loQVlia3YwalN4R0k0Wjd0ZFRyVTlNWTlGU082OTRmS0RSLXBUYjQ2Wk5TakpuNTlyOXF2Q2VQS2hQbkFRbW9xNVJDWE1uOG5RWTk?oc=5",
+      "sources": [
+        {
+          "name": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOS1ptbllCTEdWSVUzYTEyRVhpTEtpRXllZnNPdmZVMjR0RFZJS3J4b1RSUWVKOWZ0Y0pfYnpqXzFCSW1RbU1fOTY2LWxyOGlQeF9qcWg5QlZub2VwWkRjMkNOaDBVMnBzbFR5MjdOMW14Nk1SMURkbU5QLWtWcWJtdzlHNnJNai1oY3dySmF2aE92ZWZUbDlKUzQtUnVTWGdsS0Eyd2loQVlia3YwalN4R0k0Wjd0ZFRyVTlNWTlGU082OTRmS0RSLXBUYjQ2Wk5TakpuNTlyOXF2Q2VQS2hQbkFRbW9xNVJDWE1uOG5RWTk?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-11"
+    },
+    {
+      "id": "ninjacart-2026-12-10",
+      "date": "2026-12-10",
+      "startup": "Ninjacart",
+      "website": "",
+      "sector": "Agriculture",
+      "industry": "Agritech platform",
+      "stage": "Undisclosed",
+      "amount": "₹57.3 Cr",
+      "amount_inr_cr": 57.3,
+      "investors": [
+        "Flipkart"
+      ],
+      "lead_investor": "Flipkart",
+      "founders": "",
+      "valuation": "$700 Mn",
+      "country": "India",
+      "region": "india",
+      "source": "Inc42",
+      "source_url": "https://inc42.com/buzz/ninjacart-raises-6-mn-from-flipkart-at-700-mn-valuation/",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/ninjacart-raises-6-mn-from-flipkart-at-700-mn-valuation/"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/exclusive/exclusive-flipkart-set-to-invest-in-ninjacart-at-700-mn-valuation-12894241"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-11"
+    },
+    {
+      "id": "frido-2026-12-10",
+      "date": "2026-12-10",
+      "startup": "Frido",
+      "website": "",
+      "sector": "Healthcare",
+      "industry": "Consumer health products",
+      "stage": "Undisclosed",
+      "amount": "₹250 Cr",
+      "amount_inr_cr": 250.0,
+      "investors": [
+        "Claypond Capital",
+        "Manipal Education & Medical Group (MEMG)",
+        "OrbiMed"
+      ],
+      "lead_investor": "Claypond Capital",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Inc42",
+      "source_url": "https://inc42.com/buzz/frido-raises-%e2%82%b9250-cr-to-expand-product-portfolio-retail-footprint/",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/frido-raises-%e2%82%b9250-cr-to-expand-product-portfolio-retail-footprint/"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/frido-raises-rs-250-cr-from-claypond-capital-and-orbimed-12896818"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-11"
+    },
+    {
+      "id": "agentphone-2026-12-10",
+      "date": "2026-12-10",
+      "startup": "AgentPhone",
+      "website": "",
+      "sector": "Deeptech",
+      "industry": "AI infrastructure platform",
+      "stage": "Seed",
+      "amount": "$4.5 Mn",
+      "amount_inr_cr": 39.6,
+      "investors": [
+        "Robinhood Ventures",
+        "Swift Ventures",
+        "Y Combinator (YC)",
+        "Pioneer Fund",
+        "Rebel Fund"
+      ],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Entrackr",
+      "source_url": "https://entrackr.com/snippets/agentphone-raises-45-mn-in-seed-round-12896753",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/agentphone-raises-45-mn-in-seed-round-12896753"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-11"
+    },
+    {
+      "id": "grokalp-h2cnt-2026-12-10",
+      "date": "2026-12-10",
+      "startup": "GroKalp H2CNT",
+      "website": "",
+      "sector": "Deeptech",
+      "industry": "Battery materials deeptech",
+      "stage": "Seed",
+      "amount": "₹6.3 Cr",
+      "amount_inr_cr": 6.3,
+      "investors": [
+        "YourNest Venture Capital",
+        "FITT, IIT Delhi"
+      ],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Entrackr",
+      "source_url": "https://entrackr.com/snippets/yournest-invests-rs-6-cr-in-battery-materials-startup-grokalp-h2cnt-12893603",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/yournest-invests-rs-6-cr-in-battery-materials-startup-grokalp-h2cnt-12893603"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-11"
+    },
+    {
+      "id": "atomcrest-2026-12-10",
+      "date": "2026-12-10",
+      "startup": "AtomCrest",
+      "website": "",
+      "sector": "Deeptech",
+      "industry": "Manufacturing defect detection",
+      "stage": "Pre-seed",
+      "amount": "₹10 Cr",
+      "amount_inr_cr": 10.0,
+      "investors": [
+        "Speciale Invest",
+        "IIMA Ventures",
+        "R Narayan",
+        "Srivenkata Subramanian Narasimhan",
+        "Tanay Desai",
+        "Chaitanya Hegde",
+        "Parth Mehta"
+      ],
+      "lead_investor": "Speciale Invest",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Entrackr",
+      "source_url": "https://entrackr.com/snippets/atomcrest-raises-rs-10-cr-in-pre-seed-round-led-by-speciale-invest-12888520",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/atomcrest-raises-rs-10-cr-in-pre-seed-round-led-by-speciale-invest-12888520"
+        },
+        {
+          "name": "electronics.economictimes.indiatimes.com",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNd0N6RGtaOTVIcC1Yd3dpWXVOeTJOdHp3WmhjRHl1VWIzdDZZVWZoQ1VMSzFCdXJCamdJZXlzcEQ5Y3RnME1fWlRTd2RYRE9kUkNIdUlfQi1BUy1OZ0huLWNrcV9FeTRWVzhQVGNseE5WaDlzcjI4Q3l6aU5HYXM5OXlZZVZxWEpKcWhTUVRlMlVXMUM5ZWlmMFpRU3FmLWpaTXR3N0JTbE1HMGROZGRxQmVEQUdIQ0tYZUZTX1pNSkRnMk5xa3BnMm1BSko5YnpUYUxsN2toVmxxWmpWSm01ZkRKekpfSHhJ0gHoAUFVX3lxTE13Q3pEa1o5NUhwLVh3d2lZdU55Mk50endaaGNEeXVVYjN0NllVZmhDVUxLMUJ1ckJqZ0lleXNwRDljdGcwTV9aVFN3ZFhET2RSQ0h1SV9CLUFTLU5nSG4tY2txX0V5NFZXOFBUY2x4TlZoOXNyMjhDeXppTkdhczk5eVllVnFYSkpxaFNRVGUyVVcxQzllaWYwWlFTcWYtalpNdHc3QlNsTUcwZE5kZHFCZURBR0hDS1hlRlNfWk1KRGcyTnFrcGcybUFKSjlielRhTGw3a2hWbHFaalZKbTVmREp6Sl9IeEk?oc=5"
+        },
+        {
+          "name": "Dailyhunt",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPV3BOV0FMa1dFRGcxSlZnNExKeDNSNy1mNGNQVUxVUTBCaEJ5Ylg5b21JT2R2YTRxeTYxVC1MdDZYcVY3Tk1LbXAwVy0wV2RfU1hLQng2UlUxWmpYdXJMY2RvZWpPX0dQbktLZlJGSlpUNWw1OHFtM2RWdmhVY09oT0FWYURpelk0cjVWRThHQTNUaWRDWVdCUGFaOTh2cVAyVmhiRWpaYTVrcjc0cWZUMUdHb0tkZnNTSktMMDhlWG81WFFHRzRjTmI0TG14LU1iM3IzSm5vT2dJTVRuRG1CcTMwZ2dZLU53anZxNEh3?oc=5"
+        },
+        {
+          "name": "bwdisrupt",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSDZJNmVjY2lRa2VRelVvdGVhdFg1Q0RpT0MwUFhJZnFYek0xZ3JZVnRhQWFZTlE5QnJfR2J3R0NTSGk5SFBzZzR0Y2ZIZlNuRE4tTlduRnFXdGdkVE5TUTc4QTVfSUNJbHotaERySDVPM2xQbVlhRXQ3cGdCczg3VjhMUEwycEZDYzNaWktsWTVPOEY1TXFyc1RfeFhRR2ZSbUdEcDNtOUY4dms?oc=5"
+        },
+        {
+          "name": "CXO Digitalpulse",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbkpoSzZPTno1NldjMG82UjctaXExbk0tc3ZRc3NNNllkT05YWkw3dEpFdkp1V2F0TE13NE9VSWF0c0VTd3RSNUsxMUZFUUpBLVVmcG1laEFXS0xBWTd1OFdhR0tMYWxlSWZDdTVFWnlNdFBDcGRtN1hOVzhKWllDNVZmSGVwSVdfMDhMM2NuaVFaQjd4Q2J3cWFTTWllVEtJSmtZZ2tvV0lGc0Y2aUxr?oc=5"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVkUtOTAwWHMxZ1ExYmlHU3dwUGVGemtLS1lGVkxQWjdPeUUtenFqeHBMYTNmUTJ2RzNab1pYd2lVNHNJMlA5dzQ3VFdDelcxXzVWWFNmQlFxc2h2Mm9IY3RyN1BBZXdzalNZMjAzZFJZT1Z6ZThDaTBRaUc0a21sZkVEN0tadkJBcGlGRlhwRWtxX1hyajNQOTFENmFIZnNZcHdVTlplMGhibnlIcEtqNnhFcTdkRlVPZGJid1pXb1hIeDVrX3RpY0hScGM4LXZBWkxRRkZ3MXZwLU5JZkpDeWdWMjR3bzDSAecBQVVfeXFMUFZFLTkwMFhzMWdRMWJpR1N3cFBlRnprS0tZRlZMUFo3T3lFLXpxanhwTGEzZlEydkczWm9aWHdpVTRzSTJQOXc0N1RXQ3pXMV81VlhTZkJRcXNodjJvSGN0cjdQQWV3c2pTWTIwM2RSWU9WemU4Q2kwUWlHNGttbGZFRDdLWnZCQXBpRkZYcEVrcV9YcmozUDkxRDZhSGZzWXB3VU5aZTBoYm55SHBLajZ4RXE3ZEZVT2RiYndaV29YSHg1a190aWNIUnBjOC12QVpMUUZGdzF2cC1OSWZKQ3lnVjI0d28w?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-11"
+    },
+    {
+      "id": "freshleaf-tea-2026-12-10",
+      "date": "2026-12-10",
+      "startup": "Freshleaf Tea",
+      "website": "",
+      "sector": "Consumer",
+      "industry": "Tea brand",
+      "stage": "Seed",
+      "amount": "₹1 Cr",
+      "amount_inr_cr": 1.0,
+      "investors": [
+        "Mount Judi India Micro Fund",
+        "Inflection Point Ventures (IPV)",
+        "Growth91",
+        "Growth Sense Venture Fund"
+      ],
+      "lead_investor": "Mount Judi India Micro Fund",
+      "founders": "Balkirat Singh, Muneet Arora",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Entrackr",
+      "source_url": "https://entrackr.com/snippets/freshleaf-tea-raises-seed-funding-led-by-mount-judi-india-micro-fund-12888515",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/freshleaf-tea-raises-seed-funding-led-by-mount-judi-india-micro-fund-12888515"
+        },
+        {
+          "name": "bwdisrupt",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa0E4QllPeEp4LU5QTFpScjVycWdRRmhqa3IyTGo1cC1reENUeHEzc0p2ZkE4SURtZUVsTlZuY0REaWE1Z29Va2QyZDZZd2daM3VEZ2tHajlob2JybERUcXBaQmt3TWZ6T0RDV1p0S3JQVTNtZDMydUVaSkZUZnNWVEZrNmV2TGFLd1VmemFuMWd3MTAzVS1jaGRjRHFFYUlKS2lTckNNNWRWdUNSS2FZZl9ERmJOUVpXdTNj?oc=5"
+        },
+        {
+          "name": "Newspatrolling.com",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMVRuRWh0dG16X2o1dmJUb2xMc0FaLVdyMzZxVjVUY3dsX1JHT29COEJ0VWpHcEdPUFhVOGRabzVzTmFWRnowajM0OE1hUTBKaWpKclA4djkwdUZGSEhJXzU2QXZickdteFI2U1I4VXhLYTQ4aHhld0MtWFdCbldpc3FvZkZLVm56VTB2SUdiTFU0WXRhWnc3bWJUYTRmZWVGMVkxMlRrX0NEVGN6R1Jad09QYUZBdHFBN1RhUUhIblplaGktNjlHazNlRWN6UVpWUXVqYy15NlQ?oc=5"
+        },
+        {
+          "name": "Dealroom",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTmxYVzFaZnlNZTJOX2ZTYVpOaFprbklncU5xbUpKc3FoNjZ1M1RvZ1VHQVpnalVFS1BKcThCUkJWa0pzNlZWN2JJemNRMkZfWld1NExiWkYzVWs3T2VWSGlEbXZ2ekRYWm9CM1NBOXg2RnItUzNCSlVaTnNMUUpXQl9tWFZkSUUyWkEweXYyckc0RU1S?oc=5"
+        },
+        {
+          "name": "Indian Startup News",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPai1VZXR2VUhyTjVrVjlxVnNBQUdHeEtSdGhXczROaWFoUGlraGJTTzliWlhON2Jtbk1xOU5mbVhYM1hNRnVSTWQ4bmV3S0RCQjVYSkxMZEIwU1hOSXhFRkRfaVJoVEQ5bDZpMmRmejVxT1JULWJ3NlVwQzNUOFJaWHk1X0Y0MGxtY2c2TldmdWRSMmJqM1dMT1FyZzlCVUs0QjdlWm1FeExkUzdidTJDRkJPZHZKMmVGVW5YQXZEYmpiY2tjQnVPbUdmMUlqb3d0RkhySkVR0gHWAUFVX3lxTE9qLVVldHZVSHJONWtWOXFWc0FBR0d4S1J0aFdzNE5pYWhQaWtoYlNPOWJaWE43Ym1uTXE5TmZtWFgzWE1GdVJNZDhuZXdLREJCNVhKTExkQjBTWE5JeEVGRF9pUmhURDlsNmkyZGZ6NXFPUlQtYnc2VXBDM1Q4UlpYeTVfRjQwbG1jZzZOV2Z1ZFIyYmozV0xPUXJnOUJVSzRCN2VabUV4TGRTN2J1MkNGQk9kdkoyZUZVblhBdkRiamJja2NCdU9tR2YxSWpvd3RGSHJKRVE?oc=5"
+        },
+        {
+          "name": "Indian Retailer",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQUJNUmFUek5wZVBpbEx3RkN1STZ5QlA4Y3VKOUlhVkdYc3VXRDdoaUI0OVZjaDZ6b1gxT2dQMHF6NlFIREtmZzNmZEQ1NGYxRlRHSUNQWWRNdVdsbEhpd0NOSll2dmNlb0hvU3hYaExrRFQ4VHRNSnRmcWhRbEZodE53MGZudXdzR1k5SDV1dS1YaXNNUzJER3VxTVBvQ1J4VEwwUw?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-11"
+    },
+    {
+      "id": "the-healthy-binge-2026-12-10",
+      "date": "2026-12-10",
+      "startup": "The Healthy Binge",
+      "website": "",
+      "sector": "Consumer",
+      "industry": "Healthy snacking brand",
+      "stage": "Seed",
+      "amount": "₹7.5 Cr",
+      "amount_inr_cr": 7.5,
+      "investors": [
+        "Avacado LLC"
+      ],
+      "lead_investor": "Avacado LLC",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Entrackr",
+      "source_url": "https://entrackr.com/snippets/the-healthy-binge-raises-rs-75-cr-in-seed-round-led-by-avacado-llc-12882345",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/the-healthy-binge-raises-rs-75-cr-in-seed-round-led-by-avacado-llc-12882345"
+        },
+        {
+          "name": "Indian Startup Times",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ1FIX0hqSVJQbDhwN3FIdjVpTDlxdnFQd0g4YjBrZW4wbEFZWE52Y21yLTZSa1NLSDFuM0g2NmZDNy1xYWRZZE1mZEhDT0ctYTlfUnl3V3ItV0ZmWlFXa2FIWTBtTUNmUDRSdkNUbzBmcGpRQlRsbU53V05xbF94c3VSUThWZDh2TTVzbnUtdWI0Mi1idE9FR21INndyeHpGM1hMdjMxUVdHdXN5ZFdVZEZ5dzhVUnBpT1VF?oc=5"
+        },
+        {
+          "name": "Dailyhunt",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSXhPVHRaeW9UUG1UV2JhcEtMM3RGMGx2bzF3YzVlLTFjQkVoMHdzLUZlTVhjZ2dIUjBZakZLbWFIZWpEdW9aNE5La1N1WTkzMm51R0NpV01HcExjZ1lLZ0x0M24tSFFha1I2SjFDeDYtUUVXbmpUa3RLTWxkU3FCWHB6N2xPTjJuT2JrcDdReWNnWjNBbE1vUEUwVEJqSFRCZHI4cU1CMFpXc3QxT0NSNlpHR1BSX1Znb0VEQ3paUzJCLWQ3VW44dDFYa1hjY2NwYWxFbWs5MG9VbFNpcXpMU1pybUNYY1laOVBDalVXUnM?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-11"
+    },
+    {
+      "id": "grokalp-2026-12-10",
+      "date": "2026-12-10",
+      "startup": "GroKalp",
+      "website": "",
+      "sector": "Sustainability",
+      "industry": "Battery materials technology",
+      "stage": "Seed",
+      "amount": "$680K",
+      "amount_inr_cr": 5.98,
+      "investors": [
+        "YourNest"
+      ],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Dealroom",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWnNVakJFLXFfUjNJLW90ZXJnS20xamZ3aWx5Ym5tcERsdkNsWWxiendULXJiZEdHY2FXRFBBZU1zWGdmM3pzdWJsLU0tOFkzazZxeU1JQjZTSEJyNlU5eHJuUXFlMWZYNnBZZUVCT2UxQzgtc1ZBVlJtT0hoZk1DcGJiU1ZyU3FJOVRyT05DSWIwb3daaU9nMUNvRF9Nam5ieDdR?oc=5",
+      "sources": [
+        {
+          "name": "Dealroom",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWnNVakJFLXFfUjNJLW90ZXJnS20xamZ3aWx5Ym5tcERsdkNsWWxiendULXJiZEdHY2FXRFBBZU1zWGdmM3pzdWJsLU0tOFkzazZxeU1JQjZTSEJyNlU5eHJuUXFlMWZYNnBZZUVCT2UxQzgtc1ZBVlJtT0hoZk1DcGJiU1ZyU3FJOVRyT05DSWIwb3daaU9nMUNvRF9Nam5ieDdR?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-11"
+    },
+    {
       "id": "oolka-2026-12-10",
       "date": "2026-12-10",
       "startup": "Oolka",
@@ -13,7 +346,11 @@
       "amount_inr_cr": 396.0,
       "investors": [
         "Bessemer Venture Partners",
-        "Prosus"
+        "Prosus",
+        "Prosus Ventures",
+        "Accel",
+        "Lightspeed",
+        "Z47"
       ],
       "lead_investor": "Bessemer Venture Partners",
       "founders": "",
@@ -30,6 +367,30 @@
         {
           "name": "Mint Companies",
           "url": "https://www.livemint.com/companies/oolka-raises-45-mn-led-by-bessemer-prosus-to-expand-ai-led-financial-services-11796806389237.html"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/oolka-secures-45-mn-to-expand-ai-led-credit-and-personal-finance-services/"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/news/oolka-raises-45-mn-in-series-b-round-led-by-bessemer-12882364"
+        },
+        {
+          "name": "Digg",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE52WW9Bc1Y3MWhoZUxiNWFmcEp3YnlhNE96MjNlSG1LN2dlNVhHZm9SdHJtRTRleDFVZDVHMFB3TklWQkk0?oc=5"
+        },
+        {
+          "name": "MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN19qQUwyeTU1NlVzaHgyNEhEbUhPckR6WVZYbGZPazZQQ3FRek1sYlNJei0yb1h1WUFsTGhYNjNJWnhuWk9oZG5TVFExVmVkR3R4RDY4cjZvUGZSTDczaUxsQVRqbVZYanozOGNVZzUtdjFmQnNUeEZNN2N5MTZraHAzSWZnVmlrMjY5OFJaeWZiYWRqSGVZRFFB?oc=5"
+        },
+        {
+          "name": "bwdisrupt",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzJtQVd0aEFOcndWN0x5a3Zaa3VjdGpXVVROdkU2bzE4bG9tRUFhQVFEMlNHWm92NDdBRkRLbjVCQWU1MHB5RTU3WG9kY0lUMUdJbmhhOVp1WmZqd004VFIwc0paQ0tvbTBLdlQ1SF9kZmZFa2t1c25mOTRGUUVEVkZNd0dwM0VMeUxTTzJyX3h4ZE5WV2dSWF83enotNFd4c0RMZmpDMWRsREdsUWdZRUJaQjYwT1B3?oc=5"
+        },
+        {
+          "name": "Ventureburn",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6X2RJVHNnMWJuTmZTdFFraGgxeklRa0gwcE9qeGFSYTlTRDAwUEtUNnVwLXZLbmZSbzZDN3BsSURpV0NvNjFhVkt6cEJUelVhRXpxbXJ4bTBBNS16TWVCZ2RHZU83ak5kc01VcEFOVGJNRk14M1dUZGV4ZXJiRlHSAX9BVV95cUxQel9kSVRzZzFibk5mU3RRa2hoMXpJUWtIMHBPanhhUmE5U0QwMFBLVDZ1cC12S25mUm82QzdwbElEaVdDbzYxYVZLenBCVHpVYUV6cW1yeG0wQTUtek1lQmdkR2VPN2pOZHNNVXBBTlRiTUZNeDNXVGRleGVyYkZR?oc=5"
         }
       ],
       "check": false,
@@ -47,7 +408,8 @@
       "amount_inr_cr": 79.2,
       "investors": [
         "General Catalyst",
-        "Nexus Venture Partners"
+        "Nexus Venture Partners",
+        "Vicus Ventures"
       ],
       "lead_investor": "General Catalyst",
       "founders": "",
@@ -68,6 +430,26 @@
         {
           "name": "YourStory.com",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbjA4WE15bTBKX3k5YWlBRURpQkloeGsyTE9rYTFzbHRRcDVNbXFENC1obGZ0WmN0NmcxeGV2UHRUR25OTkNTVi1SMXp4cExLSW5HeWF1QW4yVWpjZjltOE54VTFLT2pOeUtmZnJ4NGZtUUozLUZoa0pGZlZRTGIxdmlJSF8zUUw3b2czYmtfYk5ub1BnZkpfb2k2N05tN21K?oc=5"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/curium-raises-9-mn-seed-round-led-by-general-catalyst-and-nexus-venture-partners-12882417"
+        },
+        {
+          "name": "Indian Startup Times",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRDNWbm91ZFdlTGtXM1VwV1ZvUVVDYUVlZ1dod28zU1NNSmI2a3Q5YlRjRDhHR3hobW1TdUpDNWJnTE5WQXNyMnVKMEFHQWNFYllNZkJjQll0VGZrQ1lqRVpzdmRHc2ZVSG12RTR6Yy1MZnhBRlNNNFJPVnNOYlVIc001V3NLMGoyOXdLWWcybjQ4dUsyRXdRZEl5bHg1dWlVVjRyaDRRRFhKQ3JaSjZtRGxrUXo0Tk5WZWM0LXY3N3VOSWUtczlqd0Vhbw?oc=5"
+        },
+        {
+          "name": "ET Entrepreneur",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUjdPQ0VJY2xENW85YWFrR2tOdmNEZUMwZ0dJOEg0b1FfYjlzUFJ5aTllSkU4ZzhISFB3OEZYMVpFSjFlVGFiMTRKaXFFUFFQeG9KM0hOVURQd1FyblFOLTcydUh6ZWNqSkl1bTA2VExETjdLcHhESTBEZlhyREZXaVRvUHVYM3ZWeHVmTjJ0UUFHOXlJUU9sLTFoTVdxeFVwNXhCVTR0OEFxUXVWNWtzSm9GWUp1Q19IZmk3Ty1MdDgxck1GQVJsRkwyVVpLcVpOaUlxUXBFY1QwbmNieWhjYXJ5TDFyQdIB6wFBVV95cUxOQVlHQ1FHZk0wLVpMYjkyR1k3bFhERVhHSl8ybVBOMzItR3hRakZxQWhzd0c5aEFnTG8zTTFoeDNLdWZNa0hqM1I5OEpaN1hiN3lsblNwNVJ1UjA5MFUtOG95RVB1Zmk5djdqWGJqVXpLUUNuUFk2Zzhielh5ODRkdWZPVExWZEh4VGpVemNsT253RjFsM1RZVkVETUcxTlpPVEdaRHZYdk9kbU1CbjlqZ19DTkd0aGJPQkZOeDdrUkxESGFFMHFtZi1HR0h5ZWREYUUxN3dzVG9WTTdMZFQ0ZGdZemhncFRGeHNR?oc=5"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdVlNSDNYWU5sQnVBRXRubTc1ZzlLdzFTblZjSENzb3lNZ3VmXy1mWmVzdXhwdERxN3FabmpKSlF1a0YtVWppdHp5VTZ3M2cwamc3THNiZURwdWJNOVVwbmx5OGRGUTA3TVFEM0pwOU1LSlJUaGdaNFNJUnFzbi1IMU5Zelk0LUlYX3B2cFVldzRoY0hXaV9iTkN6WTc4eUQxZjlfb2FtNXVUaVNWeW5JVEtxYTZZVFFXYnh30gG7AUFVX3lxTE11WU1IM1hZTmxCdUFFdG5tNzVnOUt3MVNuVmNIQ3NveU1ndWZfLWZaZXN1eHB0RHE3cVpuakpKUXVrRi1Vaml0enlVNnczZzBqZzdMc2JlRHB1Yk05VXBubHk4ZEZRMDdNUUQzSnA5TUtKUlRoZ1o0U0lScXNuLUgxTll6WTQtSVhfcHZwVWV3NGhjSFdpX2JOQ3pZNzh5RDFmOV9vYW01dVRpU1Z5bklUS3FhNllUUVdieHc?oc=5"
+        },
+        {
+          "name": "Indian Startup News",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNVJUamc0UXRqZVZDYTJYWW5jMGU2WmZMbFVzbmRhNkxURmxxZVdndWY1YjRxSUNkUmlETWJqc2tteXRHNGRsSXN5VHpCZms3NlNheWk4YzFiUWtPSU16b3F6YnE0eE1XZTNiaS1zVEhWLWRNOEVWUW9ja0hacG92QXRYaVpaeTlEUjEzOWFqa3lVNFhrbGxNSmwxLU9uOWhmTFljY3BFQnFkSFBkcUNvRmtQdXlVWmpaSF9GdFdhUm1WOGdLSXRTNVg2aUJvN03SAc8BQVVfeXFMTTVSVGpnNFF0amVWQ2EyWFluYzBlNlpmTGxVc25kYTZMVEZscWVXZ3VmNWI0cUlDZFJpRE1ianNrbXl0RzRkbElzeVR6QmZrNzZTYXlpOGMxYlFrT0lNem9xemJxNHhNV2UzYmktc1RIVi1kTThFVlFvY2tIWnBvdkF0WGlaWnk5RFIxMzlhamt5VTRYa2xsTUpsMS1PbjloZkxZY2NwRUJxZEhQZHFDb0ZrUHV5VVpqWkhfRnRXYVJtVjhnS0l0UzVYNmlCbzdN?oc=5"
         }
       ],
       "check": false,
@@ -130,7 +512,7 @@
       ],
       "lead_investor": "Rainmatter",
       "founders": "",
-      "valuation": "",
+      "valuation": "₹210 Cr",
       "country": "India",
       "region": "india",
       "source": "Entrackr",
@@ -143,6 +525,10 @@
         {
           "name": "Indian Retailer",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlVGYXhqOTdoMHBKSDdvSzlsQVJfQm1XbklPYXhKSUQ4RFFGazFiWi1DUUZjaElOR1VXdWU0bnRmZ3RzZzl6MHNKUmpFUE1OS21VNWw5S0F2N29HUWl5VFUyQzhkV0lSQm1uNHg0Snl1c1JSUVhrRXJmTDIwejh3Zy1IMEdrblU1MFdIZnBJZmFLNmlscVpDLUlnblliLUtTV1VPSHI5X3RSVHhfcG5YSTI4akY?oc=5"
+        },
+        {
+          "name": "D2c Insider Pulse",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaklZMXdjN3E4Rk9oUmNpcjVnVFpMTVhrVVpKTWtULWJ4TGt1TXVJaTZMUUtjcmtMeElBNGx4dGE3OHNhS2ZJSDhSZDlwNnFLeUxZbXNHOU9SYzUta0pJN3Yxb05Ja3pmNDlCZnYzSk0yN0pmVWItUUcyVWQ2bEVNdjRDeklfaEdUTU5JQzJma0dLeEdFQUwtOUhxcnBSN19aRTFEUjd5N0h1aXJGZDNXNVRwMGgyS1dxeDEtZktYb1ZiUkt0ZkVtaXhna0hVVUduX1p4UGNR?oc=5"
         }
       ],
       "check": false,
@@ -158,7 +544,10 @@
       "stage": "Pre-seed",
       "amount": "₹2 crore",
       "amount_inr_cr": 2.0,
-      "investors": [],
+      "investors": [
+        "MudhalVC",
+        "Mudhal Partners"
+      ],
       "lead_investor": "",
       "founders": "",
       "valuation": "",
@@ -170,6 +559,18 @@
         {
           "name": "The Times of India",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRnE1VEEwZXJrS0QxNDduSlZremRfQml1NzFZNWZVa3NESElLWC1pM181Z09oQnI1UUZUM1ItT2NVVFNQUUtmdjBSS3JLT3lBbFY0QnhIWmtsQTFhcUd4dmpvRzFzaklvSmxmRlpCeHI1TTFGS3JFaVluU0l5SjJDc2tneWNDelJTN21Nb1JCM19sS2tIc1pkVkI5Z1ZjUGJCNzBQSXh3R3F4MGRQRFBiR2xTMks1S3M1S1pONFhsVWxzaFFoMnkyelRPd3dKekXSAdQBQVVfeXFMT3c2Q3M4aXFKRkpNa1QxZ2NfQzdFbTFJaUt5M0JLRW11UzR1TXdCYkppRXp1SEc1Z3A3WVJDRDdYZ2p4SjFtSjZaajFwdFFDajlzclFORU9yb1pCSmZoNnJYMF9LaVhUMzY2aE0xNzdPdGNJZ1NidjlENUhEM00yUURnWU1mYjVNcXl0VTROVmxkbEFnUHI4MUtGMjJTZmFQSjR4QldBakl0bG9XXzUySzh5TVIza3psdTUybFV4amFjS1FfVGw3X1Q3c0dNbUZoYkZkc3k?oc=5"
+        },
+        {
+          "name": "Indian Retailer",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeEgyVy1pNkR1dTk3VXdMRWt3eVU4ek8yWS05cFI2bENUUlhWOUlZZk1zWWRoVGV6Y2VRdGpORE1VbnB0WTFmQjBSSDlhRzlBYUEwT29tMnZjUVRjb0ZJM2lWQUlXZlNxTDNYVGNlLVJKU3FTeFZnd2tRcE1SNEppRWVLQ01ISGgyR3lteTI5b09PWU85dGNneHhRSmloWkE2TGs0?oc=5"
+        },
+        {
+          "name": "D2c Insider Pulse",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTklEWTJqcU5XbjdCUGdUTFMtWGg3Sy11bFI3dEszc1NjcXZrVzBXVTdOSzJVQm9OY0dBcVVvY2w4RktfWldodmVJZkZNT2dkQlRZcFJhOG9uUEZIcWJiYTIzdnZFQTNWNGRGc3BFNk1fNVRya3JkMEU5YzNRSkNSME9Wb0pTSHk1Z1hleGMxOTd4d3RvUUttQkF6UDlyZHN2V2dGQzlwSzkwUmZsUklkYkZB?oc=5"
+        },
+        {
+          "name": "bwdisrupt",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVG9ELUt6MGZtcVo4dEptZEFPMHRXV0V3SGU4ZnJUSHhDeHlrRkZsNUNDUGd0cUl3amthME1SNTU0UGVsX3lacUgxRUJ0d3Z6WUdQd1JubnRaZUVZY09BWkpsWlFSZVdpOG93ZHZvSTAtUURHenpHTEtSV2dzeXR0YTdpMS1JaWl0VWVWd0xYZmZGcl8zanpxY1hDWHB2d05PcVhYQTd4Yi1GVmd2SXl1dHVyell4dXRtZjV0MTdtRHlQbWNocTFqOA?oc=5"
         }
       ],
       "check": false,
@@ -242,7 +643,8 @@
       "investors": [
         "Vertex Ventures SEA & India",
         "Vertex Ventures Southeast Asia & India",
-        "Prime Venture Partners"
+        "Prime Venture Partners",
+        "Vertex Ventures"
       ],
       "lead_investor": "Vertex Ventures SEA & India",
       "founders": "",
@@ -279,10 +681,71 @@
         {
           "name": "YourStory.com",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU25kOWJ3SWNmZ2RXdWp3aEZ0TVJjMmJiTXZjbW84V2tGa2RVQW1OSVZuY1VkeWdwY0haWjZwWlRLRWMwalJHcmlYUFBrOTNzVTBoaXU5WnpOOGZEeHgwNmo3RVhCb3pCOWI1aEFreWVyXy1yVjBnTnZpMk9WWWdPVFV0OTk0MlhqZ0NacmNlcFVXSi00eWQ3dWFJdUg2ZG8?oc=5"
+        },
+        {
+          "name": "D2c Insider Pulse",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORk5PSm10Z1BhRkFWN212R2hKTUdBZkk1NHBDVl9saVZCdjJKX3YxM2NnbjdkNmY5aEVYTlRySVg1d2MzekgzR2JWQlhZVDRGMk1LRGk5cUktcTlYUTVYbFBpbHYtTXUyNzUyTDhVejBHUE1rbWVqWkVDNXcwbmV4NlB1Vk5lM1E3OVRlUGc5c2NLZXVkeDQzbHNGQ0taeDE1akxHRGZJMnZoV18xcVNoYWlpbkVrU2wyZHhlVzJLaFNMWkRSZkJGNUd1M3hDVHFsaXFsUg?oc=5"
         }
       ],
       "check": false,
       "added": "2026-12-09"
+    },
+    {
+      "id": "thinkmetal-2026-12-08",
+      "date": "2026-12-08",
+      "startup": "ThinkMetal",
+      "website": "",
+      "sector": "Deeptech",
+      "industry": "Metal 3D printing technology",
+      "stage": "Grant",
+      "amount": "₹6.7 Crore",
+      "amount_inr_cr": 6.7,
+      "investors": [],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Sahyadri Startups",
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZVFpZTlkSm9vSXpaNDJBMkdmSHZ2b0dYTGZsU0NpNzNTQWVITkZRMVdpTGpmUHJLN0ZpYXpmd1hheUlISXJXR3BaZ19zSDZYSHlIUFhWanFpRGtqZWtDblh4eFVuN0pQLVdVY3FyLWNENHNaUzloQ0xfdjlKeElhMDN1NHp4QQ?oc=5",
+      "sources": [
+        {
+          "name": "Sahyadri Startups",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZVFpZTlkSm9vSXpaNDJBMkdmSHZ2b0dYTGZsU0NpNzNTQWVITkZRMVdpTGpmUHJLN0ZpYXpmd1hheUlISXJXR3BaZ19zSDZYSHlIUFhWanFpRGtqZWtDblh4eFVuN0pQLVdVY3FyLWNENHNaUzloQ0xfdjlKeElhMDN1NHp4QQ?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-11"
+    },
+    {
+      "id": "apollyon-dynamics-2026-12-08",
+      "date": "2026-12-08",
+      "startup": "Apollyon Dynamics",
+      "website": "",
+      "sector": "Deeptech",
+      "industry": "Defence technology solutions",
+      "stage": "Undisclosed",
+      "amount": "Rs. 3 crore",
+      "amount_inr_cr": 3.0,
+      "investors": [
+        "Tonbo",
+        "HBL"
+      ],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Telangana Today",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10MkFPb0NvbDZtZHZBY0V0N0tsbFlRcjF6YzZ4c2dMNGV3Q09mX2V3STVpSFhCRWxnUXMxV2NoVDAyTm4tMWZBWXZ1NnQ0bFBEeDRqOU1QeEJzc1dydmVibzNLZw?oc=5",
+      "sources": [
+        {
+          "name": "Telangana Today",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10MkFPb0NvbDZtZHZBY0V0N0tsbFlRcjF6YzZ4c2dMNGV3Q09mX2V3STVpSFhCRWxnUXMxV2NoVDAyTm4tMWZBWXZ1NnQ0bFBEeDRqOU1QeEJzc1dydmVibzNLZw?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-11"
     },
     {
       "id": "slice-2026-12-08",
@@ -338,7 +801,8 @@
       "amount_inr_cr": 880.0,
       "investors": [
         "Elevation Capital",
-        "Prosus"
+        "Prosus",
+        "Elevation"
       ],
       "lead_investor": "Elevation Capital",
       "founders": "Sachin Bansal",
@@ -375,6 +839,10 @@
         {
           "name": "TechStory",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWWpnbzFXcEJlNGswcHFRRUpZZDhsZk5ndzZjYkd5UkV6dkVIYkJtNjFweDhZSkZmS3MwcGVEZHB1bjY4SVozNnVkWWJ1SlV3cU9LNjkwYWJkYi1oaVJrcl9sV2tZWlZWVlUyb3pieDhNX3lFaVJfWmROOFdtVjhsOElnVVc2UDRBWmNnOGctNVkwMFlxY015aFNOWDl0S3dBN2c3M3BORHo?oc=5"
+        },
+        {
+          "name": "theopenpress.in",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOenVlNVdKbGkyY2Q1M09aVkt2dWtXWk54TVMxd1pxYk9JcFQxNUFra1EycFR2ZFU2R0MzR2p2eFpCZHlTTVFfNWdrZ0NMTEF3WmJvUm42djRHV0kzNVpYUkh2MmZMMDRzZUt4N1BYOWR6Y0VUU0FWNTRyNHBqeHMtWDdWMEhEWkltUlE?oc=5"
         }
       ],
       "check": false,
@@ -956,6 +1424,10 @@
         {
           "name": "ET Retail",
           "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPdUhYWFB2cUVveC1Ea202Z3ptZVVPOGFCSE5KTEdsbFdmY2p1Z1IxZGFyM016Qy1hVlhTbzFpTW9TVzNqU2FzcVdjd3FyMFdlcm1hSi12Q1BzRklzcW8tdFJyZm1hWHJ1S2NlT0ctdGlvb3RBRHJzT1A3THdudmo4bnc3Vjd2VjVTMjlGT0d0T2tBekdMR3YwcmJERlI4WV91TzI0VDVrRTM5NEtOVWZ6YXdYZzlsZUpXTWNsNWxSX1FCT29yRkwwcHVwbmNTc0Z3TW5qd3BJR2RMVzFOT0czczdfZ3cwVWp6dnRWdG1nbDlxLTVBMUw0a2JSUE5XcFotZ3EwbTlqUGHSAY4CQVVfeXFMTWRIdENFX1hNc0xXY1hkNlpUeGRkR28tSHFldEQ2Nmo3cGFyYWhLS290bUU3VkQweVF0NG5PZ19fc0xFajZPMlpKRVVXU05qb2g3X1NGWnNhODVVbUxma1k2bmsybjdYSV9qeWZUemtkTTRrakVFbDlIMDR2VklZelNSNFMxdkh1WW9ZcjlJRjI0WHZfUU1KeEkwemhrT0t0Q1hNUmpFNFRXNUNyaVl5bUdsOWZCa0RWdmlCSmZsZWJiNlE5UFdkdEdPQzk3RTJmdks0aUlqa2lSblFvc0lBVTk4ZmI5Y01wSmdiTlN5V2NBdVJJWVhFcEpKTkJOUENVNndCSnBESVk2c0NFOWR3?oc=5"
+        },
+        {
+          "name": "D2c Insider Pulse",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV3hBdDAyMksyRGlyTkxSYW5MZEpOQ2FHdnQxcHpVWHp0NjlmZjY5dVQzelJHLWIxbmRqTDJGOU51THVWS3BQMHYtMU50bEtqcUQzUEtPVEpmM3d1OTZEdmdIS1NoMktfdk80STRaeEV3Y042TFZwWGx5dGFiaVo2TzhvWTVtWnNQeUttWlZSdHA4OVFSbmF4R3lZMjY?oc=5"
         }
       ],
       "check": false,
@@ -2530,135 +3002,6 @@
       ],
       "check": false,
       "added": "2026-11-30"
-    },
-    {
-      "id": "henfruit-2026-11-27",
-      "date": "2026-11-27",
-      "startup": "Henfruit",
-      "website": "",
-      "sector": "Consumer",
-      "industry": "Branded fresh eggs",
-      "stage": "Series A",
-      "amount": "Rs 143.5 crore",
-      "amount_inr_cr": 143.5,
-      "investors": [],
-      "lead_investor": "",
-      "founders": "",
-      "valuation": "Rs 494 crore",
-      "country": "India",
-      "region": "india",
-      "source": "Entrackr",
-      "source_url": "https://entrackr.com/exclusive/decoding-henfruit-founder-retains-5808-stake-after-15-mn-series-a-12844932",
-      "sources": [
-        {
-          "name": "Entrackr",
-          "url": "https://entrackr.com/exclusive/decoding-henfruit-founder-retains-5808-stake-after-15-mn-series-a-12844932"
-        }
-      ],
-      "check": false,
-      "added": "2026-11-28"
-    },
-    {
-      "id": "namma-yatri-2026-11-27",
-      "date": "2026-11-27",
-      "startup": "Namma Yatri",
-      "website": "",
-      "sector": "Consumer",
-      "industry": "Ride-hailing platform",
-      "stage": "Pre-Series A",
-      "amount": "Rs 27.25 crore",
-      "amount_inr_cr": 27.25,
-      "investors": [
-        "Michael & Susan Dell Foundation",
-        "Narayana Hrudayalaya Limited"
-      ],
-      "lead_investor": "Michael & Susan Dell Foundation",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Entrackr",
-      "source_url": "https://entrackr.com/exclusive/exclusive-namma-yatri-raises-rs-2725-cr-led-by-michael-susan-dell-foundation-12844724",
-      "sources": [
-        {
-          "name": "Entrackr",
-          "url": "https://entrackr.com/exclusive/exclusive-namma-yatri-raises-rs-2725-cr-led-by-michael-susan-dell-foundation-12844724"
-        },
-        {
-          "name": "Entrackr",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTU9ROEl3MF9rSDdCNVBBa2VzYTZDdkVSNnFEZ2lLVTZoSEJxaW5TbURRN0ZJVEhZa0hKcFdLSkhINjZCYXNHQldkQXh0VWwwbXZIRl9POEt6eHM3NENnd0pnLV9RMXFNcVpaSUFWelRIdFFlclVfTWxPdS0ydGhsSW92TF9SV0VYb01CckY3b01TdFBwazFURm5vOEZFVDFFaVlZbkRnRjFFc2ZmZ2pVWnBod0xfTDDSAbcBQVVfeXFMT01PUThJdzBfa0g3QjVQQWtlc2E2Q3ZFUjZxRGdpS1U2aEhCcWluU21EUTdGSVRIWWtISnBXS0pISDY2QmFzR0JXZEF4dFVsMG12SEZfTzhLenhzNzRDZ3dKZy1fUTFxTXFaWklBVnpUSHRRZXJVX01sT3UtMnRobElvdkxfUldFWG9NQnJGN29NU3RQcGsxVEZubzhGRVQxRWlZWW5EZ0YxRXNmZmdqVVpwaHdMX0ww?oc=5"
-        },
-        {
-          "name": "Indian Retailer",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOelJneGozcFFDU3JrV2E3aXU4aTQwY2l1MVJSUE9ReG9RSU9iVjVnZWFTSXZrTV9DTDkyVFgyUDBHUnJZVEdhVVFUOGMzdnNjaldNOVNPNmMwdVEtS1lzYmFXOUJjdldBcGxaeXBvcnFTbnpBVUNvV0ZIM0dKNFlUT3I0bXd0RDhUV2xRWE1RVUxyMUlRUVE2WXZtOUlnMjRyMzVObndOUGk0SXItNU9icWlLVQ?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-11-28"
-    },
-    {
-      "id": "m-2026-11-27",
-      "date": "2026-11-27",
-      "startup": "M",
-      "website": "",
-      "sector": "Deeptech",
-      "industry": "Home automation AI platform",
-      "stage": "Undisclosed",
-      "amount": "$9M",
-      "amount_inr_cr": 79.2,
-      "investors": [
-        "RTP Global"
-      ],
-      "lead_investor": "RTP Global",
-      "founders": "Kabeer Biswas",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Dealroom",
-      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTTF6TFBWbnVld2tjcXBrRldxZEg0MGZWd3l2aHZjU3d6Sm5aRm1QSkQ2QmJHaS1XR1FLNmdZTW82UkpSNFluX0c3UWNJZ1hNZ2dENEVDTVA4SU5XQnBhYWltMU5ORWZiMnk3bmJ2Ymt0cVc3bmc2MXo2bW54RzVITmVCeFZka2lKMTl5MnZYeHprbm1vREgxVg?oc=5",
-      "sources": [
-        {
-          "name": "Dealroom",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTTF6TFBWbnVld2tjcXBrRldxZEg0MGZWd3l2aHZjU3d6Sm5aRm1QSkQ2QmJHaS1XR1FLNmdZTW82UkpSNFluX0c3UWNJZ1hNZ2dENEVDTVA4SU5XQnBhYWltMU5ORWZiMnk3bmJ2Ymt0cVc3bmc2MXo2bW54RzVITmVCeFZka2lKMTl5MnZYeHprbm1vREgxVg?oc=5"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/kabeer-biswas-m-raises-9-mn-led-by-rtp-global/"
-        },
-        {
-          "name": "BW Disrupt",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ3RDbUVCWVZTT05rQW5xeXI2T1pPMXJfZUN4dW16Y05wdWhWREMyZFpUMHNfVkNoUHBQbzh4YWVScmk0cDJlTXNNWGsxODA5OVY1ZDR0Vnc1UkNDS05DVkg5N0JETlZKWGUxclZCeHpKOU50MWR0REdsdXAtTEt2QzZIVGNEZVkzeDEtclJldFpNQnE1TlZaZGdnT0hlVTZlVXJ2eUdlbzRzXzhoMlR4V2JzUklDZWJUcEU0RA?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-11-28"
-    },
-    {
-      "id": "lakshya-smartguard-systems-2026-11-27",
-      "date": "2026-11-27",
-      "startup": "Lakshya SmartGuard Systems",
-      "website": "",
-      "sector": "Deeptech",
-      "industry": "Smart security systems",
-      "stage": "Seed",
-      "amount": "₹2.5 Crore",
-      "amount_inr_cr": 2.5,
-      "investors": [],
-      "lead_investor": "",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "TechGraph",
-      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWEVSbmI2UktjUlpadmw2X2tMek1VM0FEWnVVQWhfcW5CdGFNWWY1VHJqRF9xWXVFQnhoVXYxcFZlT0lkd0kxWVdPdWd6UVhXQ0RXSWNtcWJjVVo2RmItR1JZUFhkYlFwcFVpaHFvTDhoSkNldTJpVE1wUWdNNXpmVHNZUkJhODdyWktHbGs3T2NsZ3NRTzBsb3N6NWhlTmM?oc=5",
-      "sources": [
-        {
-          "name": "TechGraph",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWEVSbmI2UktjUlpadmw2X2tMek1VM0FEWnVVQWhfcW5CdGFNWWY1VHJqRF9xWXVFQnhoVXYxcFZlT0lkd0kxWVdPdWd6UVhXQ0RXSWNtcWJjVVo2RmItR1JZUFhkYlFwcFVpaHFvTDhoSkNldTJpVE1wUWdNNXpmVHNZUkJhODdyWktHbGs3T2NsZ3NRTzBsb3N6NWhlTmM?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-11-28"
     }
   ]
 }
