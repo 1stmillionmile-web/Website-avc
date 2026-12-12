@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "id": "070168d23c28",
+      "date": "2026-12-11",
+      "published": "2026-12-11T17:35:22+00:00",
+      "title": "How India's Rs 1 lakh crore RDI Fund bridges the lab-to-market gap for researchers at TRL 4 and above",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVFVCZWV6SjlfRTNXNGE3QV80bHJuMWwweDhYRzBfS3NOc2dvSE5qZGt5LVVzSFF4S0psa19MWkhaQkhmR3pVekRvY29FTWVMZmhOMUVaMkUyRWg4T0JkZEFBb0RjUmVRV0thd0FxcWM1RlQ5amdkQV9ucjI1TlZzT01ZZkpDaWFMUGhBTzFfb1ZzSldLeHZ6d2xLTU1RcVRVWkV1Qi1ZSTVKR1BBWVp1bXRzMU8ycWhSbGwyMkdBX2Z5NGI2WXlCU0lfUXNCelRhdDNFMEtVQdIB1wFBVV95cUxNVFVCZWV6SjlfRTNXNGE3QV80bHJuMWwweDhYRzBfS3NOc2dvSE5qZGt5LVVzSFF4S0psa19MWkhaQkhmR3pVekRvY29FTWVMZmhOMUVaMkUyRWg4T0JkZEFBb0RjUmVRV0thd0FxcWM1RlQ5amdkQV9ucjI1TlZzT01ZZkpDaWFMUGhBTzFfb1ZzSldLeHZ6d2xLTU1RcVRVWkV1Qi1ZSTVKR1BBWVp1bXRzMU8ycWhSbGwyMkdBX2Z5NGI2WXlCU0lfUXNCelRhdDNFMEtVQQ?oc=5",
+      "source": "RDI Fund",
+      "publisher": "EdexLive",
+      "region": "india",
+      "sectors": [],
+      "kind": "grant"
+    },
+    {
+      "id": "a7c6266c0172",
+      "date": "2026-12-11",
+      "published": "2026-12-11T15:37:08+00:00",
+      "title": "How This Y Combinator-Backed AI Startup Earned Indian Siblings A Forbes 30 Under 30 Spot",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNGVQSlZad1lkeHBFbktJNE9zb1RITmdjNUVDTEhtallqSVh1LXBYTDFZSlhnanhsTFNLMW9ncElrRXFKcm05QTBoT2VEWkFXcXlJM1BjbHIyVG8xcGRGVmtVZmR1UmdXcThqQTJpZTY1R2E4b0Fld1dha3lBc2JwWDE2VlVzdS05cGc4d2JXZkhpOXFnbWJaV2pqeWJiQzlXZGVpbld0TWFhRzZSZnhCZmJubEI0QTl6X0p4NGRGUDFlRTcwVXp6OG1XT1NLc2xBU0EtQXM0V3MzMTRQX2c?oc=5",
+      "source": "Y Combinator India",
+      "publisher": "NDTV Profit",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
+      "id": "2dabd6bf5468",
+      "date": "2026-12-11",
+      "published": "2026-12-11T14:40:22+00:00",
+      "title": "RDI Fund to Accelerate Industry-Led Research, Receives Proposals Worth Rs 72,000 Crore",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS1J0V1VYdGFTd19jLUxwNHZyX3FlY2FwQTJkOFV6SGIyckZ3Vl9fNFBrWTNJcjktLTRYU2tadFA3MnkzdG9Qckd3SVZrUm14V3dFRHBsb1gtWE1wc0RRd1hVQnU0eU1pRUg5Mnl0ME8tZWtCdkktYWxLNHNYZE9JSlVGNTNRT256ZlNjV0VqZmU3WHhsLUFmMFVFclBDa3BBdDl6cnVFMTlaZ2hXSG0tWkdDRGRGNk9DV2FGdTA4cUNzMi1pYlQ5Z2xORUZtd9IB0wFBVV95cUxNU0l4NFNZS2Vkd19pbE9IWF9TYll5N21idXZnanhINmhqYVhvblRBUjJkT0JyTzZaMEZERm9uazRMZmIwSENjSXBkYl9OWk1xN0NsZ2U0S0VmMGh1RGN6eDlRQzVNckpxb0wxV01PLU9ENF9qa19hLXE4N3kzeEZCT0ZhbmdINmQzN1QxWG5zcXBPYnZmQlJMUUR2S1oxY1dkNHFUSTJnY1VEdmRwa0hiU2ZxeXdDaDdsZ2pUdUs5UVVNQTdZeVkxVHpwMzNYR0tiQnZj?oc=5",
+      "source": "RDI Fund",
+      "publisher": "Lokmat Times",
+      "region": "india",
+      "sectors": [],
+      "kind": "grant"
+    },
+    {
+      "id": "085d7de8ebfb",
+      "date": "2026-12-11",
+      "published": "2026-12-11T05:00:54+00:00",
+      "title": "IIT Madras-Backed Mindgrove Targets Commercial Chip Shipments By March 2027, Expects To Ship Up To 5 Lakh U",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNd3BKSXp2YmV3czllUEdCYmNPQ3dkbHJHdkExOGNvQ2R3VktHZGVOUk9ZWXE3VDdHZWp1WWtzTGtpc2xnZG5MTnJVd2w5SmZsTFFJZnJUbDNEZ2VQSFhuSEN2TkhrU2w0SlJuQk1DbTFrYlRsVEZhNnAzSmJjNkZhMTZENkU5SXVBcmdRQ2NaRkl4d2t5UWVsS1ZtYlhUeWk2ZUxadnRvdDlBNzNVTnkwQTJPTHZ3VklEZ2hadm51dFY5c1F6SFl5VEhCLWZ0bUZjbEhLODZlcG8tT1JNdlhudEh0aXRnSnPSAewBQVVfeXFMTXpzcnllbUFGZkVCUlpBVkZtMHVJZzhILTdITHFxQy1JVzdYNnpmZmlBUnNXUjBtZnJpbmUwZ2ZORDhPamk2V3h1S2xSRndaNjllazkySHYtaDJUSXVKa1Bvemx1ZV8tTDFNZHJ5cnpYQmowSF93b3I3b0hrNE5MTHlUVWg2bFVTT0lRcmExaG9vdlZCcWUyZWZfU1BEZktPWjZFQTZTRzJkSENGRmlUdDdKLUVnNFFIR3lZU3U3b3h3T1UtNDM5REVUUFMwQ1duWmVCZlBoWl9JbnlJUjhHN2lDVkNxempudE9fb3c?oc=5",
+      "source": "IIT Madras Incubation Cell",
+      "publisher": "News18",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
+    },
+    {
       "id": "2990aa885e9d",
       "date": "2026-12-10",
       "published": "2026-12-10T14:28:11+00:00",
@@ -78,6 +126,18 @@
       "sectors": [
         "Manufacturing"
       ],
+      "kind": "incubator"
+    },
+    {
+      "id": "bb12766f9449",
+      "date": "2026-12-09",
+      "published": "2026-12-09T09:01:03+00:00",
+      "title": "IIM Calcutta Innovation Park, IDFC FIRST Bank Select 16 Startups For IGNITE Programme",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcVNNQ3lpT3RxQXVCWFdjNk1pZzQ5QnFGcWlxdS1kSUc2aEk1emo0OS1KSm5vSUJCT2JaajVSZnVGbTVIVTRENlNzNTVIR3lTdFVrc0ljdHZzTnVpMEVGRGlPS1o2LUt6UnNnYmpGa3Q3Yy1OcFgxN3M5LS1zQ2dQM3FvTWdyOFFNVDZ4aG1MakVVZmNVa0s4M1R3QWJTMW1XZmNfdHZ6WXk1c1gtWWJWV3Y0MVhhLTlDWENVbmtQb1JLT09Dd1E2c3dVVVB3UnVrT0R6TjI0TTE?oc=5",
+      "source": "IIM Calcutta Innovation Park",
+      "publisher": "TradingView",
+      "region": "india",
+      "sectors": [],
       "kind": "incubator"
     },
     {
@@ -205,6 +265,18 @@
       "kind": "incubator"
     },
     {
+      "id": "1aec1e44d115",
+      "date": "2026-12-08",
+      "published": "2026-12-07T19:54:00+00:00",
+      "title": "Madhuri Dixit is a proud mom as her son Ryan Nene’s startup gets selected by Y Combinator, pens heartfelt",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNZHcxQXZGUmxHV01QcE41Ty1rd2JFbFRja1Z3T3I2NFBSMW1IeDRfQWVIZ1hFOHNzckd2RTlGOURfWklxWVRpS05JcldYeFJDQ2pZX1JmTEZWWEVOV0hQaVd4T3hMYzcxYmVkM2tKMlNYTExDRE9EYVk0M2ZtcTlpcExYSU81bUJxc0xLc1E3bXVickFNa193MjdpdkRzWVFGVUNuTV9aUHlKanVpY3J0NlI0WlcxZTRoSGF4MktjQ1l2TTUwZWJOVGtsTEFyTVRYNDNmekllZFc5LXNIak16aWlaT1JRbjJRYnYzaUtKYi1XOHl2U1RjRzh5Y2JfbjVTZ1NWM0lqUEZoQ3g4VF9tMWdIelZwZExjelM1Vm9zdDFhd1JMbkZnRXB30gGvAkFVX3lxTE9LOWVtYmx1bWFtb2dvREZWOHlPVzRnSHdmTkNCaVlfTTBPcGhsWGxoRG5qLVJxQ3g1UFNiNXRpYnJHQzJMNXZLQWV0bW5SSVU2UjB4aGs2YUV0TkhFVnYwX1RzblN0NFYxQ2lETnFKN1pNclpUVll4WF8xWFZmSVpEWlVPM2hYVGw5amgwSG9raVNFbkMyaFY4YWVIekx6TkJWcGtzOWZmaWhQaThaUFRJUDdodWdoY2VoMFh0enZ3UzNRQjRKSlpCbkMyeFF4dlFPQzhVWEJRc21iZThfcHVhUkl3MUNQQ0RjcG5QeVp3NFZNaEc1YWpQV1kxUDFlb0RVM19Qc0VYbVluN1hIOUMza2I3a1BpRTFzX0cyNGhDeUN6NlM2WGc5U3M2YWxSbw?oc=5",
+      "source": "Y Combinator India",
+      "publisher": "The Times of India",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
       "id": "1eee88cfb75f",
       "date": "2026-12-07",
       "published": "2026-12-07T15:17:33+00:00",
@@ -325,6 +397,18 @@
       "kind": "accelerator"
     },
     {
+      "id": "9da570a64774",
+      "date": "2026-12-05",
+      "published": "2026-12-05T11:18:42+00:00",
+      "title": "Madhuri Dixit’s Son Ryan Nene’s AI Startup Interlatent Secures Y Combinator Backing",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU0w1dEhIbW45cFRhN014RDY5Yi1VdHQwTTBfWWFSUVlvbWtrX1kxQlI2LUhEOEptVDk4aEVjLUpNajN6OXVKX09OR0JpVy1HRlVoWUI0SVdaRXpUdGh6Uy11RFpuMnJXU1VVcHU0dm84aHRLajhSUDdEOFQ5YjRCVW94by1sQmZNV0dIUjdnckcycnhkeExadU5LenYzRFQzWXVwNDBCUGw?oc=5",
+      "source": "Y Combinator India",
+      "publisher": "Inc42",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
       "id": "b9e90d7115e0",
       "date": "2026-12-05",
       "published": "2026-12-05T10:07:54+00:00",
@@ -342,6 +426,18 @@
       "published": "2026-12-05T08:42:18+00:00",
       "title": "Meet Ryan Nene, Madhuri Dixit's 21-year-old son who is building an AI startup backed by Y Combinator",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeW11eTgyTjVvRWlYNktZUHJmd1RYTDdwR01aaGl0U3J1eUJMaUV4bldkcXhoUmRueHVELTNSc2pCMG5UeVZ4OE5wTVJrdndobTlFblpEQ3daMXY4YzJSVG1zSWRvejRBZlNpVXVkQUROem9QOGdTcGxZd251NEZMRTVaMy1tNWZuV016MnJyVXVJV2JUb0thbktJZFQwVzNSaVhuNnJSX1RMWlF1aEJ5TEphbGpqR04xY1ZCanpsZEpJOEZuYUUtQnFVMXFlZDltVThXQmp3U2FHTC1BMk9qS2MwZHFkbk1YMEE?oc=5",
+      "source": "Y Combinator India",
+      "publisher": "Moneycontrol.com",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
+      "id": "c4cc31daf38a",
+      "date": "2026-12-05",
+      "published": "2026-12-05T08:42:18+00:00",
+      "title": "Meet Ryan Nene, Madhuri Dixit's 21-year-old son who is building an AI startup backed by Y Combinator",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeW11eTgyTjVvRWlYNktZUHJmd1RYTDdwR01aaGl0U3J1eUJMaUV4bldkcXhoUmRueHVELTNSc2pCMG5UeVZ4OE5wTVJrdndobTlFblpEQ3daMXY4YzJSVG1zSWRvejRBZlNpVXVkQUROem9QOGdTcGxZd251NEZMRTVaMy1tNWZuV016MnJyVXVJV2JUb0thbktJZFQwVzNSaVhuNnJSX1RMWlF1aEJ5TEphbGpqR04xY1ZCanpsZEpJOEZuYUUtQnFVMXFlZDltVThXQmp3U2FHTC1BMk9qS2MwZHFkbk1YMEHSAe8BQVVfeXFMT3ZOOUhLRFg3eTVaUWJXcncyNkxsbm50d2NXLWtMbU11U2NkakFNTkFDb1F1SGI4cC1DSi0wN2lydm1sNEZvRWtoYmpUYThKX24tZ0dlWTVoRTlmUFFSSmtfLUVUbldTM2lzQTR3cks5azlKaEFPMHozYjAwUUJRSFlza2ZMZ204Nk5ZLWJGWmx1RXE3Wm9ZRWlpQUhtYVZRRWpZeWJPZGZXMWdOQkp6MmF1OFhNTzNGWHBXallRX2pmY1VzbkduNW5GRXltRXpvRHBKcVJFTG5mMFIxR1VvY1hrZ2gyRV80ajRONkx2ZzA?oc=5",
       "source": "Y Combinator India",
       "publisher": "Moneycontrol.com",
       "region": "india",
@@ -703,42 +799,6 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYUljUXhkR19rcmpjQ21LVHZvYVJSSGwxRDFlMjZ5Z3BtUUw3VmpiNDllYzB3LUd2MzdBdjZfamNjOHAwSlVkOTRteFJRM0Q4bEhTdVhVUzV1N0xQR012bDRkM05feHJjanNNSXFIN0Vxdm85RlR5SERoY0M5RVRXcmdVSE5GLTNNMGdhUmdpQXJpNEtIQWZDOU9kWjJpY01QTVdKVWFuMA?oc=5",
       "source": "Peak XV Surge",
       "publisher": "TechGig",
-      "region": "india",
-      "sectors": [],
-      "kind": "accelerator"
-    },
-    {
-      "id": "a7e42befd860",
-      "date": "2026-11-28",
-      "published": "2026-11-28T08:56:29+00:00",
-      "title": "India's AI, startup boom still in early stages, says Peak XV's Anandan",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOHlMX0JlcmE1SUp2UWs1ckVjN1NLTjJuakFGN1YzVm9jU2VTMnB4TU5jRlM2c1FSNVZ3NHZ6QVRpaFpXVUxoT2lTWVI3ZnR0amtjaWtBdHhjUUhlcmxvUW0wYmxkMEdBZFpoRXlLX0g4aWhxOHdZcXVIbEpSUFkzWVNCbnctTkZtelYtOVQxWlFtemtJS0s4YzJRZlE5UkhwMkF3Y09maElqNHB4akxBRDdpemx5VHFvbzh5RXhCbHNDV0xQN2tlZDFB0gHPAUFVX3lxTFBaVm1WV2NvbTJ0QXJIMHRaUjdvdW9pNDYzU19tT3M4VDBVc3JtN0QtZHEtRXdLanNoOUkxMGZRTTFkdE5ia1ZDZy1QZ1RacXpyTHEwRTBGQ2h3TDRoNW54MnJob2NXeWY0VkNwV0pfWUZlbHVMdWZHX3J2NEh5WlVGaUtVdTlFSE9qR0dsbzV3T3BTZnh4Sl9ydzYxOExtWERNREtrd253eEVIem01c1J0dWNkWHRncjdOalZpdXFYVUxFRlpxbDBnOFN4YmlLTQ?oc=5",
-      "source": "Peak XV Surge",
-      "publisher": "Business Standard",
-      "region": "india",
-      "sectors": [],
-      "kind": "accelerator"
-    },
-    {
-      "id": "1cdae20d3ab2",
-      "date": "2026-11-28",
-      "published": "2026-11-28T08:00:00+00:00",
-      "title": "Surat: SGCCI and i-Hub Gujarat organized 'Startup Demo Day 4.0', three startups presented business ideas",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxObXRmU3JRdV9VT1VDTFhfZGt5Y2xMbF9GTFF4OW1ldGs2enJCaWNFNHlkYm13SEdRT2xTQ29qTTI4U3ZlWFJjRjJLVl83YjlhNnBqUWtKZy12N01SbzNBVEFyS0o0ZGNUYzRHS1phdDU4WUEySVVybkp0bDhZRHppMGhLQllfR2ZwVmdOcWtfUm5acE1mNllnYnM5cjFrcEFXZmVsb19wSzlDTFNCclhjZlFMeHp2YVVoTGRnN2hkRDducjQ5cG5OV2I3STdMU2t6V2lkbTJvQldXRDVVZEdFdno3b3J5Y0daWTE0MThHZEM4cFByNUw3aGdTUFR3RDBoaVY3VlNKSEZaWENpYlFoc0QwdFFkZnVV?oc=5",
-      "source": "Demo days India",
-      "publisher": "Dailyhunt",
-      "region": "india",
-      "sectors": [],
-      "kind": "accelerator"
-    },
-    {
-      "id": "754ae77ed306",
-      "date": "2026-11-28",
-      "published": "2026-11-28T08:00:00+00:00",
-      "title": "Surat: SGCCI and i-Hub Gujarat organized 'Startup Demo Day 4.0', three startups presented business ideas",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPdUlmMTN3dXdVbDdNd1UzWVpuUEdSNVpZMGtDM0lOWlFTeG94QzBxaWlTcHF6UWpuTEk2TjVkbG4wN2F4eDlRRWJKMzlsYy1mSzhTYTFQX0h2VnBoRWt6NHBBaTNVelRzQ3VSVTV4dWdCVzlCMWhURXBqb1hKTVNRbFo4a2xqSFhKbmt1TmZBNGxpZVVuWGNZNHloUGNfVWRYc0p6dmhoWlA3MC1MOWJBS2tCQVJUb1lrWkhhdVh6NWtlUkRQZTA0ZEdjZEFXRUphUVJQUnJia21Iajd3VWNhZnJlN3NWXzZ3a2trakI5c01TdkhoMkpmMWpBUmdEaGFOZUV2YVRQYlgtdDBQWVAwWHIyV0pZb2c?oc=5",
-      "source": "Demo days India",
-      "publisher": "Dailyhunt",
       "region": "india",
       "sectors": [],
       "kind": "accelerator"
