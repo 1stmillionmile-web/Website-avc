@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "bfe477a930b8",
+      "date": "2026-12-12",
+      "published": "2026-12-12T10:29:18+00:00",
+      "title": "IIT Delhi-incubated GroKalp H2CNT gets Rs 6 crore from YourNest to scale methane-to-nanotube production",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSUJOSXNPNFFZaDk0ZU9RYUVGdXdxdEQtc1JDSS10ZmRwSHlVTFJFVEFncE5ERy1QVlRReDY1Y1hyMFJSRDNvc0dKMWhCZkpXQnNaOXhsYUx0UU9oZVd6Z0JfYTZJMV9MQ0draDJNSmdxdkl1TnR2YW9jUXNxMGszb2xnVjRRZTY5V3JNMklGU0FXUWI0Uk5qMUJwSVVpc0lfa3JiRm12aGxocVVQcU5VMWtGekNxYnAyV3oyY2VHaVRXSU85WGRXdmU4cmYzdlVYSjZMd1Y2MGsxT0huSUhzcm9TbmvSAeQBQVVfeXFMTUlCTklzTzRRWWg5NGVPUWFFRnV3cXRELXNSQ0ktdGZkcEh5VUxSRVRBZ3BOREctUFZUUXg2NWNYcjBSUkQzb3NHSjFoQmZKV0JzWjl4bGFMdFFPaGVXemdCX2E2STFfTENHa2gyTUpncXZJdU50dmFvY1FzcTBrM29sZ1Y0UWU2OVdyTTJJRlNBV1FiNFJOajFCcElVaXNJX2tyYkZtdmhsaHFVUHFOVTFrRnpDcWJwMld6MmNlR2lUV0lPOVhkV3ZlOHJmM3ZVWEo2THdWNjBrMU9IbklIc3JvU25r?oc=5",
+      "source": "FITT IIT Delhi",
+      "publisher": "Indian Startup News",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
+    },
+    {
+      "id": "c7aac40054df",
+      "date": "2026-12-12",
+      "published": "2026-12-12T09:53:50+00:00",
+      "title": "IIM Lucknow Enterprise Incubation Centre Partners with CortexSpark Ventures to Accelerate Deep-Tech Startups",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOHBFWXhCUzlZamR2a2NNT19zTlhaZVRQekVEclE2Qk1kUkJoRnV4b3QwcVJrN2RRcDB0TnpoNDJ5N0FaWnA4cHNyZi1CVk85ZXBHdlVyaHRZbV8xOGFmTDhxRHlST2Y1aXBsTU8yYl9ma192M2pQMmplQnJQQnc1bUItdTVkWEJFSUFod1ZTMDR1QTA3bXNDYnhhc2lULWtvSlNrY29QbVhnZ19QTkZwTGEwTHo5Vko2YzVEWDFFNENERF83M1UyaDB6SG92OE9LazhuaVd3VUE1QWZodVNVUFU5ZzFiZw?oc=5",
+      "source": "IIM Lucknow EIC",
+      "publisher": "Business News This Week",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
+    },
+    {
       "id": "070168d23c28",
       "date": "2026-12-11",
       "published": "2026-12-11T17:35:22+00:00",
@@ -47,6 +71,18 @@
       "region": "india",
       "sectors": [],
       "kind": "incubator"
+    },
+    {
+      "id": "9bfcd871328e",
+      "date": "2026-12-11",
+      "published": "2026-12-11T03:37:14+00:00",
+      "title": "HDFC Bank signs MoU with 100X.VC to support startups",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONW9DenpCX0hxelktMUppdkJUQmZzT2ZXbl9oU21EX3A2dUFEaFlaSHlab2NlYU1iUHpNdnlkeFVhNjBXSV9LMHlGcXVqSXo1X2ZqeEUxMUd4MlpuR3R5aC15R2pMR2lQdHl5MnpKQ1g0NlpmQkk5TEZjbU5YRlVMb01lRklPcHdxN3lVQUhrMFc0bFcyWUhNUS1uNllUdWxwM0tIOXJZaVN2MFkzSkdCckNn0gGyAUFVX3lxTE41b0N6ekJfSHF6WS0xSml2QlRCZnNPZlduX2hTbURfcDZ1QURoWVpIeVpvY2VhTWJQek12eWR4VWE2MFdJX0sweUZxdWpJejVfZmp4RTExR3gyWm5HdHloLXlHakxHaVB0eXkyekpDWDQ2WmZCSTlMRmNtTlhGVUxvTWVGSU9wd3E3eVVBSGswVzRsVzJZSE1RLW42WVR1bHAzS0g5cllpU3YwWTNKR0JyQ2c?oc=5",
+      "source": "100X.VC",
+      "publisher": "bfsi.economictimes.indiatimes.com",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
     },
     {
       "id": "2990aa885e9d",
@@ -356,6 +392,30 @@
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWXJrZTFGR2xKb1VvRWZDb2wwck5FVVlRWFIzSDlzWW1qTnRfalBfQ2RxbEcwVEVhaFlQQkJwOElkYXlLU0ZiM01zajVzR3pnUFd1SlJqNFh0clY1elNiSnpSQzBQRjhSbl84SjJ6aS1qemdpeVZfWEg0RUg3MXVXLXlNdUZBU3VmcGh0cy1aYUhyVWVvNENqOFRDSGRYd00weUJ1c3k3OEVSV3AxdHNTTTNkbXM2aVlScGJnSDROY1RJa3BzdkJ4Q20xbEFUaFhpM1JMSlh4Z2ptZ9IB3wFBVV95cUxObU50TzYxRGZLUFlYcGJ4VDE4eURGLTVURGIyVEpQeTRZWEFGOEtkOXhxQzMyVGxxeHBlYkgwUlpCbXozSkk1aVdaM1lYamQ3LXZsTlZHZnpyM3BJaFNBRHA3YldGbjVPREd1blRhaGFpT1FIM1UtS09oUzJyMThoZDhBWE41SFczN19xWGxvV3RwWWxVVXhzaTFoaTdiWW82ZXNQVFFha0VXaDIyZmhGWi0xeHp2UUxSX0NWTXhFajk3cVkxbDhzUWJOTThhQXJCNWRtYnhfX0o2LV81Slow?oc=5",
       "source": "Y Combinator India",
       "publisher": "India Today",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
+      "id": "f932fcc516f0",
+      "date": "2026-12-07",
+      "published": "2026-12-07T01:42:27+00:00",
+      "title": "IIT Bombay professor's chip-aging startup Relsym raises seed round",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYWQ0VUNWenFIcE93bnJPeW9uTmZJblI2by1KUHNPSGM1Njd2aTgwMG1qSkVRbGQ1dnBHNkVQYU5jN0dVQ1NyRXR3YlZJcHpUTFBtUWl2ZnpTYjI1OUFQME9CblZnVXRZT3dDVmZrNzJ5V3o0eDZhSVE3cmxpdGRSRzBQdlR1UVBsemlZUFRyZ2JZTm43QWhhbXlGR3FabkdBV2c?oc=5",
+      "source": "SINE IIT Bombay",
+      "publisher": "Dealroom",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
+    },
+    {
+      "id": "2fd31332c9da",
+      "date": "2026-12-06",
+      "published": "2026-12-06T12:08:00+00:00",
+      "title": "Who Is Madhuri Dixit’s Son Ryan Nene? 21-Year-Old Launches AI Startup, Secures Y Combinator Backing",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPV2JFRnM3bWRYNm9QUTV3ZDNmRjQ0c1NGOFlzSGtFeHBwdEF2cEw2NThNTjBPTTVyN0p2aHM4Ny1tUnZPamZHM3BCamViU2tDNDlVZ1AtRTk5YXNxbUZ3dlN1RjB0QW56TzY1VWtSSkQ5LWxNS2Fid0FnNWpvQUEzRUhJbDAweFVfTXpWVUdXYUlSakZMdlhvWDZSUEVTaDZwWmNzQU5UQ1lNVlRWOExUQXB4bEZzUHNPRFUwaU5iR2tBMVZ3anpmN2UzampXVEVySkZsdG1nX0xyUEFRWTBzdl9CQWRTd1pYNUHSAfABQVVfeXFMT2E0aFRSOHpiQXd5SkVPQjVBOERUUkQzLVpUSzVGNzd4SHZQeUlfT2l2WVdPcWFWbHdITFpDOXVZRXY0NFBHbmxWYWVSOGw1d1NKYTBZemQ5ZmdHQ0RWdmpNSzR0RzZHS1Zuczl1Und2RENsZTB0dklHVy1WOXZ0b3FNck5lN0lvc1lBSXBNajM3NTFKOXRZZWNBa2hvUFN6eTY1UkdXSTNXXzItdXBVODByeFRXWXFhUjhLVTJwRklLalJULTJmV3ZnLXlWMng0NllDTmloYXdzZllkVlk2dzlUTXNjamlpRXJwNU9oWUVJ?oc=5",
+      "source": "Y Combinator India",
+      "publisher": "The Daily Jagran",
       "region": "india",
       "sectors": [],
       "kind": "accelerator"

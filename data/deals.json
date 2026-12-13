@@ -2,6 +2,33 @@
   "schema": 1,
   "deals": [
     {
+      "id": "nexera-health-2026-12-12",
+      "date": "2026-12-12",
+      "startup": "Nexera.Health",
+      "website": "",
+      "sector": "Healthcare",
+      "industry": "AI-powered healthcare platform",
+      "stage": "Undisclosed",
+      "amount": "$15 million",
+      "amount_inr_cr": 132.0,
+      "investors": [],
+      "lead_investor": "",
+      "founders": "Himanshu Rajpurohit",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Mint Companies",
+      "source_url": "https://www.livemint.com/companies/people/who-is-himanshu-rajpurohit-the-nexera-health-founder-rejected-on-shark-tank-india-now-on-forbes-30-under-30-11797075423611.html",
+      "sources": [
+        {
+          "name": "Mint Companies",
+          "url": "https://www.livemint.com/companies/people/who-is-himanshu-rajpurohit-the-nexera-health-founder-rejected-on-shark-tank-india-now-on-forbes-30-under-30-11797075423611.html"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-13"
+    },
+    {
       "id": "raphe-mphibr-2026-12-11",
       "date": "2026-12-11",
       "startup": "Raphe mPhibr",
@@ -31,6 +58,26 @@
         {
           "name": "The Tribune",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdjFqQWpvcGF3VlhKN0tuSFg0R1pHOHhSdHJTYXVxTzNnNGU2Z3ljY1lMdHZ5bHB5S3d4c24yN2s4MkZyT1JLNzJyNHNuTUExZmdHUHVSdFd6VGpmX3Z5U0lCam5hUk5xamZtRlNQUGIwTGFmTU1lU2RVWURaNE03WUg1SlBtY05kR1dMQ0JvZTIxNjh1NFFLakc4SUFoanRfLWhRd2ZuYmloYTNGWl9WZmNLblZ2eWxVYWNSMUI5YmlnVllPaGJBODZsaTZhUFhUUFMzRWlmN2ZGbzJwdERHcF9oVXA2cDjSAecBQVVfeXFMUHYxakFqb3Bhd1ZYSjdLbkhYNEdaRzh4UnRyU2F1cU8zZzRlNmd5Y2NZTHR2eWxweUt3eHNuMjdrODJGck9SSzcycjRzbk1BMWZnR1B1UnRXelRqZl92eVNJQmpuYVJOcWpmbUZTUFBiMExhZk1NZVNkVVlEWjRNN1lINUpQbWNOZEdXTENCb2UyMTY4dTRRS2pHOElBaGp0Xy1oUXdmbmJpaGEzRlpfVmZjS25WdnlsVWFjUjFCOWJpZ1ZZT2hiQTg2bGk2YVBYVFBTM0VpZjdmRm8ycHRER3BfaFVwNnA4?oc=5"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/features/indian-unicorn-tracker-funding-investors-revenue-and-more/"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUGlucWtaMDZGQkxrME5jMVZuY0E2UDYtc2F5Y3pYc2RKcjVXdm4zSVYwN1VaRFhGS2dVUjJiakNscEtOOGZqTmJEbWlRM3dTTnhYM09HY2Jub2pRZnA0OHgwNmw0MFlJQnphSEJLNTZHV05vMkVJbFMzWTJkSFlvR1dJM2xLT0lIc3JFQm9n?oc=5"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeU5kaXdlWWR6cFBDUF9DOUtqcElUNnBPTDB6SXRXVFB4Mmd0eEJXM01xd0ozcUs1Z0VGVkRHeXIyT3ZVa2NfcGwteXZWTTVLMGs3NGlYM0VuNWM1V214c3Robm1KSWliempQZHNueEFtN3hYZUhwZllGbGtDRHdFTTQxMlRNb0EtS2FaSkFINFcwLUhmQU1RUWVOUQ?oc=5"
+        },
+        {
+          "name": "BWDisrupt",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeDlvM0dteFI5TGlZTWRqUVp3QTU0TmhEbG56SF9WWmY1Qm96UFktdHliZ1FyOTF1QnAwUjJ3ZDN6UXgySF9MX3NOSmM5VEpjeTFTcWFRRmhDTHNXTVBSaUJrakFCdjAxRTIzUG5fRHFVNGl2aEdVaVNpYm5wbkVPWlpHd2txSE14YjQtZFNaQXdaYWF1NmhwWHVHVU5kM3F1a2FUaVZIbzhqcmVOTThqNWJoS1FvS0FWQzR5VTc1cE1KWk4tQ1JkS3JQWkdCRlU?oc=5"
         }
       ],
       "check": false,
@@ -185,6 +232,10 @@
         {
           "name": "ET Entrepreneur",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWjJqQnVDbDczVnFoNFVKc2FGT2tQS210cEc1R1JNZUFDRlBCSHkzUlZaNHYzQXAyRmFKWHp3S3FCb0NpbzhJLVJZUXgtUEh2OFQtSWV2bE1BbGtObk56aFpnU0Z2ZUg1SFFuQThpNmVkUHR0TndKOC1lSXJwTHhKSWVSS0dTWi1keGJoZFpCaWZhR3p6Q2FZXzg0TVJxeEhNWV9VWURjeU1ubFl0cG9RY1c1dkJycGkzbW82R1ZkSUFwN05RY3fSAcsBQVVfeXFMTkVRZXU2VTd1RVZ5Q2RxMmVZUGllXzlLLVZXWTM5QTZUUC0xTmsxXy1kS1FxeWhvVWNRN0JwWHJKSkw3c1FBbGFhczc1aUw4bGl0ak5yQVJ6MzBYVjN4alZtVnVSREcwTEtvdkh5WnRJWG85amhEaDA2UDI3R3NnQjJmOG5sdzhDUGZKVzFVMVE5ZUJ5SWVNOUdDRU9ybnozbXU1TEotSmJTWG9PRW1XUXBtRERXTkhLQVl1cWxLVndGVVRfT2hneF82dzQ?oc=5"
+        },
+        {
+          "name": "India News Network",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaFZJb3RTcVVzSEMtZEtUQWtCbWRkcG9rTlVCMzVIRHJNWUJubXBmTXNjWWVreWZFeTdOUy1vbkFSckhLSzJzMzFoR3ptSkUtd1hnU3ZrWEJZTFhCSTdUVXVXQ25uR3dSTklzb19GbDhrbjlZaFRvWWVITGZpcFozTV8wMFlUVFJMeTZYeE1HRFB4QmJSbEZTdXB2Y3pUbUVIdXhjWmVJOVpwb0dpVlE?oc=5"
         }
       ],
       "check": false,
@@ -294,6 +345,10 @@
         {
           "name": "Entrackr",
           "url": "https://entrackr.com/snippets/agentphone-raises-45-mn-in-seed-round-12896753"
+        },
+        {
+          "name": "Indian Startup News",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVzlqbnEwVTVHZ2JrbnBQVXRZYlhUMGEtSW9nWlgwYVZKd1FoT3lCbG9yb0M0dzhXUjBHNDd2UWl5VDhXamFPVGlLTXIyZXhXcXJ0bFdmc3hySDA5N0U0V1RRemtfUnhTdTczeXNCVWlHREVtZlMxYTI2eVBycnZ0Z1UyZWdHY2xhcjJrQlpySVZCclpscFZuVHF6aTBXNzVYMVhzcGVDWUo2QkJDZkhIc2lkY0NNWlNwYnVPa1VUMDJJQWlhaXlDaGhaLTV2Y25zYTUzV0NQU1HSAdgBQVVfeXFMT1c5am5xMFU1R2dia25wUFV0WWJYVDBhLUlvZ1pYMGFWSndRaE95Qmxvcm9DNHc4V1IwRzQ3dlFpeVQ4V2phT1RpS01yMmV4V3FydGxXZnN4ckgwOTdFNFdUUXprX1J4U3U3M3lzQlVpR0RFbWZTMWEyNnlQcnJ2dGdVMmVnR2NsYXIya0JacklWQnJabHBWblRxemkwVzc1WDFYc3BlQ1lKNkJCQ2ZISHNpZGNDTVpTcGJ1T2tVVDAySUFpYWl5Q2hoWi01dmNuc2E1M1dDUFNR?oc=5"
         }
       ],
       "check": false,
@@ -450,6 +505,10 @@
         {
           "name": "Local Samosa",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NV1l6ZGRrLVNSQmo5SjRRTVNlUzlFZ00teTFWTmg0Tzh6d0VsX3VjLXBTYTY2YXVEUzZOYUxWeTJoUGRHTU9mUjMyMlhOZmxmanItdG1wV1NpUjZBWmdyU2FTM2hvTG9WSVc1UFdyaXdQQ0ZpX2lGQU9R0gF6QVVfeXFMT01XWXpkZGstU1JCajlKNFFNU2VTOUVnTS15MVZOaDRPOHp3RWxfdWMtcFNhNjZhdURTNk5hTFZ5MmhQZEdNT2ZSMzIyWE5mbGZqci10bXBXU2lSNkFaZ3JTYVMzaG9Mb1ZJVzVQV3Jpd1BDRmlfaUZBT1E?oc=5"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM0FBVjJuQ01JaVE4eEdYUTNRei1TMGF1QlJ6ckdyejhZWGxvQnJLS0JtcXh0R0t4d0tSNDB6VWJzWl85SmVBRllfVWZKbnpPZ25zS1lIa1dIT0xPdy1YdDhWcVJOOEo0S2pnbjFCLTdwN1pmUENYaHJOd1VJcnRNRUZVSW5NbEM3MkhGNjJhc1Rua0kyMS10TUJsSEJLTkNOQURrS29neGtySGvSAasBQVVfeXFMTzNBQVYybkNNSWlROHhHWFEzUXotUzBhdUJSenJHcno4WVhsb0JyS0tCbXF4dEdLeHdLUjQwelVic1pfOUplQUZZX1VmSm56T2duc0tZSGtXSE9MT3ctWHQ4VnFSTjhKNEtqZ24xQi03cDdaZlBDWGhyTndVSXJ0TUVGVUluTWxDNzJIRjYyYXNUbmtJMjEtdE1CbEhCS05DTkFEa0tvZ3hrckhr?oc=5"
         }
       ],
       "check": false,
@@ -850,7 +909,7 @@
         "Vertex Ventures"
       ],
       "lead_investor": "Vertex Ventures SEA & India",
-      "founders": "",
+      "founders": "Harini Rajagopalan, Mahesh Muraleedharan",
       "valuation": "",
       "country": "India",
       "region": "india",
