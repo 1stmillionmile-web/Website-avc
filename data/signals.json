@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "417db341c1dc",
+      "date": "2026-12-15",
+      "published": "2026-12-15T12:02:21+00:00",
+      "title": "Punjab Awards Rs 55 Lakh in Seed Funding to 11 Startups at IMPunjab Demo Day 2026",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUDd6bnFCc0VQYnJVYl9jb25MRDhlTDkxcU9FWmY5RjlNQm9fM1lQenVrWTFQclA4U21GUlhSSGhGWV9MWTJkREpxbW1uVmhaMUpfMUgyQU5hUGpZR0U0a1Q1UlEzMzFZSEZWUnZsR09pcUVRODBkbWFUZm9UeDhBSTJVZUhKVG43MFRXeWNNMk1UMXYyY3JORTdiZndOT1BDVlhMWDRyeWRCRzA0bFFmRldLWTN6VzJIMXNZVzh2cV9OVEdJcmltb2ZIQlpZOGtZeUh4YWE1bm93d3pGS254Vg?oc=5",
+      "source": "Demo days India",
+      "publisher": "SiliconIndia",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
+      "id": "b6cfc21655c3",
+      "date": "2026-12-15",
+      "published": "2026-12-15T09:30:43+00:00",
+      "title": "Y Combinator CEO reacts to claims that software startup founders are secretly losing faith in their businesses amid AI boom | Trending",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQemE2MnFjY2R4YklmS1VGbEdDa1c5T1V2cVRTRkNPQWFtUFE3RTlmZ3J0bTBQT19oZ3NPZWhlME5rMFhmV1czenBOT25DMjhESlBZOFMwQVUteWlCNmhqeDFtcGRoRWxaeE10RTV6WHR5OHBUUGtzR1ZySnlDWkg3MEFTUU9FWjcwR2huODFaUnBnLUNGcEVpaWZsbTdJZ21FdlZEdU1QSzFVS2xMdjNUSXVlWTAtVktUTXNCNHlWUVhYVXFQREpXNjJHZmtaTTRHbjBnNDZTWi15MWJfY2RrOVotODdadjJodjlReE1BcXJQVHhGS1pLLVA1alFtVVAya3lMZ0dDbTBzSFRGZXRBR0NR0gGXAkFVX3lxTE5KdW5PZEhlNm9lR1YwVmFYeVg4cmZzMlV6amJSWDVZTEpfZ2dBZS1lWGRuVXc2UHpERjV2NGVsdnpmakQzcHJxVFlSa0dObnBZV1ZZY1NiNFRubHQtWElEelkyN09EZ1V3RDNMVzBFVmxSNlc1OENuNTZzWjRMaVhTamt0WHJfNVp3UEJYczFxZ01ZSkZpZEJPNm9OOThNNmdoeHNyNXpnckVJRUphSU01NWhkTUNUemtnWkhZcmswVm9VbElacWhoMU1Ma1RrRFUwZ1hJSDczN0FhNzZ1c0U3cmtMUGlsUFpRRXRjdnZGOFJrWVJfZGQ1ZDRYejl6ci15XzJMT0xKLXczNHNyTzVsMGF5T25iRQ?oc=5",
+      "source": "Y Combinator India",
+      "publisher": "Hindustan Times",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
       "id": "eedf3ba86452",
       "date": "2026-12-14",
       "published": "2026-12-14T15:59:00+00:00",
@@ -37,6 +61,20 @@
       "region": "india",
       "sectors": [],
       "kind": "accelerator"
+    },
+    {
+      "id": "f48cfa92a2ab",
+      "date": "2026-12-14",
+      "published": "2026-12-14T11:29:34+00:00",
+      "title": "From smarter solar panels to next-generation batteries, IIT Kharagpur advances India's clean energy ambitions",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRHdYQnFnM1k1UkZ1ZmxHUkluOGZxX21OYk1VQlFTMG0yRkdzOHhLSk9ndThEeEJPWDFSelBOYUN0eVRvdXFHLWtDMV9GalhiM2xubnpfZ3BnZEw5a0E4U3Ztd2VQSTkyTTdtWl9zbnVaR3JMNV9TN3QtcTJLQ0tRaFFhXzlpLWU0anY3X1U5UzJrcjd1TDN0S3ViS01YamNMa3JNdDZaLVo4c0xudjVvbFhtWGY5WElXQjktQ1YtRUFXbzZxbW9waENQZ0NWcnB1U1dBUWNqc1lJVW8?oc=5",
+      "source": "IIT Kharagpur STEP",
+      "publisher": "Cityairnews",
+      "region": "india",
+      "sectors": [
+        "Sustainability"
+      ],
+      "kind": "incubator"
     },
     {
       "id": "c40996dbb889",
@@ -837,59 +875,6 @@
       "region": "india",
       "sectors": [],
       "kind": "grant"
-    },
-    {
-      "id": "f8637bfb9e97",
-      "date": "2026-12-02",
-      "published": "2026-12-02T11:53:54+00:00",
-      "title": "Centre announces first national call for Rs 2,000 crore BIRAC–RDI Fund to boost biotech sector",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdnAzXy1LR2dyblJkbzV3YlQ2bi1rdmJwWEFXQ2ZpSkUzQ1BSVVlJUmprSjRweDFYc1pva1pOT2lPNml3bUpVSXluU0hTN2RTV196RExFeXA4ZnFnYkQ3RFlfVHo0ZTNaMzVpZ211TVBZcWd5ejg3T0RsODdoZnAwWVpUc3hkQ3hQTDkySzNfd25vXzBVd0VwTTBsUC1zVjdhckNCbjNUTDZtY2RTTXJxQlJlSGtTRnhBNGtv?oc=5",
-      "source": "BIRAC BIG",
-      "publisher": "DD News",
-      "region": "india",
-      "sectors": [
-        "Healthcare"
-      ],
-      "kind": "grant"
-    },
-    {
-      "id": "c4d9b0c85e01",
-      "date": "2026-12-02",
-      "published": "2026-12-02T06:58:39+00:00",
-      "title": "Government announces first set of beneficiaries under BIRAC–RDI Fund",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYnZlVUk2aENXYzNpUmNqV2hycnJtczR5RTZ5NWVwWE1wMndYWERWbk1TTjdDR2hiZm51STdVQThGSzVJOHBzZ09YRjJiN1BRMmEzYUVlT3pIeWlwM0YtOTEzb3JrQXp1Zi12UU1DYTJKeUtHRjFHS0hoREFydDNXZkplT0hmdTF6bTR6d3VyTFV1WWVDTVpuRkxObm1Nd2J3emVKVXdzcFhYa0dwckRzZ251MzFEdXZ1Q01oNQ?oc=5",
-      "source": "RDI Fund",
-      "publisher": "BioSpectrum India",
-      "region": "india",
-      "sectors": [],
-      "kind": "grant"
-    },
-    {
-      "id": "e5be471ab4e1",
-      "date": "2026-12-02",
-      "published": "2026-12-02T06:57:28+00:00",
-      "title": "Government announces first set of beneficiaries under BIRAC–RDI Fund",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc1JJM2YwQ3NPdXRjNW05OXk0VDVRQVdkNkRiaHU1VDNGdnNnemhpZVRCWnp0cTMtM1phYzdpSHhHelVZZFlULVI5Z2tZMnFabGtoS0k5dUtZU09TV2VTVV9ZaWFWWlFxNXVtaklyNXhqdHM0RUlCLVFoeWFGZlQzajcwcGhlR0N6Z2gwSmEzQVl2dWo0WWhOUHVObUdSckE3OENoNV9ha1FHRHQwYWN3SExPUjRrSjZyMHMzeg?oc=5",
-      "source": "RDI Fund",
-      "publisher": "BioSpectrum India",
-      "region": "india",
-      "sectors": [],
-      "kind": "grant"
-    },
-    {
-      "id": "07f91e55f4a5",
-      "date": "2026-12-02",
-      "published": "2026-12-02T06:53:35+00:00",
-      "title": "Grevoro Takes 26% Stake in IISc-Incubated SciDentAi to Accelerate Low-Carbon Metals Manufacturing",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSkV5YlNYN3ZVZDcwd3FjM1RuNnBYc193VVhabUNkZEJ4RTBfclNUOXVMUjBlRXBDY0otbTM4VnVpMzdIbGs1NnBCM2c4ek1HOFA3dmlIQk1Ic01jdVlfa3FScUxzdklyUnQ1dG5xd1F4TmRjSUUycTMtSXVhd3lvSm5RVXV6RUNQTUFfVmZGb3N0MWdPM19CemprWU9YSDFIeTZ2M25xYThFbGpKTVRJeUhnMC1uMkdmb0cxRERUeER2NGdiR1ZlTndocVFPOTc5a2xN?oc=5",
-      "source": "IISc FSID / SID",
-      "publisher": "Indian Startup Times",
-      "region": "india",
-      "sectors": [
-        "Sustainability",
-        "Manufacturing"
-      ],
-      "kind": "incubator"
     }
   ]
 }
