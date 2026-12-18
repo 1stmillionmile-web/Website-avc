@@ -1,6 +1,104 @@
 {
   "items": [
     {
+      "id": "1f3b7df9b5d3",
+      "date": "2026-12-18",
+      "published": "2026-12-18T00:30:00+00:00",
+      "title": "Blume Ventures closes fifth flagship fund at $260 million, boosted by government-backed RDI Fund",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOb3VaLVJTd2NCRlpUZEF3RWV3UUhYR3prRWtMRU54QmVmTFZQTjVNeDByaVI0QXhwVVI4emRTWmxaTWZqNGRDUDdpeTlVVEVWbURoSktmemFHTk5nZEx5WVJNd1JpRThqRDBrMzVDQ2FPVzNGRkh3WnFOYUlraEE3QklpOUlBM0RvVzhYeXphdmdrUllkVEljRndUUXBCTmNSWG56bDYyanJpaWlia0tmT3VNOGlwQ0lCeXdocmRrczZCdDRKcUx2ckxQTi1qZU01SC1vM1E5ZnNrLUs3Z2NXRVN2RmNjM3h5dzdMUmNuRXF4aFXSAfgBQVVfeXFMTU9EdHN2aXZQUWtVM0NIeS1BZURiWGRpQ0o1R0NIbjNaRFctMnM1Uy1FZzVxbDlUNTh2MFhWdXRCSU0xNGxLanRaYUNURHpFdl9CcDROeU0xbFlDdVRndUFGbGs5d19qbHoweWF4a0tOWXlndWZkZFZldG96YXIxcnZseUsxdVJja0F4NnkyVkdnOVBZYUtDTzFzU21JYnptc044SXBmNXVRYWI0TTZqM29WS1FkWllBS0V6bXIxX2ZXWjNHZHZKcFMyMnpXdzRsSzNmT1luRnM5RVhmYkZwcDhDZlgwSjdtRG82MzY5ZEEzbTE5NXliZjA?oc=5",
+      "source": "RDI Fund",
+      "publisher": "The Economic Times",
+      "region": "india",
+      "sectors": [],
+      "kind": "grant"
+    },
+    {
+      "id": "a0f10e4f3957",
+      "date": "2026-12-17",
+      "published": "2026-12-17T16:30:00+00:00",
+      "title": "Peak XV, Sequoia Sell 10% Mamaearth Parent Stake for ₹1,636 Cr",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNenpTRzlFRExhMngtbkxGejNBcUNUZUJFb1NYdW9ENHJYcVVXTXVXSDVpLWsyMF9FVTR5cUJWclptdXhtWExkWXhmVS1ycXFLd1psZ2hYdXJzYjNiSjFxNU9lUUo0aDZZalk1SXlnd19vZ2lMT0tKWEJ4QXd0eWVSV0FUWjY1Y2dIWVdWeUJUbTZFOWFIRnBZaUI3ME9KcTVWNXBWOURTUklraGJMRExSSdIBtgFBVV95cUxNR1FETS1BUlFMT19VRTh6eEw3WXpuQ19NLVNCTXJITXREZTMxYjFvVXVxXzc3SnoyYTJsVk9rNXpiTl91ZUtUS2VGd0N0bGZMRDBSMGFEcWhKaXpvcDY3T012T1ZLeVdLUEFpUmZ1eEpuNkozUzNCaWtDYXhvWDB4UVJnQlJXcXNfNGlpdmJQOU9BaHlleENRMS1pMTZneExuUENMTGpJU29KMTlCNFYwTDNYdmhLdw?oc=5",
+      "source": "Peak XV Surge",
+      "publisher": "Rediff Money",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
+      "id": "d39005e86c0e",
+      "date": "2026-12-17",
+      "published": "2026-12-17T16:04:56+00:00",
+      "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc3h1ZzRURm1NUHpKZlZtNmtjUWRoLTRaLUNEOVJncVpteVBPRU9ENU5zR2JIOGlmOXVwM3gzMEh5QU0zV1BVM21FcDVFZmZwb1ZpQXAwcHhPdk8ydVJfTU1ZVkp3V3dkdk1JRFhjWVJFVER2c1dfSGdZTGlqb2Zxbk9fc1dIb09RdFV6VVhyVQ?oc=5",
+      "source": "Antler India",
+      "publisher": "Google Cloud",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
+      "id": "d60f8b4a2053",
+      "date": "2026-12-17",
+      "published": "2026-12-17T12:46:59+00:00",
+      "title": "Arthro Biotech lands $2.6M BIRAC grant to scale insect biotech",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeHEwQXdmckJpWFhYTFRpLTZLM3NvSnJockZVMVNEbFB0ZExsWXRpYVpZUl93bEhXWjNkenRqQjdCSjJ2b285OXc4ejlyNlVBR1d6bEIxOUhqN0FlaExITERlY1F0QVA1T01OcU9FZnZlQWpJWmhHN0tOa0o0SXJiV2RqUE41MVdvbkluYkJ3U0FvYVFZZmlXOUNJaw?oc=5",
+      "source": "BIRAC BIG",
+      "publisher": "Dealroom",
+      "region": "india",
+      "sectors": [
+        "Healthcare"
+      ],
+      "kind": "grant"
+    },
+    {
+      "id": "08f8117ec9ac",
+      "date": "2026-12-17",
+      "published": "2026-12-17T12:14:40+00:00",
+      "title": "T-Hub teams up with US venture studio to support Hyderabad startups in the US",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVUY5TDdWOXlsZzM5OVppdVFIX3hHX2pVQ21fV3JjOC1tOXNkX0JiSTN6MkRJdXZheHg2ZS1yVEZKZlhMWW9WelNfQnp5VjRlUF94LVlpcVFrNFdZR1owWlhpbmxaQzVCMG5FWjRkSkFqTmdsRjN1VWZpWjRmVG1TSHl4cDRXYUg1b2xvNXQ1d1JfSFBZNTIzbDVSX216OWFXTW9qdWdMWQ?oc=5",
+      "source": "T-Hub",
+      "publisher": "FlipItMoney",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
+    },
+    {
+      "id": "ae4773c34fe9",
+      "date": "2026-12-17",
+      "published": "2026-12-17T10:00:00+00:00",
+      "title": "How a Y Combinator-backed video startup is trying to take the pain out of AI filmmaking",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZjU2aGFxQjRSSVhwM2JZRXNpRFZzR3pBUW9rdy1wMEx5UkNnOWtFWThkaUxCZmtiSDVQWHlWQ2U0ajZITXk2SDdiRGlLZ0xIZDhsNzlaaDRRQUJCaUJRa29pVmFLZXZldV9ZVE9wZVRvOGdER0pCZFRjT3Nvb1lHSEQ5Tm9DMWVSQUVuYzJ1dUxycDEybXc?oc=5",
+      "source": "Y Combinator India",
+      "publisher": "Business Insider",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
+      "id": "35ebabb9c8f2",
+      "date": "2026-12-17",
+      "published": "2026-12-17T07:32:10+00:00",
+      "title": "Hyderabad startups get a direct route to Texas as T-Hub ties up with Launch Texas",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQb0Rzb3FpQVg5N3BBZHRUVVFMYWlXLWRIZ0JoVm9lbHBPQlZLdXBMWmI4d2ZCMzFzZEFCWjlfNnp5Z1VGcDFHNDNqTUlISnRVRXdHakpCS1dITkJnZDdEOUVwZF9IUE1hVWxjTk1ySzcxZ014MDdlZDNuMmtneDg5TWg4N3Utc0taaVpnaGRMNEJ5YzBEbDRhZ3NaMU9yTGZtOFEwSnk0a3Y3QV9iS254RWZvS21VS19KeUo3R2pFWmpvMFFsR2JaZGpIY2ZNSDhTb1I2b3FXZnJDcDg?oc=5",
+      "source": "T-Hub",
+      "publisher": "Telugu Times",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
+    },
+    {
+      "id": "9f88fb6a32c0",
+      "date": "2026-12-17",
+      "published": "2026-12-17T04:41:49+00:00",
+      "title": "IIT Kanpur opens registrations for Techkriti 2027, to be held from January 28 to 31",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPam16R2FtZE9BRVRyaXpLN0VRckpWYnM5YjR1LW5peFJEVXBtR0F6WVRscmRuRUdSNTBYRnZISnNQM2kzQmJfLWVuVjFwUkw1Mk1HOXdjcV9OUklyUjVJWEx6THRKTExPREQ1QVJRLVZzUDRLMU81UHhQWS1uTHFVWjU2ZUdDdkJEQVpPYlgyREJZdEVKU1lSdzJQOUI2bWl6d3o4VXlPNDZPSldpai1MZmJOWWJCUHhidmNwQVJtbzQ3UdIBxwFBVV95cUxQZEt1V2RNdVQ2c18zb3owMEVkV29SNDdJbU9wOUlIdlZDYWlsXzc0ejlfaGliRTc3YWJBT1pHdHhYRERrOUhndmc3dWtOQlhicnBPbmNHX2djYVpxb3lYOHhMWTFLUGNrTkQzYWloM2o4WlgyU3ZjdExWYUxfS0FiU2FKZ1Bzb3JqQy1tUV9aWkNKRmVZSEQ2eVRkdTZwRTY4ajFjZkpXZUFEWWFIcTIzUmNLUE9NUEJtSV8tcWE4ZGNCRzd2UnBR?oc=5",
+      "source": "SIIC IIT Kanpur",
+      "publisher": "Tech Observer Magazine",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
+    },
+    {
       "id": "b4fa55fd61fb",
       "date": "2026-12-17",
       "published": "2026-12-16T18:47:40+00:00",
@@ -283,6 +381,18 @@
       "region": "india",
       "sectors": [],
       "kind": "grant"
+    },
+    {
+      "id": "e599ec5b9782",
+      "date": "2026-12-11",
+      "published": "2026-12-11T06:05:57+00:00",
+      "title": "IIT Bombay, Madras and Kanpur Roll Out Rs 1,450-Crore Venture Funds For Campus Deep-Tech Startups: Report",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQanRnSTNCZWFpaEFfdlJ3VTdYZm5IZXppcE05WXhmNWV3d2JwTkpYUW9CSkxqZDJEYzZzdGNpYnNzRERaLThoRXA1Y2wzTDczaE9OanFEc1pNZ3BPOFZMc2k3X2w1NnhsZEROYktoRG5scHdUYl9TMjZXSVpBTWd3b2tHMzRfN3ZjaWxtM0dUUkJzdnFrbkZTVGhZQzNMcmJDZE1DUGdRR1ZfMTBnekRFalJ0TGxveDJVcFB0M1V5UFNNRU4tWG5nbFNta2VyVE9RbUlB0gHjAUFVX3lxTE9QcVdnaGdWTjNjT3FVX3cxa1VZTzlLY2RWTGxIOFVseDdfRzd2TFJFcUVfNEowM1ZnM3lPdENfZmF6Ym9QSVFpdkUwNEVDVy1RYjhNdkE0QlFQUVNMWXNqZHdva2k1b1J5eTh0RUNDQTZHR1NUVFZTeHNXSVhxTEo4YTlRMTRDcGJUeS1YQ1pKNURWNXdyQklmZFdLRHpGOEU2QmxXdzVvc3pFVFU1cG9zTFkwaWJVMFJPYXA0TGtiWW1nVTR1amw2LVpoN0JoM1RKaHJhYWR5OTJseDhfOFZPaXMw?oc=5",
+      "source": "SINE IIT Bombay",
+      "publisher": "Swarajya",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
     },
     {
       "id": "085d7de8ebfb",
@@ -787,90 +897,6 @@
       "region": "india",
       "sectors": [],
       "kind": "accelerator"
-    },
-    {
-      "id": "f2e195699661",
-      "date": "2026-12-04",
-      "published": "2026-12-04T18:09:51+00:00",
-      "title": "Y Combinator backs Interlatent as it builds video tools for AI agents",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNemE2cVhOQUZuQmw4b1c1NTZocW1rUGNlc3RRLUY2Nk1fXy1FQ0xldk9vVi05ZWRXWFlJWlY0M0R3Q1l4Q2hkWmc2Q1Y3Ri1KQTdpZU1LRUdJUWNhM0NIS3VNcmxNRU94YzB0MkZWQVAyMFlIVGZxRFhRUmRxd3M5VXFSckNPNnN5aUdWMWFWbldURmEwcUhjZV9WNzQ0WXRocmJPeEtR?oc=5",
-      "source": "Y Combinator India",
-      "publisher": "Superpower Daily",
-      "region": "india",
-      "sectors": [],
-      "kind": "accelerator"
-    },
-    {
-      "id": "ea8f683a373c",
-      "date": "2026-12-04",
-      "published": "2026-12-04T17:21:14+00:00",
-      "title": "'My Heart Is Full Of Pride': Madhuri Dixit Nene's Son's Startup Bags Investment From Y Combinator",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYmExYU9WaDRYdElsbTBBZkM4YmVieVRwcDNrZE9SenE0OUN0Qnk0TFNPZWtVQ1pYWkVKXzEwMnlaX0d4U1RKd1JvWmtKYmVwVm5ldlpJSTd6TFJvcUY0TkhobmpmMTEwZU0wUzhXNkFDU1EyS3F1MkliSGcyU3dJeHk2NzBwU1o3TEx1VjhnU2w1eVN4M0FobVBsQ3EydG5JREJORzVpM3FSeHg4a045dGFrbkZoY19scEJTcDFnQW1qN0hnUEFmcmlPNjVMUzduTFRGRUZn?oc=5",
-      "source": "Y Combinator India",
-      "publisher": "NDTV Profit",
-      "region": "india",
-      "sectors": [],
-      "kind": "accelerator"
-    },
-    {
-      "id": "188a30b91fa0",
-      "date": "2026-12-04",
-      "published": "2026-12-04T17:16:56+00:00",
-      "title": "Madhuri Dixit’s Son Ryan Nene’s AI Startup Selected For Y Combinator",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORHphSkFxb0RMUDRzUnVHQmxlMEdZek5KTVBtYWJobElfZlJkUE45MW9EZGJSMmtUSXAzRFhkV2Q3WHFnNkV6c0xZTTNkbEwxTXg1WmxhY2FyNEE4dHU1WlI2NFpfTlFWZXg1M0F0cjBQX0pRWXJBcy1RZ2FTQ2V2X3ZWNWxOU0M2bm8zN19sVkdRZlk?oc=5",
-      "source": "Y Combinator India",
-      "publisher": "IndiaWest",
-      "region": "india",
-      "sectors": [],
-      "kind": "accelerator"
-    },
-    {
-      "id": "2c0f63f6f747",
-      "date": "2026-12-04",
-      "published": "2026-12-04T14:19:00+00:00",
-      "title": "Meet Ryan Nene, Madhuri Dixit's 21-year-old son, as he enters Silicon Valley, gets Y Combinator backing f",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOX0stUjlkeE1yOTdRS2Vqc2xyUTIwci1xVXYwTlZfeVh5Q1NOQ2hjRHdDUWJ3bU9mZkd4c2o0Zl9ETWt3NWUza0ZabjZZUUF5Umo0dUluVURxQUxpYU1tUlVwYm44djI4V0w4bjczMTJVOHM5NlFWM3hOUmwzT2hZSHpULW81bkpma3FwN2Z0UERxVktjQ3ZodVlGc2RDSmxseThpNVFuVGp4Mlc0eHFuYUhhamdJbHcyeEk3WU1TUzFSQWM4VDAxSGpqOFEwNWhRVDJoUXFyNW9iMmRfME5qZzRGMVFqSS1nM210X041SVlKYXZVeUN2WDVXXy1aOWJPeUJoZVAySGJWTFJ0TGtPX1E3MNIBmAJBVV95cUxOM1hFVG5IQ1VOX1JSeXgtUy1MTDhnYXFrMXprS3BVQ09uMkJ2cVdJRVJlSi15azZ6TV9DellxNGFVSjByWE5zOGFock1ETzg4WHhhWXJrTWx0eWpWMG1ybU1TVm52d1VobkFaVmtJYTMyeVpqdGZvZk93MWotWVBNSFBwWld6cE1va1pCSV8xNzcyMzZyM2cxX2JMRXB0bDZIOVoyRFF3U1FoRnJaQmxjeG53bmJhUHlZYXlMQkxMM0NVaVdWbE1YbFRIbmNQQ3FrQXptUk9ieFhGNDc1NWJHWnJMZ2xhZjJLRnZLT2UzLUQ2bkhnOGJvVjF1SjA4Rk1MVGNkYnVQcHBIdG1BRWVMWTlRY2JweXkw?oc=5",
-      "source": "Y Combinator India",
-      "publisher": "The Times of India",
-      "region": "india",
-      "sectors": [],
-      "kind": "accelerator"
-    },
-    {
-      "id": "db9d7e200086",
-      "date": "2026-12-04",
-      "published": "2026-12-04T11:39:18+00:00",
-      "title": "Madhuri Dixit's 21-year-old son wins Y Combinator backing for maiden AI startup",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ0NZVl82ZGw3MDBHQkpiSFZLdTlDRVJEQ0pCaF8yN3h3RGtFT2hkRE9hOXUyOFpmekozeVA0dkVqVmV5VG41bXZWLWF0OGJ3ajJyaHdRM2RSMjA2X1RxMUZ3RzRpdVh1TE5oaGttTU80eDRfbk80al9DLTl0eWpiekNScnphQ3paWUplVUN6RC1WMXQweTZnVzlLOU9yel9VWGpkVWpsTy14RGhoT21xRGlrUVNJX1VzbTNCU2p0LVFNdVg2N0pEWVRES1lRb0tDZGFwdXFxR2pFYVl2LUHSAeMBQVVfeXFMUGF3NEN1MWRyMm5id3ZGdzh5UHJSUUw3Y2dnT2FDTTc0QUJuRGhpWFh0UjJFXzhVWktkc3ZicUFPczJSbGs1UFF0LXNxbXRQQzZraUlNczFVYzNPWGlOb2RTYS1SY3hxZlZGdkdkdm0zRHJLeG9pNGFPY2tPWmpKWW4wRmpTRG1GREEwa1c0SlgyaFhHSDVOT2pDRWwwbHQzamZaTkphbTBLLU4tSkx0cUMydEg3cVVlNTlERTRoLVBoam9sN2x3TnQ0VHhUb0FGMFZQTF9pSjV0RDJKVWZHOERXb2c?oc=5",
-      "source": "Y Combinator India",
-      "publisher": "India Today",
-      "region": "india",
-      "sectors": [],
-      "kind": "accelerator"
-    },
-    {
-      "id": "01d2435b1c8d",
-      "date": "2026-12-04",
-      "published": "2026-12-04T10:34:09+00:00",
-      "title": "Call for Applications: DST NIDHI-iTBI Ignition Grant for Innovators (India) - fundsforNGOs",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU0xjRVlrcjl3N0NsTmo0LWdsOTVhR211S3RveEdxZFVoM3V6bllaZzRBeVlidXE4QmppbGxDMElvbnJwRHNNVGNYUGxZTGh0WTZaMmNvNlBlV2VmWkh6Yjd4R3poSDlWZ2E4WXVtSVlVX0JwSXJBNGpmRXpXRDFGcV93bEMtV2x1OHFQWE9hWGxRdkJQN1FhanFvNk44cEdYNzhSOGZlNDZMRVg0ejFrWnRldHV1d9IBuwFBVV95cUxONHFubkJIamF4ay1hdkNaaUR1SE9lbmdZcDNPNlQ3bDBoT0ZNMHA5U00zS1VxNExIRkZyNmNwd3RDWlZZcXJmUnZkdHl0ZG0zUUhuZVNKd0dTVWFHdWFaQ25Nc0FpNWZZSEl2aDhpQVk2SDZTaEZqNnM5MTlkZU5jQkx4eGN0MVB3Tl9YeFdhS19nRTI4cksweHN1MjZudXNGV21nOU5UdHVQZUFQNnljdWY0ODFzNUd1dHFF?oc=5",
-      "source": "DST NIDHI",
-      "publisher": "Grants and Resources for Sustainability",
-      "region": "india",
-      "sectors": [],
-      "kind": "grant"
-    },
-    {
-      "id": "c6a23509d857",
-      "date": "2026-12-04",
-      "published": "2026-12-04T10:30:39+00:00",
-      "title": "Call for Applications: DST NIDHI-iTBI Ignition Grant for Innovators (India) - fundsforNGOs",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONHFubkJIamF4ay1hdkNaaUR1SE9lbmdZcDNPNlQ3bDBoT0ZNMHA5U00zS1VxNExIRkZyNmNwd3RDWlZZcXJmUnZkdHl0ZG0zUUhuZVNKd0dTVWFHdWFaQ25Nc0FpNWZZSEl2aDhpQVk2SDZTaEZqNnM5MTlkZU5jQkx4eGN0MVB3Tl9YeFdhS19nRTI4cksweHN1MjZudXNGV21nOU5UdHVQZUFQNnljdWY0ODFzNUd1dHFF0gG7AUFVX3lxTE40cW5uQkhqYXhrLWF2Q1ppRHVIT2VuZ1lwM082VDdsMGhPRk0wcDlTTTNLVXE0TEhGRnI2Y3B3dENaVllxcmZSdmR0eXRkbTNRSG5lU0p3R1NVYUd1YVpDbk1zQWk1ZllISXZoOGlBWTZINlNoRmo2czkxOWRlTmNCTHh4Y3QxUHdOX1h4V2FLX2dFMjhySzB4c3UyNm51c0ZXbWc5TlR0dVBlQVA2eWN1ZjQ4MXM1R3V0cUU?oc=5",
-      "source": "DST NIDHI",
-      "publisher": "Grants and Resources for Sustainability",
-      "region": "india",
-      "sectors": [],
-      "kind": "grant"
     }
   ]
 }
