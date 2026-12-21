@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "2017dc794258",
+      "date": "2026-12-20",
+      "published": "2026-12-20T12:53:15+00:00",
+      "title": "DPIIT updates loan guarantee scheme for startups, keeps Rs 20 crore cap",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbmZoTlRiLWlyVWgyTEhFWVYwZnd3b3EwOE94STZ0Rk03TDliR1JlN3BpZEJsaFR1aUxUR0l3NmZTUWxhX0o1WjFQZGVXc09kTWNCMjgtMkRqTS0xQWktT1E4YUZGQmVHUHVFaTd4dGRDeDhPdFJ2QjkzSzNzOE9sWWM2YUZ2ZEJNZ0NfdThPMkw2VG5CdEFkOURCd1AzQm5sd2c?oc=5",
+      "source": "DPIIT National Startup Awards",
+      "publisher": "YourStory.com",
+      "region": "india",
+      "sectors": [
+        "Financial Services"
+      ],
+      "kind": "grant"
+    },
+    {
       "id": "310c2189d798",
       "date": "2026-12-19",
       "published": "2026-12-19T16:43:34+00:00",
@@ -755,114 +769,6 @@
       "region": "india",
       "sectors": [],
       "kind": "accelerator"
-    },
-    {
-      "id": "1eee88cfb75f",
-      "date": "2026-12-07",
-      "published": "2026-12-07T15:17:33+00:00",
-      "title": "Centre Releases ₹3,000 Crore Under RDI Fund to Boost Industry Participation in Research",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd05BU3VYb1Q1TVQyQjFneWFuWTM0cEdMeW5YRXN0eDkwNFZyWTMyQWd0c1BocVZYbEhVbE1IZmFsejZXVHJUSlg5V1dETGZDRG1ES2p4OGVpWWRnTm1sOUllNVhOeHZDUnpkMEV0akdHXzFpeGNmZFotSWhCS1BqZDdoMjNGZXhlNW50eFlJU1YzQVBLbGE4M3pUN1BCQkMzUF9QU0ZWenVERXQ5MzVyUlF3UHVfWVUtc1JFMmdQY0M?oc=5",
-      "source": "RDI Fund",
-      "publisher": "Kashmir Convener",
-      "region": "india",
-      "sectors": [],
-      "kind": "grant"
-    },
-    {
-      "id": "0134b9f2ef09",
-      "date": "2026-12-07",
-      "published": "2026-12-07T13:27:06+00:00",
-      "title": "Govt Rolls Out Rs 2,000 Cr Through TDB as a part of Rs 1 Lakh Crore RDI Fund to Boost Industry Participation in Research, Innovation: Dr Jitendra",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOQU5rM1FaelpnWEJsSWl3RTZ3R0hIN2QtRkVXUkE2cHVvVHJnS2dnaGxibm1KWFRaMzRWaktjb2xtUHVOQks5eDVYOG02ekRIV2gteWd6QnM1d0pLRGExN21zTGpvRkt3NG1MajVjdnhvclNaMTZuQ0tRenZncGhwNTVyTVZJRU5ieFQyd29DbkVWS2U5ckVfQlFvcGpRYnlKbkVTOE1JWERsVWFFOGZiSDJWNzQ3bVZpUnhZLVZCTEtORGZvSXB0UmRQLWtUcWFGS2xlZmpHQVdHalF0T04wWjZWb0hUQUdxNWFlUGk2YzdqcGx5YmFr?oc=5",
-      "source": "RDI Fund",
-      "publisher": "The Earth News",
-      "region": "india",
-      "sectors": [],
-      "kind": "grant"
-    },
-    {
-      "id": "cd0f1f0f8e9a",
-      "date": "2026-12-07",
-      "published": "2026-12-07T11:38:13+00:00",
-      "title": "Madhuri Dixit’s son Ryan Nene secures Y Combinator backing for AI startup",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZzRXQmxPWVhMQl9mZVNtcU5Hb2VHam84ZU9ZdE5UTjdRSWoxUDMwQjFFekEwb3hsMWhqZVF1a2h4MTFXemxhTTFVVUk2ZWNzaldMYXF1cjk5amtQZG12SzBLcHlEUE9vNWVvYnhLMmlEcXE1cHJ2WFNMQVktMkpKbGhYOUZTYWhQUDlrWlBTSTFvSDNXNmMxNWRQdGJEVWJLc1p0QVEzSUdKeVlhbmtzTQ?oc=5",
-      "source": "Y Combinator India",
-      "publisher": "varindia",
-      "region": "india",
-      "sectors": [],
-      "kind": "accelerator"
-    },
-    {
-      "id": "03fe5df05ff4",
-      "date": "2026-12-07",
-      "published": "2026-12-07T10:23:37+00:00",
-      "title": "Sequoia To Y Combinator: VCs Whose Funding Doubles As Instant Startup Credibility",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT1ltRHZzZU5sWDhWQlhSNnlpeEJvU3Q3ZGRBM25LWnZBa2NoeEJCTUZNY25Mb1VnY3pHX0YwTERoS0E0al9NM0J6cHR6YndSSFowNkxBcVY3anM5SktWQWY0dHJyZUt2QnI1Z2RnUzRGOFM4eVJPSkJ1OUtpa0hFMjFvMm5lRVgxRDJ1NVBoSnphOVM4bUJjS0F3bkk0SFNvU0s2WlVQWTdDcThvM2NMalM5SHYxWTVCaTk0aWkzWTBQYlHSAcsBQVVfeXFMUG43emJyM0ljSnBqTGV3NXY5bDJWQzB4ekJsMms1MnlhXy1SdzlENkNRRmdsMUJhRm1zWnBnMVFkNllQV0tqMmNKb3JzWXJwLWxoOElHMVVJbjcyeGh4NmN5VE1BVTZWZVNvTzNUSnZOaGxjTEJJR0x6WE9yeGdXQjNjNlYxSFVLcTNYeU41NWJVdFF1OEM5ME1PUlNXQVZpNnhMWTJnY1ZxY0pLNjVpRF9WRUFIV29ZM0pJaDB1U3RXeld0NWhwYThjUW8?oc=5",
-      "source": "Y Combinator India",
-      "publisher": "NDTV Profit",
-      "region": "india",
-      "sectors": [],
-      "kind": "accelerator"
-    },
-    {
-      "id": "46210dff2e5e",
-      "date": "2026-12-07",
-      "published": "2026-12-07T08:49:26+00:00",
-      "title": "Madhuri Dixit’s son is building an AI startup. It’s already caught Y Combinator’s eye",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM2dZcFdMT3djaWFPa21rejBHbmk4ZV9UdTVfOUIyaTN6Z2hDOU0tSlFITlU2YzhucWpOdWNkODBzSlQzWmtIamVZNXBmWndYQXJmNmd1YkxCU0FoTEtkcVJIcWdfNTA5WUdGMUZNZXhFSUFNVlllSWhpUjVhdTVYZHZMaERqaHJUdGVUWVZ5ZVpOWXpMc1phTmNvWnYtUjg4eW82X204aTU1enNhMEFNUEZPdUxMcmk1amfSAb8BQVVfeXFMUGpJZXpmOThpT1JNTTNKcFlFV0xxRktxUzlRU1pjQlZYdWpNU1J0VGJNQ1NSaGhMWVZLV18tZHJxWW1kc2NnYzh6bzE4aU0ta1RVVThVTVNPd2pHd29PcjFVSkNuYktuQ3NYWlhhVXV0bXkzX2NWa2FsYkJ6eFNFMFN0UW5Oay1VSGxNaDZoa0x4X1k4a3dfaEZoaklINFRaTnJENjd1M3pEeFZlNTJuQS1xblRyX1JoNHlLOVNfWkU?oc=5",
-      "source": "Y Combinator India",
-      "publisher": "ThePrint",
-      "region": "india",
-      "sectors": [],
-      "kind": "accelerator"
-    },
-    {
-      "id": "8cff299a133f",
-      "date": "2026-12-07",
-      "published": "2026-12-07T06:06:43+00:00",
-      "title": "IIT Bombay-incubated Thrivia targets India's small travel operators with AI booking platform",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPZkF2Qno2TUtaMVlZd1ZJZUx2eE5xN2hoU2hDZWVSelo4UnZTYWhJLW95QU1zNUx0cnB6SDVxNHB3N2VnUk91VVljaTA0cnFfc052NS1vMTc3cldCOURBdGpXaTVxdW56UHVEX2tMSDFSWEtXY0V1Q01LTldlOVp0d0R4LUJ5S05ld0J3OHc2VWl1SzZOZDNCSi1ock1HMzlEeW9mMEFyLWVrZ20tOXFBaFE4VmNsaTdvemQwNHQ2V1ZEV3VMOFh6bEhxb3dKbm1RRzJxODZQUHRxdUxzVlVlYzlqYjdjX0dSQ0dWNlBJZ3dPRnduLUd5VDNRekdmMEJlSVRGeVliNENUX2ticlHSAZMCQVVfeXFMUGVscWJ4VEVPR1VZWTV2M1ZFbEtzNkNGaENwVkFpMVYtTng3QW9fTkFGeDZGemVWam5PYWNLSkNoUVRzUFJsTHlUYmJ1d05IVEwtVkpNTC1acE4zTFc5OE44QmlVNFNpbE5takNYSmVfTmgyRjFqZXdyOFVPbWJmRFp6U1A2VmFENEx1UU84S1ZIX3VoUjRvelM5RFFxZFV4cjVOamVrcmt4VDN3NXV3bEFFR2pjUHVpRFlQcmViSG9FM2RIUlFnOE1WRXpkYnV6R0F0dnZJMG9MR2NfSk5EVm5NREZLREFNR2RJSnlHUk5LWUVnSGhJWnZkT3ZKWXJYYWpOZnN2Y1VENEJwckNMNzgxdVE?oc=5",
-      "source": "SINE IIT Bombay",
-      "publisher": "ET TravelWorld",
-      "region": "india",
-      "sectors": [],
-      "kind": "incubator"
-    },
-    {
-      "id": "ba02fac5a68d",
-      "date": "2026-12-07",
-      "published": "2026-12-07T03:56:17+00:00",
-      "title": "Who is Ryan Nene? Meet Madhuri Dixit's 21-year-old son who secured Y Combinator funding; what is his AI st",
-      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQQ2p5cExhM2o3a3FNRkxXQVVLRms4WVFsZ2kySVBKcDZMZmZNRzlnOHB1OWxFRG1PdkM1TzQ2LTdKYjVhcEFPRC1sR3A3aHFkRzhBclQ1ZHlJeDFrRkFzVFJDWFUzRVhSczN5NXZMZDQzU2lnQ1RaejZvdEp0WUY2U0V0TDNZT2M4T3RJdmcxN2Nzc014MFZUNktRaDAzX0NkT3dhdzF0MUNSSjZoeTk4Qm9IVTI1MERJRnNobVJQaVBiaElKYjlBMjhGNXVDcUpENG1yTTJuLXVMZVY5SlFBcVJ1eTVvZzlhU1laaEFVWXZOeEhxaXpJX0xUS0E1Vmw2czJ2SkN1RWZOVlgxVFJEeFhIZlVfdEo2c2ZPWXVsVDBKMHVnWThrZlp4aGN4SDlVWkxBS3RWR1lOWm9yS242MkZVT3U1ODk4NV9EVUlTX2tMQdIB1wJBVV95cUxOVC04RnJzLU9naU5YczJXblNMc0o3ZzRnQnFWb1pGUXhCUnVGbFBmdzZpcTQ4VTg3anRvd21XSEl6RE5RN0YyZzlrMDRQbnhMZkFLY2p4cVhQWmw3TUxXbE1EbG5Uakk4anlWN2NUSWJwRkphRWlRNnEwVGMwTjNMa1d1NDdRei1sMm1OUHNCb2lOZmpySF9kOFg3SmNLSnhqN0lzUGJVWGFXMWFUa0dZQU9uM1lNbHJWbl9RNDVLYm1pLVhxdC1Ua3d5aUFFd2NRVHVPQXZLVkpzd082N2hualRQNnFDN2NIR2NFdE9aLXByT1BtODFWLWN4RjY3RmtUa21zSHdMSjh2THlzbDVqbkRqRDYybUJYaU5teWd0QlBCWk53RjB3RDhkTS1XUkR3U0ExY25MUl93NURLYmZ4ZkJpczNaRUdfVzBOYkVjMUxZQWZKVGRR?oc=5",
-      "source": "Y Combinator India",
-      "publisher": "The Economic Times",
-      "region": "india",
-      "sectors": [],
-      "kind": "accelerator"
-    },
-    {
-      "id": "f74760420644",
-      "date": "2026-12-07",
-      "published": "2026-12-07T03:41:17+00:00",
-      "title": "Madhuri Dixit, Y Combinator in one tweet? Internet calls it a 2026 bingo moment",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWXJrZTFGR2xKb1VvRWZDb2wwck5FVVlRWFIzSDlzWW1qTnRfalBfQ2RxbEcwVEVhaFlQQkJwOElkYXlLU0ZiM01zajVzR3pnUFd1SlJqNFh0clY1elNiSnpSQzBQRjhSbl84SjJ6aS1qemdpeVZfWEg0RUg3MXVXLXlNdUZBU3VmcGh0cy1aYUhyVWVvNENqOFRDSGRYd00weUJ1c3k3OEVSV3AxdHNTTTNkbXM2aVlScGJnSDROY1RJa3BzdkJ4Q20xbEFUaFhpM1JMSlh4Z2ptZ9IB3wFBVV95cUxObU50TzYxRGZLUFlYcGJ4VDE4eURGLTVURGIyVEpQeTRZWEFGOEtkOXhxQzMyVGxxeHBlYkgwUlpCbXozSkk1aVdaM1lYamQ3LXZsTlZHZnpyM3BJaFNBRHA3YldGbjVPREd1blRhaGFpT1FIM1UtS09oUzJyMThoZDhBWE41SFczN19xWGxvV3RwWWxVVXhzaTFoaTdiWW82ZXNQVFFha0VXaDIyZmhGWi0xeHp2UUxSX0NWTXhFajk3cVkxbDhzUWJOTThhQXJCNWRtYnhfX0o2LV81Slow?oc=5",
-      "source": "Y Combinator India",
-      "publisher": "India Today",
-      "region": "india",
-      "sectors": [],
-      "kind": "accelerator"
-    },
-    {
-      "id": "f932fcc516f0",
-      "date": "2026-12-07",
-      "published": "2026-12-07T01:42:27+00:00",
-      "title": "IIT Bombay professor's chip-aging startup Relsym raises seed round",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYWQ0VUNWenFIcE93bnJPeW9uTmZJblI2by1KUHNPSGM1Njd2aTgwMG1qSkVRbGQ1dnBHNkVQYU5jN0dVQ1NyRXR3YlZJcHpUTFBtUWl2ZnpTYjI1OUFQME9CblZnVXRZT3dDVmZrNzJ5V3o0eDZhSVE3cmxpdGRSRzBQdlR1UVBsemlZUFRyZ2JZTm43QWhhbXlGR3FabkdBV2c?oc=5",
-      "source": "SINE IIT Bombay",
-      "publisher": "Dealroom",
-      "region": "india",
-      "sectors": [],
-      "kind": "incubator"
     }
   ]
 }
