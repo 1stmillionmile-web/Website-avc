@@ -7,7 +7,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { readXlsx, readCsv, guessLayout, xlsxBytes, gzipSync, strToU8, strFromU8, linkedinUrl, colLetter } from "./sheetfile";
 import { highlightOptions, tagsOf, yearsOf } from "./screening";
-import { api, store, Card, MultiSelect } from "./StealthBoard";
+import { api, store, view, Card, MultiSelect } from "./StealthBoard";
 import { SENIORS, FIELDS, FINAL_COLUMN, mapColumns, applyAiRoles, pickOf, profileFromRow, sectorKey, sectorsOf, sectorOptions } from "./review";
 // This tab only presents the sheet: no Priority and no screening hints. Years show only when they are
 // exact: the sheet's own figure, or worked out from full LinkedIn dates (first degree + first real job).
@@ -245,6 +245,8 @@ export default function ReviewBoard() {
   const pending = useRef({});
   const timer = useRef({});
   const grid = useRef(null);
+  const backTo = useRef(0); // row to return to once the sheet is shown again
+  const jump = useRef(-1); // card to jump to, -1 = none
 
   useEffect(() => { const w = store.get(WHO_STORE); if (SENIORS.includes(w)) setWho(w); }, []);
   const chooseWho = (w) => { setWho(w); store.set(WHO_STORE, w || null); };
@@ -292,7 +294,13 @@ export default function ReviewBoard() {
       for (const [r, v] of Object.entries(mine.m)) { if (v) { decisions[r] = v; decision_by[r] = mine.by; } else { delete decisions[r]; delete decision_by[r]; } }
       for (const [r, t] of Object.entries(mine.t)) { if (t) remarks[r] = { text: t, by: mine.by }; else delete remarks[r]; }
       setSheet({ ...d, decisions, decision_by, remarks });
-      if (!quiet) { setFrozen(decisions); setActive(0); setLimit(PAGE); }
+      if (!quiet) {
+        const saved = view.load("review", id);
+        const f = saved.filters;
+        if (f) { setMark(f.mark || "any"); setFirstBy(f.firstBy || "any"); setQuery(f.query || ""); setTags(f.tags || []); }
+        backTo.current = saved.row;
+        setFrozen(decisions); setActive(0); setLimit(PAGE);
+      }
       if (hasPending(mine)) scheduleSave(id);
     } catch (ex) { fail(ex); } finally { setLoading(false); }
   // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -463,6 +471,16 @@ export default function ReviewBoard() {
 
   const refilter = (fn) => { fn(); setFrozen(sheet?.decisions || {}); setActive(0); setLimit(PAGE); };
 
+  // Go back to the row someone was on (or the next one still shown), then keep remembering the place.
+  useEffect(() => {
+    if (!sheet || loading) return;
+    const row = backTo.current;
+    backTo.current = 0;
+    const i = row ? shown.findIndex((x) => x.r >= row) : 0;
+    if (i > 0) { jump.current = i; setActive(i); setLimit((l) => Math.max(l, i + PAGE)); return; }
+    view.save("review", sheet.id, { mark, firstBy, query, tags }, shown[Math.min(active, shown.length - 1)]?.r);
+  }, [sheet, loading, shown, active, mark, firstBy, query, tags]);
+
   // ---- keyboard (same keys as the Stealth tab)
   useEffect(() => {
     if (!sheet) return;
@@ -510,7 +528,10 @@ export default function ReviewBoard() {
   }, [sheet, shown, active, limit, setDecision, who]);
 
   useEffect(() => {
-    grid.current?.querySelector(".sf-card.active")?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    const back = jump.current >= 0; // coming back after a refresh: go straight there, no slow scroll
+    if (back && jump.current !== active) return; // that card is picked in the next render
+    jump.current = -1;
+    grid.current?.querySelector(".sf-card.active")?.scrollIntoView(back ? { block: "center", behavior: "instant" } : { block: "nearest", behavior: "smooth" });
   }, [active, shown]);
 
   const sentinel = useRef(null);

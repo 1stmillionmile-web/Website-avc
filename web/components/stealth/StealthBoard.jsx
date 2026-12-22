@@ -18,6 +18,20 @@ export const store = {
   set: (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch {} },
 };
 
+// Where someone was in a sheet, so a refresh brings them back to it. The place (row) is kept in this browser;
+// filters only until the tab is closed, so a forgotten filter can't hide founders days later.
+export const view = {
+  load: (ns, id) => {
+    let filters = null;
+    try { filters = JSON.parse(sessionStorage.getItem(`${ns}-filters-${id}`) || "null"); } catch {}
+    return { filters, row: Number(store.get(`${ns}-row-${id}`)) || 0 };
+  },
+  save: (ns, id, filters, row) => {
+    try { sessionStorage.setItem(`${ns}-filters-${id}`, JSON.stringify(filters)); } catch {}
+    if (row) store.set(`${ns}-row-${id}`, String(row));
+  },
+};
+
 class ApiError extends Error {
   constructor(status, message, extra) { super(message); this.status = status; this.extra = extra; }
 }
@@ -285,6 +299,18 @@ function Remark({ remark, onSave }) {
   const [text, setText] = useState(remark?.text || "");
   useEffect(() => setText(remark?.text || ""), [remark?.text]);
   const commitIt = () => { if (text.trim() !== (remark?.text || "")) onSave(text.trim()); };
+  // Page refreshed, closed or hidden in the middle of typing: keep what is typed so far.
+  const latest = useRef(commitIt);
+  latest.current = commitIt;
+  const typed = text.trim() !== (remark?.text || "");
+  useEffect(() => {
+    if (!typed) return;
+    const leave = () => latest.current();
+    const hide = () => { if (document.visibilityState === "hidden") leave(); };
+    window.addEventListener("pagehide", leave);
+    document.addEventListener("visibilitychange", hide);
+    return () => { window.removeEventListener("pagehide", leave); document.removeEventListener("visibilitychange", hide); };
+  }, [typed]);
   return (
     <div className="sf-remark">
       <input value={text} maxLength={200} placeholder="One-line remark… (R)" aria-label="Remark"
@@ -389,6 +415,8 @@ export default function StealthBoard() {
   const pending = useRef({});
   const timer = useRef({});
   const grid = useRef(null);
+  const backTo = useRef(0); // row to return to once the sheet is shown again
+  const jump = useRef(-1); // card to jump to, -1 = none
 
   useEffect(() => { const w = store.get(WHO_STORE); if (TEAM.includes(w)) setWho(w); }, []);
   const chooseWho = (w) => { setWho(w); store.set(WHO_STORE, w || null); };
@@ -441,7 +469,13 @@ export default function StealthBoard() {
       for (const [r, v] of Object.entries(mine.m)) { if (v) { decisions[r] = v; decision_by[r] = mine.by; } else { delete decisions[r]; delete decision_by[r]; } }
       for (const [r, t] of Object.entries(mine.t)) { if (t) remarks[r] = { text: t, by: mine.by }; else delete remarks[r]; }
       setSheet({ ...d, decisions, decision_by, remarks });
-      if (!quiet) { setFrozen(decisions); setActive(0); setLimit(PAGE); }
+      if (!quiet) {
+        const saved = view.load("stealth", id);
+        const f = saved.filters;
+        if (f) { setShow(f.show || "filled"); setMark(f.mark || "any"); setPrio(f.prio || "any"); setQuery(f.query || ""); setTags(f.tags || []); }
+        backTo.current = saved.row;
+        setFrozen(decisions); setActive(0); setLimit(PAGE);
+      }
       if (hasPending(mine)) scheduleSave(id);
     } catch (ex) { fail(ex); } finally { setLoading(false); }
   // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -635,6 +669,16 @@ export default function StealthBoard() {
 
   const refilter = (fn) => { fn(); setFrozen(sheet?.decisions || {}); setActive(0); setLimit(PAGE); };
 
+  // Go back to the row someone was on (or the next one still shown), then keep remembering the place.
+  useEffect(() => {
+    if (!sheet || loading) return;
+    const row = backTo.current;
+    backTo.current = 0;
+    const i = row ? shown.findIndex((x) => x.r >= row) : 0;
+    if (i > 0) { jump.current = i; setActive(i); setLimit((l) => Math.max(l, i + PAGE)); return; }
+    view.save("stealth", sheet.id, { show, mark, prio, query, tags }, shown[Math.min(active, shown.length - 1)]?.r);
+  }, [sheet, loading, shown, active, show, mark, prio, query, tags]);
+
   // ---- keyboard: arrows move, Space toggles Yes/No, Y/N set and move on, Backspace clears, O opens LinkedIn
   useEffect(() => {
     if (!sheet) return;
@@ -684,8 +728,10 @@ export default function StealthBoard() {
   }, [sheet, shown, active, limit, setDecision, who]);
 
   useEffect(() => {
-    const el = grid.current?.querySelector(".sf-card.active");
-    el?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    const back = jump.current >= 0; // coming back after a refresh: go straight there, no slow scroll
+    if (back && jump.current !== active) return; // that card is picked in the next render
+    jump.current = -1;
+    grid.current?.querySelector(".sf-card.active")?.scrollIntoView(back ? { block: "center", behavior: "instant" } : { block: "nearest", behavior: "smooth" });
   }, [active, shown]);
 
   // Load more cards when the bottom comes into view.
