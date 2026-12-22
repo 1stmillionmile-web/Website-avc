@@ -2,7 +2,7 @@
 // finds which column holds what, and builds the card for each founder.
 
 // Who gives the final Yes/No.
-export const SENIORS = ["Vatsal", "Arpita", "Avisha", "Amit", "Aditi"];
+export const SENIORS = ["Vatsal", "Arpita", "Avisha", "Amit", "Aditi", "Dev"];
 export const MAX_REVIEW_SHEETS = 5;
 export const FINAL_COLUMN = "Final Yes/No (by)";
 
