@@ -4,8 +4,10 @@
 // Who works on this tab. Marks and remarks are saved with the chosen name.
 export const TEAM = ["Vatsal", "Avisha", "Arpita", "Aditi", "Amit", "Yogesh"];
 
-// "Priority for Asha" = studied at one of these AND more than PRIORITY_MIN_YEARS of work AND not a student.
+// "Priority for Asha" = studied at one of these AND more than PRIORITY_MIN_YEARS of work AND not a student
+// AND not in stealth for more than PRIORITY_MAX_STEALTH_MONTHS.
 export const PRIORITY_MIN_YEARS = 5;
+export const PRIORITY_MAX_STEALTH_MONTHS = 18; // 1.5 years
 // Full names where a short form is ambiguous (e.g. "MIT" also matches MIT Pune / Manipal).
 const TOP_SCHOOLS = [
   // India
@@ -118,7 +120,26 @@ function educationText(sheet, row) {
   return cols.map((i) => row.cells[i] || "").join(" | ");
 }
 
+// ---- Time in stealth = from the start of the oldest stealth role that is still current ("… - Present").
+const STEALTH_ROLE = /stealth|confidential|undisclosed|not disclosed/i;
+
+/** Months in stealth as of today, or null when LinkedIn shows no current stealth role with a start date.
+ * A start with only a year counts from December of that year, so nobody is dropped on a guess. */
+export function stealthMonths(sheet, row, now = new Date()) {
+  const p = sheet.profiles[row.r];
+  if (p?.status !== "ok") return null;
+  const months = [];
+  for (const line of [...(p.experience || []), ...(p.experience_more || [])]) {
+    const m = /(?:\b([A-Z][a-z]{2})[a-z]*\.? )?((?:19|20)\d{2}) - (?:present|current|now)\b/i.exec(line);
+    if (!m || !STEALTH_ROLE.test(line)) continue;
+    const mon = m[1] ? MONTHS.indexOf(m[1].toLowerCase()) : -1;
+    months.push((now.getFullYear() - Number(m[2])) * 12 + now.getMonth() - (mon >= 0 ? mon : 11));
+  }
+  return months.length ? Math.max(0, ...months) : null;
+}
+
 export function priorityFor(sheet, row) {
+  if ((stealthMonths(sheet, row) ?? 0) > PRIORITY_MAX_STEALTH_MONTHS) return false;
   const { years } = yearsOf(sheet, row);
   return topSchool(educationText(sheet, row)) && years != null && years > PRIORITY_MIN_YEARS && !isStudent(sheet, row);
 }
