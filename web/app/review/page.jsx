@@ -13,7 +13,7 @@ export default function ReviewPage() {
   return (
     <div className={`${heading.variable} ${body.variable}`}>
       <h1>Final Review</h1>
-      <p className="sub">The second round: upload the founders marked Yes in the first round, and a senior gives the final Yes or No on each one.</p>
+      <p className="sub">The second round: upload the founders marked Yes in the first round, and a senior gives the final Yes, No or Track on each one.</p>
       <ReviewBoard />
     </div>
   );

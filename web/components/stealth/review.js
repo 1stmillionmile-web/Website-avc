@@ -104,11 +104,12 @@ export function applyAiRoles(headers, mapped, answer) {
   return { map, roles, unknown: [] };
 }
 
-/** First-round mark in a cell: "Y", "N" or "". Accepts Yes / Y / No / N / "N - segment"... */
+/** First-round mark in a cell: "Y", "N", "T" (Track) or "". Accepts Yes / Y / No / N / "N - segment"... */
 export function pickOf(cell) {
   const v = String(cell ?? "").trim();
   if (/^y(es)?\b/i.test(v)) return "Y";
   if (/^no?\b/i.test(v)) return "N";
+  if (/^track\b/i.test(v)) return "T";
   return "";
 }
 

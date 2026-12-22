@@ -1,7 +1,8 @@
-// Final Review: save the final Yes/No and one-line remarks, with which senior made them.
-// Body: { by: "<senior>", changes?: { "<row>": "Y" | "N" | "" }, remarks?: { "<row>": "text" | "" } }
+// Final Review: save the final Yes/No/Track and one-line remarks, with which senior made them.
+// Body: { by: "<senior>", changes?: { "<row>": "Y" | "N" | "T" | "" }, remarks?: { "<row>": "text" | "" } }
 import { guard, json, commit, pretty, errorResponse, SHEET_ID } from "@/lib/stealth";
 import { SENIORS } from "@/components/stealth/review";
+import { MARKS } from "@/components/stealth/screening";
 
 export const dynamic = "force-dynamic";
 
@@ -20,7 +21,7 @@ export async function POST(req, { params }) {
   }
   const by = SENIORS.find((n) => n === body?.by);
   if (!by) return json({ error: "Choose who is reviewing first." }, 400);
-  const marks = Object.entries(body?.changes || {}).filter(([r, v]) => ROW.test(r) && ["Y", "N", ""].includes(v));
+  const marks = Object.entries(body?.changes || {}).filter(([r, v]) => ROW.test(r) && (v === "" || Object.hasOwn(MARKS, v)));
   const notes = Object.entries(body?.remarks || {})
     .filter(([r, v]) => ROW.test(r) && typeof v === "string")
     .map(([r, v]) => [r, v.replace(/\s+/g, " ").trim().slice(0, 200)]);

@@ -123,6 +123,7 @@ pre.log { background: #1f1e1d; color: #eee; padding: 12px; border-radius: var(--
 .sf-card.active { z-index: 2; transform: scale(1.03); }
 @media (prefers-reduced-motion: reduce) { .sf-card.active { transform: none; } }
 .sf-card.yes { background: #2b4a3f; border-color: #3f6b58; }
+.sf-card.track { background: #2a4360; border-color: #41658c; }
 .sf-card.no { background: #3a3340; border-color: #54485a; opacity: .82; }
 .sf-top { display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; color: #8f98aa; font-size: 11.5px; margin-bottom: 6px; }
 .sf-hint { background: #4a3b22; color: #f3cf7a; border-radius: 99px; padding: 0 7px; }
@@ -139,11 +140,12 @@ pre.log { background: #1f1e1d; color: #eee; padding: 12px; border-radius: var(--
 .sf-none { color: #8f98aa; font-style: italic; }
 .sf-foot { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: auto; padding-top: 10px; color: #8f98aa; font-size: 12px; }
 .sf-foot a { color: #e2ea6a; }
-.sf-yn { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+.sf-yn { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin-top: 10px; }
 .sf-yn button { background: transparent; color: #c6ccd7; border: 1px solid #4a5670; border-radius: 6px; padding: 5px 0; font-weight: 700; }
 .sf-yn button:hover { border-color: #8f98aa; }
 .sf-yn button.on-y { background: #3fae7a; border-color: #3fae7a; color: #0f2219; }
 .sf-yn button.on-n { background: #d66a5e; border-color: #d66a5e; color: #2a0f0c; }
+.sf-yn button.on-t { background: #6fb1ee; border-color: #6fb1ee; color: #0d2136; }
 
 .sf-who { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 8px 12px; border-radius: var(--radius);
   border: 1px solid var(--line); background: var(--panel); margin-bottom: 10px; font-size: 13px; }
@@ -169,6 +171,7 @@ pre.log { background: #1f1e1d; color: #eee; padding: 12px; border-radius: var(--
 .sf-pick { margin-top: 10px; padding: 8px 10px; border-radius: 8px; background: rgba(255, 255, 255, .06); font-size: 13px; line-height: 1.45; }
 .sf-pick-y { color: #8fe0b0; }
 .sf-pick-n { color: #f0a3a3; }
+.sf-pick-t { color: #9ccbf5; }
 .sf-pick-remark { color: #d9dde6; font-style: italic; margin-top: 3px; }
 .sf-pick-tags { color: #c9cfdb; margin-top: 3px; font-size: 12px; }
 .sf-pick .sf-more { margin-top: 4px; }

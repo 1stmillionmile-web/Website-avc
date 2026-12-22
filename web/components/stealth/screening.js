@@ -4,6 +4,10 @@
 // Who works on this tab. Marks and remarks are saved with the chosen name.
 export const TEAM = ["Vatsal", "Avisha", "Arpita", "Aditi", "Amit", "Yogesh"];
 
+// The marks a card can get (saved as the letter). Track = not a yes yet, keep an eye on them.
+export const MARKS = { Y: "Yes", N: "No", T: "Track" };
+export const markText = (v) => MARKS[v] || "";
+
 // "Priority for Asha" = studied at one of these AND more than PRIORITY_MIN_YEARS of work AND not a student
 // AND not in stealth for more than PRIORITY_MAX_STEALTH_MONTHS.
 export const PRIORITY_MIN_YEARS = 5;

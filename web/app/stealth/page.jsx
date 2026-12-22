@@ -12,7 +12,7 @@ export default function StealthPage() {
   return (
     <div className={`${heading.variable} ${body.variable}`}>
       <h1>Stealth Founders</h1>
-      <p className="sub">Founders building in stealth (from Tracxn). LinkedIn details fill in automatically from Firecrawl, top of the sheet first; mark each one Yes or No for Asha.</p>
+      <p className="sub">Founders building in stealth (from Tracxn). LinkedIn details fill in automatically from Firecrawl, top of the sheet first; mark each one Yes, No or Track for Asha.</p>
       <StealthBoard />
     </div>
   );

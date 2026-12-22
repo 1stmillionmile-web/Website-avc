@@ -66,7 +66,7 @@ The whole site and every `/api` route sit behind one team password (`web/middlew
 
 ## Stealth Founders tab
 
-Upload a Tracxn stealth-founder sheet (.xlsx or .csv, max 2 at a time). A few LinkedIn profiles a day are filled in automatically; mark each founder Yes/No with the keyboard; download everything as Excel.
+Upload a Tracxn stealth-founder sheet (.xlsx or .csv, max 2 at a time). A few LinkedIn profiles a day are filled in automatically; mark each founder Yes/No/Track with the keyboard; download everything as Excel.
 
 - **Data is private:** sheets, LinkedIn results and Yes/No live in the private repo `1stmillionmile-web/avc-stealth-data`, never in this public repo. The site reads and writes it through `/api/stealth` (`web/lib/stealth.js`), only after the passcode.
 - **Filling:** the private repo's GitHub Action runs `stealth/fill.py` (from this repo) 7 times a day at varied times, 1 profile per run (`config.json` there: `per_day`, `per_run`). Profiles come from the Apify actor `harvestapi/linkedin-profile-scraper` (no LinkedIn login, no browser). About is summarised by free Gemini when the `GEMINI_API_KEY` secret is set there.

@@ -1,11 +1,11 @@
 "use client";
 // Stealth Founders tab: upload a sheet (max 2), watch LinkedIn data fill in a few a day,
-// mark each founder Yes/No with the keyboard, download everything as Excel.
+// mark each founder Yes/No/Track with the keyboard, download everything as Excel.
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   readXlsx, readCsv, guessLayout, xlsxBytes, buildDownload, gzipSync, gunzipSync, strToU8, strFromU8, linkedinUrl, colLetter,
 } from "./sheetfile";
-import { TEAM, priorityFor, yearsOf, highlightColumn, highlightOptions, tagsOf } from "./screening";
+import { TEAM, markText, priorityFor, yearsOf, highlightColumn, highlightOptions, tagsOf } from "./screening";
 
 const KEY_STORE = "stealth-passcode";
 const WHO_STORE = "stealth-who";
@@ -333,7 +333,7 @@ export function Card({ sheet, row, status, decision, decisionBy, remark, years, 
   const sheetName = sheet.name_col >= 0 ? row.cells[sheet.name_col] : "";
   const url = linkedinUrl(row.cells[sheet.linkedin_col]);
   return (
-    <div className={`sf-card${active ? " active" : ""}${decision === "Y" ? " yes" : decision === "N" ? " no" : ""}`}
+    <div className={`sf-card${active ? " active" : ""}${decision === "Y" ? " yes" : decision === "N" ? " no" : decision === "T" ? " track" : ""}`}
       data-r={row.r} onMouseDown={onPick} role="group" aria-label={`Row ${row.r}`}>
       <div className="sf-top">
         <span>Row {row.r}</span>
@@ -379,10 +379,11 @@ export function Card({ sheet, row, status, decision, decisionBy, remark, years, 
       </div>
       {pick}
       <Remark remark={remark} onSave={onRemark} />
-      {decisionBy && decision && <div className="sf-markby">{markPrefix ? `${markPrefix}: ` : ""}{decision === "Y" ? "Yes" : "No"} by {decisionBy}</div>}
+      {decisionBy && decision && <div className="sf-markby">{markPrefix ? `${markPrefix}: ` : ""}{markText(decision)} by {decisionBy}</div>}
       <div className="sf-yn">
         <button tabIndex={-1} className={decision === "Y" ? "on-y" : ""} onMouseDown={(e) => e.preventDefault()} onClick={() => onMark(decision === "Y" ? "" : "Y")}>Yes</button>
         <button tabIndex={-1} className={decision === "N" ? "on-n" : ""} onMouseDown={(e) => e.preventDefault()} onClick={() => onMark(decision === "N" ? "" : "N")}>No</button>
+        <button tabIndex={-1} className={decision === "T" ? "on-t" : ""} onMouseDown={(e) => e.preventDefault()} onClick={() => onMark(decision === "T" ? "" : "T")}>Track</button>
       </div>
     </div>
   );
@@ -511,7 +512,7 @@ export default function StealthBoard() {
   }, [running, loadInfo, loadSheet, pickId]);
 
   // ---- saving Yes/No: batched, retried, backed up in this browser until saved
-  // pending.current = { [sheetId]: { by, m: { [row]: "Y"|"N"|"" }, t: { [row]: "remark"|"" } } }, one timer per sheet.
+  // pending.current = { [sheetId]: { by, m: { [row]: "Y"|"N"|"T"|"" }, t: { [row]: "remark"|"" } } }, one timer per sheet.
   const keep = (id) => {
     const mine = pending.current[id];
     store.set(`stealth-pending2-${id}`, mine && hasPending(mine) ? JSON.stringify(mine) : null);
@@ -584,14 +585,14 @@ export default function StealthBoard() {
     return m;
   }, [sheet]);
   const counts = useMemo(() => {
-    const c = { filled: 0, waiting: 0, all: 0, other: 0, Y: 0, N: 0 };
+    const c = { filled: 0, waiting: 0, all: 0, other: 0, Y: 0, N: 0, T: 0 };
     if (!sheet) return c;
     for (const row of sheet.rows) {
       const s = statuses[row.r];
       c.all++;
       if (s === "filled") c.filled++; else if (s === "waiting" || s === "retry") c.waiting++; else c.other++;
       const d = sheet.decisions[row.r];
-      if (d === "Y") c.Y++; else if (d === "N") c.N++;
+      if (d === "Y") c.Y++; else if (d === "N") c.N++; else if (d === "T") c.T++;
     }
     return c;
   }, [sheet, statuses]);
@@ -654,6 +655,7 @@ export default function StealthBoard() {
       if (mark === "unmarked" && d) return false;
       if (mark === "Y" && d !== "Y") return false;
       if (mark === "N" && d !== "N") return false;
+      if (mark === "T" && d !== "T") return false;
       if (prio === "yes" && !screen.prio[row.r]) return false;
       if (prio === "no" && screen.prio[row.r]) return false;
       if (tags.length && !tags.some((t) => screen.rowTags[row.r].includes(t))) return false;
@@ -679,7 +681,7 @@ export default function StealthBoard() {
     view.save("stealth", sheet.id, { show, mark, prio, query, tags }, shown[Math.min(active, shown.length - 1)]?.r);
   }, [sheet, loading, shown, active, show, mark, prio, query, tags]);
 
-  // ---- keyboard: arrows move, Space toggles Yes/No, Y/N set and move on, Backspace clears, O opens LinkedIn
+  // ---- keyboard: arrows move, Space toggles Yes/No, Y/N/T set and move on, Backspace clears, O opens LinkedIn
   useEffect(() => {
     if (!sheet) return;
     const onKey = (e) => {
@@ -708,6 +710,7 @@ export default function StealthBoard() {
         case " ": e.preventDefault(); return setDecision(row.r, cur === "Y" ? "N" : "Y");
         case "y": case "Y": setDecision(row.r, "Y"); return who ? go(active + 1) : e.preventDefault();
         case "n": case "N": setDecision(row.r, "N"); return who ? go(active + 1) : e.preventDefault();
+        case "t": case "T": setDecision(row.r, "T"); return who ? go(active + 1) : e.preventDefault();
         case "Backspace": case "Delete": case "0": e.preventDefault(); return setDecision(row.r, "");
         case "r": case "R": {
           e.preventDefault();
@@ -916,6 +919,7 @@ export default function StealthBoard() {
               <option value="unmarked">Not marked yet</option>
               <option value="Y">Yes ({counts.Y})</option>
               <option value="N">No ({counts.N})</option>
+              <option value="T">Track ({counts.T})</option>
             </select>
             <select value={prio} onChange={(e) => { const v = e.target.value; refilter(() => setPrio(v)); }} aria-label="Priority for Asha">
               <option value="any">Priority: any</option>
@@ -925,7 +929,7 @@ export default function StealthBoard() {
             <input type="search" placeholder="Search name, company, school…" value={query} onChange={(e) => { const v = e.target.value; refilter(() => setQuery(v)); }} />
           </div>
           <p className="sf-keys">
-            <kbd>←</kbd><kbd>→</kbd><kbd>↑</kbd><kbd>↓</kbd> move · <kbd>Space</kbd> Yes/No · <kbd>Y</kbd> / <kbd>N</kbd> mark and next · <kbd>Backspace</kbd> clear · <kbd>R</kbd> remark · <kbd>O</kbd> open LinkedIn
+            <kbd>←</kbd><kbd>→</kbd><kbd>↑</kbd><kbd>↓</kbd> move · <kbd>Space</kbd> Yes/No · <kbd>Y</kbd> / <kbd>N</kbd> / <kbd>T</kbd> (Track) mark and next · <kbd>Backspace</kbd> clear · <kbd>R</kbd> remark · <kbd>O</kbd> open LinkedIn
           </p>
           {!shown.length ? (
             <div className="empty">{show === "filled" && counts.filled === 0 ? "Nothing looked up yet. The first profiles arrive with the next run (or press “Run now”)." : "Nothing matches."}</div>

@@ -6,7 +6,7 @@
 // columns it hasn't seen before.
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { readXlsx, readCsv, guessLayout, xlsxBytes, gzipSync, strToU8, strFromU8, linkedinUrl, colLetter } from "./sheetfile";
-import { highlightOptions, tagsOf, yearsOf } from "./screening";
+import { highlightOptions, markText, tagsOf, yearsOf } from "./screening";
 import { api, store, view, Card, MultiSelect } from "./StealthBoard";
 import { SENIORS, FIELDS, FINAL_COLUMN, mapColumns, applyAiRoles, pickOf, profileFromRow, sectorKey, sectorsOf, sectorOptions } from "./review";
 // This tab only presents the sheet: no Priority and no screening hints. Years show only when they are
@@ -22,7 +22,6 @@ const MAX_UPLOAD = 4 * 1024 * 1024; // gzipped bytes; Vercel accepts 4.5 MB
 
 const dmy = (iso) => (iso ? iso.slice(0, 10).split("-").reverse().join("-") : "");
 const time = (iso) => (iso ? `${dmy(iso)} ${iso.slice(11, 16)}` : "");
-const markText = (v) => (v === "Y" ? "Yes" : v === "N" ? "No" : "");
 const headsOf = (row) => (row || []).map((x, i) => String(x || "").trim() || `Column ${colLetter(i)}`);
 
 // ---------------------------------------------------------------- upload
@@ -204,7 +203,7 @@ function ReviewUpload({ passcode, aiOn, onDone, onCancel }) {
           )}
           <p className="sf-summary">
             {data.length} rows · <b>{yes.length} {firstCol >= 0 ? "marked Yes: these are uploaded" : "uploaded"}</b>
-            {firstCol >= 0 && data.length - yes.length > 0 && <> · {data.length - yes.length} left out (No or not marked)</>}
+            {firstCol >= 0 && data.length - yes.length > 0 && <> · {data.length - yes.length} left out (No, Track or not marked)</>}
             {linkCol < 0 && <> · no LinkedIn column found (cards still work, without the LinkedIn link)</>}
           </p>
           <div className="row">
@@ -434,12 +433,12 @@ export default function ReviewBoard() {
   const activeSectors = sectors.filter((k) => screen.sectorOpts.some((o) => o.key === k));
 
   const counts = useMemo(() => {
-    const c = { all: 0, Y: 0, N: 0, open: 0 };
+    const c = { all: 0, Y: 0, N: 0, T: 0, open: 0 };
     if (!sheet) return c;
     for (const row of sheet.rows) {
       c.all++;
       const d = sheet.decisions[row.r];
-      if (d === "Y") c.Y++; else if (d === "N") c.N++; else c.open++;
+      if (d === "Y") c.Y++; else if (d === "N") c.N++; else if (d === "T") c.T++; else c.open++;
     }
     return c;
   }, [sheet]);
@@ -452,6 +451,7 @@ export default function ReviewBoard() {
       if (mark === "open" && d) return false;
       if (mark === "Y" && d !== "Y") return false;
       if (mark === "N" && d !== "N") return false;
+      if (mark === "T" && d !== "T") return false;
       if (firstBy !== "any" && String(row.cells[cols.firstBy] || "").trim() !== firstBy) return false;
       if (activeSectors.length) {
         const mine = screen.rowSectors[row.r];
@@ -508,6 +508,7 @@ export default function ReviewBoard() {
         case " ": e.preventDefault(); return setDecision(row.r, cur === "Y" ? "N" : "Y");
         case "y": case "Y": setDecision(row.r, "Y"); return who ? go(active + 1) : e.preventDefault();
         case "n": case "N": setDecision(row.r, "N"); return who ? go(active + 1) : e.preventDefault();
+        case "t": case "T": setDecision(row.r, "T"); return who ? go(active + 1) : e.preventDefault();
         case "Backspace": case "Delete": case "0": e.preventDefault(); return setDecision(row.r, "");
         case "r": case "R": {
           e.preventDefault();
@@ -562,6 +563,7 @@ export default function ReviewBoard() {
     { key: "all", label: "Whole sheet", file: "final review", keep: () => true },
     { key: "Y", label: "Final Yes only", file: "final yes", keep: (row) => sheet.decisions[row.r] === "Y" },
     { key: "N", label: "Final No only", file: "final no", keep: (row) => sheet.decisions[row.r] === "N" },
+    { key: "T", label: "Final Track only", file: "final track", keep: (row) => sheet.decisions[row.r] === "T" },
     { key: "open", label: "Not reviewed yet", file: "not reviewed", keep: (row) => !sheet.decisions[row.r] },
   ];
 
@@ -611,7 +613,7 @@ export default function ReviewBoard() {
       <div className="sf-pick">
         <div>
           <span className="sf-label">First round</span>{" "}
-          <b className={p1 === "Y" ? "sf-pick-y" : p1 === "N" ? "sf-pick-n" : ""}>{markText(p1) || first || "Not marked"}</b>
+          <b className={p1 === "Y" ? "sf-pick-y" : p1 === "N" ? "sf-pick-n" : p1 === "T" ? "sf-pick-t" : ""}>{markText(p1) || first || "Not marked"}</b>
           {by && <span className="sf-by"> by {by}</span>}
         </div>
         {remarks.map((t, i) => <div key={i} className="sf-pick-remark">“{t}”</div>)}
@@ -670,8 +672,8 @@ export default function ReviewBoard() {
       <div className="card sf-status">
         {sheet ? (
           <span>
-            <b>{counts.all}</b> first-round Yes · final: <b>{counts.Y}</b> Yes · <b>{counts.N}</b> No · <b>{counts.open}</b> not reviewed yet
-            {meta?.left_out ? <span className="muted"> · {meta.left_out} No / unmarked rows were left out at upload</span> : null}
+            <b>{counts.all}</b> first-round Yes · final: <b>{counts.Y}</b> Yes · <b>{counts.N}</b> No · <b>{counts.T}</b> Track · <b>{counts.open}</b> not reviewed yet
+            {meta?.left_out ? <span className="muted"> · {meta.left_out} No / Track / unmarked rows were left out at upload</span> : null}
           </span>
         ) : <span>Upload the first-round sheet; seniors give the final Yes/No here.</span>}
         <span className="row">
@@ -715,6 +717,7 @@ export default function ReviewBoard() {
               <option value="open">Not reviewed yet ({counts.open})</option>
               <option value="Y">Final Yes ({counts.Y})</option>
               <option value="N">Final No ({counts.N})</option>
+              <option value="T">Final Track ({counts.T})</option>
             </select>
             {screen.firstNames.length > 1 && (
               <select value={firstBy} onChange={(e) => { const v = e.target.value; refilter(() => setFirstBy(v)); }} aria-label="First round by">
@@ -729,7 +732,7 @@ export default function ReviewBoard() {
             <input type="search" placeholder="Search name, company, school…" value={query} onChange={(e) => { const v = e.target.value; refilter(() => setQuery(v)); }} />
           </div>
           <p className="sf-keys">
-            <kbd>←</kbd><kbd>→</kbd><kbd>↑</kbd><kbd>↓</kbd> move · <kbd>Space</kbd> Yes/No · <kbd>Y</kbd> / <kbd>N</kbd> final mark and next · <kbd>Backspace</kbd> clear · <kbd>R</kbd> remark · <kbd>O</kbd> open LinkedIn
+            <kbd>←</kbd><kbd>→</kbd><kbd>↑</kbd><kbd>↓</kbd> move · <kbd>Space</kbd> Yes/No · <kbd>Y</kbd> / <kbd>N</kbd> / <kbd>T</kbd> (Track) final mark and next · <kbd>Backspace</kbd> clear · <kbd>R</kbd> remark · <kbd>O</kbd> open LinkedIn
           </p>
           {!shown.length ? (
             <div className="empty">Nothing matches.</div>

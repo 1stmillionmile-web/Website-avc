@@ -1,6 +1,7 @@
 // Reading uploaded sheets (.xlsx / .csv) and writing the download (.xlsx), in the browser.
 // Uses fflate for zip; the XML is small and regular, so it is read with regexes (also works in Node tests).
 import { unzipSync, zipSync, strFromU8, strToU8, gzipSync, gunzipSync } from "fflate";
+import { markText } from "./screening";
 
 export { gzipSync, gunzipSync, strToU8, strFromU8 };
 
@@ -276,7 +277,7 @@ export function buildDownload(sheet, statusOf, keep = () => true, screen = {}) {
     const cells = heads.map((_, i) => {
       let v = row.cells[i] ?? "";
       if (ok && fillers[i] && !String(v).trim()) v = fillers[i](ok);
-      if (i === decisionCol && decision) v = decision;
+      if (i === decisionCol && decision) v = decision === "T" ? markText(decision) : decision;
       if (i === remarksCol && remark?.text && !String(v).trim()) v = `${remark.text} (${remark.by})`;
       return v;
     });
@@ -287,7 +288,7 @@ export function buildDownload(sheet, statusOf, keep = () => true, screen = {}) {
       ...ADDED.map((a) => (ok ? a.get(ok) || "" : "")),
       statusOf(row, p),
       p?.filled_at ? p.filled_at.slice(0, 10).split("-").reverse().join("-") : "",
-      decision === "Y" ? "Yes" : decision === "N" ? "No" : "",
+      markText(decision),
       decision ? sheet.decision_by?.[row.r] || "" : "",
       screen.priority && screen.priority(row) ? "1" : "",
       yrs && yrs.years != null ? String(Math.round(yrs.years * 10) / 10) + (yrs.approx ? " (approx.)" : "") : "",

@@ -1,7 +1,7 @@
-// Save Yes/No marks and one-line remarks for a sheet, with who made them.
-// Body: { by: "<team member>", changes?: { "<row>": "Y" | "N" | "" }, remarks?: { "<row>": "text" | "" } }
+// Save Yes/No/Track marks and one-line remarks for a sheet, with who made them.
+// Body: { by: "<team member>", changes?: { "<row>": "Y" | "N" | "T" | "" }, remarks?: { "<row>": "text" | "" } }
 import { guard, json, commit, pretty, errorResponse, SHEET_ID } from "@/lib/stealth";
-import { TEAM } from "@/components/stealth/screening";
+import { TEAM, MARKS } from "@/components/stealth/screening";
 
 export const dynamic = "force-dynamic";
 
@@ -20,7 +20,7 @@ export async function POST(req, { params }) {
   }
   const by = TEAM.find((n) => n === body?.by);
   if (!by) return json({ error: "Choose who is working first." }, 400);
-  const marks = Object.entries(body?.changes || {}).filter(([r, v]) => ROW.test(r) && ["Y", "N", ""].includes(v));
+  const marks = Object.entries(body?.changes || {}).filter(([r, v]) => ROW.test(r) && (v === "" || Object.hasOwn(MARKS, v)));
   const notes = Object.entries(body?.remarks || {})
     .filter(([r, v]) => ROW.test(r) && typeof v === "string")
     .map(([r, v]) => [r, v.replace(/\s+/g, " ").trim().slice(0, 200)]);
