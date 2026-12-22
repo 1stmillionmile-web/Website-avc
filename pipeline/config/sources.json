@@ -14,6 +14,7 @@
     { "name": "Mint Markets", "url": "https://www.livemint.com/rss/markets", "region": "india", "group": "sector" },
     { "name": "Mint Industry", "url": "https://www.livemint.com/rss/industry", "region": "india", "group": "sector" },
     { "name": "Mint Technology", "url": "https://www.livemint.com/rss/technology", "region": "india", "group": "funding" },
+    { "name": "BioSpectrum India", "url": "https://www.biospectrumindia.com/feed", "region": "india", "group": "funding" },
     { "name": "TechCrunch Funding", "url": "https://techcrunch.com/tag/funding/feed/", "region": "global", "group": "funding" },
     { "name": "TechCrunch Venture", "url": "https://techcrunch.com/category/venture/feed/", "region": "global", "group": "funding" },
     { "name": "TechCrunch Startups", "url": "https://techcrunch.com/category/startups/feed/", "region": "global", "group": "funding" },
