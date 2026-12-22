@@ -1,5 +1,5 @@
 # Looks up LinkedIn profiles for the uploaded stealth-founder sheets, one monthly batch (config.json -> per_month).
-# Code lives in the public repo 1stmillionmile-web/Website-avc (stealth/fill.py); data stays here (private).
+# Code lives in the public repo Website-avc (stealth/fill.py); data stays here (private).
 # Profiles come from Apify (no LinkedIn login, no browser). Secrets: APIFY_TOKEN, GEMINI_API_KEY (optional).
 name: Fill LinkedIn profiles
 
@@ -39,7 +39,7 @@ jobs:
       - name: Get the code (public repo)
         uses: actions/checkout@v4
         with:
-          repository: 1stmillionmile-web/Website-avc
+          repository: ${{ github.repository_owner }}/Website-avc  # same owner as this repo, so both can move together
           path: code
 
       - uses: actions/setup-python@v5
