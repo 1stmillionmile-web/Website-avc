@@ -39,6 +39,7 @@ import common as c  # noqa: E402
 
 STAGES = ["Pre-seed", "Seed", "Pre-Series A", "Series A", "Series B", "Series C", "Series D+",
           "Bridge", "Debt", "Grant", "Undisclosed"]
+MAX_DEAL_TRIES = 3  # runs in which a batch with unreadable deals is sent again before giving up
 SIGNAL_GROUPS = {"incubator", "grant", "accelerator"}
 
 FUNDING = re.compile(
@@ -263,10 +264,13 @@ def group_same_story(items: list[dict]) -> list[dict]:
 
 
 def extract_deals(cands: list[dict], settings: dict, sector_names: list[str], today: str,
-                  run: dict) -> tuple[list[dict], set[str]]:
-    """Returns (deals, ids of items that were sent successfully)."""
+                  run: dict) -> tuple[list[dict], set[str], set[str]]:
+    """Returns (deals, ids of items that are finished, ids to send again next run).
+
+    Anything not finished stays in the queue. Sending a batch again is safe: merge_deals joins repeats."""
     deals: list[dict] = []
     done: set[str] = set()
+    again: set[str] = set()
     system = DEAL_PROMPT.format(sectors=", ".join(sector_names), stages=", ".join(STAGES))
     size = settings["ai_batch_size"]
     for start in range(0, len(cands), size):
@@ -275,21 +279,48 @@ def extract_deals(cands: list[dict], settings: dict, sector_names: list[str], to
                  for n, it in enumerate(batch)]
         user = f"Today's date (India): {today}\n\nItems (id | source | region | headline | snippet):\n" + "\n".join(lines)
         try:
-            result, model = ai.ask_json(system, user, settings["gemini_models"])
-        except ai.AIError as exc:
+            for attempt in range(2):  # a partly unreadable answer is asked for once more straight away
+                result, model = ai.ask_json(system, user, settings["gemini_models"])
+                run["ai_calls"] += 1
+                run["model"] = model
+                found, unreadable = read_deals(result, batch, settings, sector_names, today)
+                deals += found
+                if not unreadable:
+                    break
+        except Exception as exc:  # noqa: BLE001 - whatever went wrong, the headlines wait for the next run
             run["errors"].append(f"Deal extraction stopped: {exc}")
             c.log(f"  ! {exc}")
             break
-        run["ai_calls"] += 1
-        run["model"] = model
-        for it in batch:
-            done.add(it["id"])
-            done.update(a["id"] for a in it.get("also", []))
-        for d in result.get("deals", []) if isinstance(result, dict) else []:
+        ids = {i["id"] for it in batch for i in [it, *it.get("also", [])]}
+        if unreadable and max(it.get("tries", 0) for it in batch) + 1 < MAX_DEAL_TRIES:
+            again |= ids
+            run["errors"].append(f"{unreadable} deal(s) in Gemini's answer could not be read; sent again next run.")
+        else:
+            done |= ids
+            if unreadable:
+                run["errors"].append(f"{unreadable} deal(s) could not be read after {MAX_DEAL_TRIES} runs; skipped.")
+    return deals, done, again
+
+
+def read_deals(result, batch: list[dict], settings: dict, sector_names: list[str], today: str) -> tuple[list[dict], int]:
+    """(good deals, number of entries that could not be read). One bad entry never costs the others."""
+    entries = result.get("deals") if isinstance(result, dict) else None
+    if not isinstance(entries, list):
+        return [], 1
+    found, unreadable = [], 0
+    for d in entries:
+        try:
+            ids = d["ids"]
+            if not any(type(i) is int and 0 <= i < len(batch) for i in ids):
+                raise ValueError("no headline given for this deal")
             deal = clean_deal(d, batch, settings, sector_names, today)
-            if deal:
-                deals.append(deal)
-    return deals, done
+        except Exception as exc:  # noqa: BLE001
+            unreadable += 1
+            c.log(f"  ! unreadable deal: {type(exc).__name__}: {exc}")
+            continue
+        if deal:
+            found.append(deal)
+    return found, unreadable
 
 
 def clean_deal(d: dict, batch: list[dict], settings: dict, sector_names: list[str], today: str) -> dict | None:
@@ -527,7 +558,6 @@ def main(argv: list[str] | None = None) -> int:
         ids.add(it["id"])
         new.append(it)
     run["items_new"] = len(new)
-    save_raw(today, new)
     if not args.rebuild:
         c.log(f"  {len(new)} new of {len(items)} collected")
 
@@ -561,16 +591,24 @@ def main(argv: list[str] | None = None) -> int:
             pids.add(it["id"])
             uniq.append(it)
     pending = uniq
+    # Save the queue BEFORE marking the headlines as seen (raw file) and before calling Gemini:
+    # if anything below fails, the next run still has every headline.
+    state["pending"] = pending[-300:]
+    c.save_json(c.DATA / "state.json", state)
+    save_raw(today, new)
     if use_ai and pending:
         cands = group_same_story(pending)[: settings["max_funding_items_per_run"]]
-        deals, done = extract_deals(cands, settings, sector_names, today, run)
+        deals, done, again = extract_deals(cands, settings, sector_names, today, run)
         store = c.load_json(c.DATA / "deals.json", {"schema": 1, "deals": []})
         run["deals_added"] = merge_deals(store["deals"], deals, settings["deal_merge_days"])
         c.save_json(c.DATA / "deals.json", store)
         pending = [p for p in pending if p["id"] not in done]
+        for p in pending:
+            if p["id"] in again:
+                p["tries"] = p.get("tries", 0) + 1
         c.log(f"  {run['deals_added']} new deals ({len(deals)} rounds read)")
     keep_cut = (Date.fromisoformat(today) - timedelta(days=settings["keep_days"] - 1)).isoformat()
-    pending = [p for p in pending if p.get("date", today) >= keep_cut]  # too old to matter any more
+    pending = [p for p in pending if ist_date(p.get("published"), today) >= keep_cut]  # too old to matter any more
     run["pending_left"] = len(pending)
 
     c.log(f"4/4 Keeping the last {settings['keep_days']} days …")

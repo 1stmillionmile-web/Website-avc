@@ -141,7 +141,7 @@ def ask_json(system: str, user: str, models: list[str]) -> tuple[dict, str]:
             except NO_REPLY as exc:
                 problems.append(f"{model}: no reply ({type(exc).__name__})")
                 break
-            except AIError as exc:
+            except (AIError, ValueError) as exc:  # garbled or cut-off answer: try the next model
                 problems.append(f"{model}: {exc}")
                 break
     raise AIError("All Gemini models failed or were busy: " + ("; ".join(problems) or f"tried {tried}"))
