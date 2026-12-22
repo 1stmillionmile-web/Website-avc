@@ -82,6 +82,7 @@
     { "name": "D2C brands", "q": "D2C brand India", "group": "sector", "days": 2 },
     { "name": "MSME SaaS", "q": "MSME digitisation OR SaaS for small businesses India", "group": "sector", "days": 3 },
     { "name": "Manufacturing", "q": "manufacturing startup India OR PLI scheme", "group": "sector", "days": 2 },
+    { "name": "IEEMA (electrical industry)", "q": "IEEMA", "group": "sector", "days": 7 },
 
     { "name": "Deeptech India", "q": "\"deep tech\" OR deeptech startup India", "group": "deeptech", "days": 3 },
     { "name": "Spacetech India", "q": "spacetech startup India", "group": "deeptech", "days": 4 },
