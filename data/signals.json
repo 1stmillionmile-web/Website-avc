@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "id": "0c23f84b185e",
+      "date": "2026-12-22",
+      "published": "2026-12-21T23:58:36+00:00",
+      "title": "IIT Delhi-incubated startups raise over $120 million since April 2025",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQ05sRXo4akhyTDRfckJuSHJQMDZIazZEVm5tb2lwNjczLVVBX3B6UjhzeGNwNGJxbnYteWFEQzdyNU5Nblo4c0hSd0V3TFFIbVFfX1A4a0t1X01BRUl0VGZBYU15MVY2QTRoaFdYUjVDOUpMU2ZRUHNqRGdaZ1FDLUx6SFZUMm8yYzR1ZzduMWpXaGl5Q3Fvb3g1VTZGZ09Ha0hIMi04WFBVV2Fjellha0kxYXRoODBEYVQtcDBGRHZLMlJvcWQ4S00wcnZBQdIBzgFBVV95cUxQQ05sRXo4akhyTDRfckJuSHJQMDZIazZEVm5tb2lwNjczLVVBX3B6UjhzeGNwNGJxbnYteWFEQzdyNU5Nblo4c0hSd0V3TFFIbVFfX1A4a0t1X01BRUl0VGZBYU15MVY2QTRoaFdYUjVDOUpMU2ZRUHNqRGdaZ1FDLUx6SFZUMm8yYzR1ZzduMWpXaGl5Q3Fvb3g1VTZGZ09Ha0hIMi04WFBVV2Fjellha0kxYXRoODBEYVQtcDBGRHZLMlJvcWQ4S00wcnZBQQ?oc=5",
+      "source": "FITT IIT Delhi",
+      "publisher": "The Tribune",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
+    },
+    {
+      "id": "a6333377aac5",
+      "date": "2026-12-21",
+      "published": "2026-12-21T15:02:21+00:00",
+      "title": "JKEDI holds first Screening meeting for Student Innovators under National Startup Awards 6.0",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLUt0OExEQnhJelJQTFRRMGFvaFdSR28xc2cxaXp4ZkZ0TXdlRkRmaWZCQ3E4ZmhoN2dURGZ5Mks3MFpxZGx5QU52MXM4emdETVFKaDdzN251X0xGdlIzUkxmaWxaMWZzVjRnRVRvOG1MX1JxQ0tTeXZUMW80VGFRcmJSMW9TRHhYVC1ieXB2cjNmT1MxVkdRZnJadDNYMlpLZm1oU0R4eF93WVdDVG9CdUREcTFRUnk5RlVjaU1lbUlqUQ?oc=5",
+      "source": "DPIIT National Startup Awards",
+      "publisher": "Jammu Links News",
+      "region": "india",
+      "sectors": [],
+      "kind": "grant"
+    },
+    {
+      "id": "df029385946d",
+      "date": "2026-12-21",
+      "published": "2026-12-21T14:32:14+00:00",
+      "title": "MRVC, IIT Bombay partner on rail innovation",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdXVtTlVJZmJ2MndqOWdNTWVzbUNkMG40NE9rME9WUHo2bFA1UXNTRTI3cUVXQUE0UFJ1WlJCLTJFdFRiOGNmaGI5eEFMbnF1Q1J1QjE4VDhYb1BWS3hGNWpjcGkxY3dQX0ZuNHFQeklQOFlrSE5KRl9jUC1jQVVOVWZwWldSRzlF?oc=5",
+      "source": "SINE IIT Bombay",
+      "publisher": "Newsband",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
+    },
+    {
+      "id": "e361fb28e62b",
+      "date": "2026-12-21",
+      "published": "2026-12-21T12:55:58+00:00",
+      "title": "MRVC-IIT Bombay partnership targets Mumbai rail upgrades",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzOWJFampZTWluc09qS2VqbmZRTi1XWG0zMlljN3VtZDVzbHgyeDlXT3VmS3BSaWdneFcyN0h3X1pNMjJwTkJvTENVbEtGMVpUblRIY2xNV2J6ZjBvUEROUHl4NGRrVlFrZGd0MnppOE56dFdsQU94SWpB?oc=5",
+      "source": "SINE IIT Bombay",
+      "publisher": "Urban Acres",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
+    },
+    {
+      "id": "198b65778644",
+      "date": "2026-12-21",
+      "published": "2026-12-21T11:21:21+00:00",
+      "title": "JKEDI Begins Screening of Kashmir Applicants for National Startup Awards 6.0",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmpfcnkzVVQzRjk0aWtuSlJqZjkxMjlqNjJ4VXNuX05fREt2MXJsY2Q0aGJxRmJ4UFhWdnBmNkdpMEhRNndZcUtHZDlOc09iSDhuS0RQSDRDSFd3LW5LWno1WEdIemMtbWJwVDJsSy1GcXpKQWc5S2ZsRnByaENGN0xCQVlwSWNvQ0RoWTdXSE9NSEoyTUlfUGs5SVdCbXFFbXc0TzJNeS1wR3NO?oc=5",
+      "source": "DPIIT National Startup Awards",
+      "publisher": "Jammu Links News",
+      "region": "india",
+      "sectors": [],
+      "kind": "grant"
+    },
+    {
+      "id": "58ef0eca0a32",
+      "date": "2026-12-21",
+      "published": "2026-12-21T09:44:55+00:00",
+      "title": "Over 540 Startups and 15,000 Jobs: How FITT Is Scaling Lab-to-Market Commercialization",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOLWtONUVMM0hIQXZPcmdXNTR6QS1lOExjMDREZnlydmJkVER6dXpIaS1UODZtWEh2Nld1UU82OG5GMWhOUThWamY0VktZODU1cVlXVzFZUmFxdFByd29DaFRzcEtiazJJcGVpVWM2RjkyTGoxZVU2d3ZLTGxiY3d6ZEJZT19URHcwVzNwTVJnQWh3ekZ1QlExUXhSSXVWb3hEUWpiZUcxUWc0NXlsU3UzYjVOMTE1Y0RyQVI1ZEZNRWsyc0tyZFJnaUlzem1XckpXSkx1ZUVkbTFsaDdVRFd0MndYR3phQ3R3ak9CU0NSODE5OFZpNDBZYmlDMExLbzlzcXFDODd6aw?oc=5",
+      "source": "FITT IIT Delhi",
+      "publisher": "Dailyhunt",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
+    },
+    {
       "id": "2017dc794258",
       "date": "2026-12-20",
       "published": "2026-12-20T12:53:15+00:00",
@@ -24,6 +96,20 @@
       "publisher": "BioSpectrum India",
       "region": "india",
       "sectors": [],
+      "kind": "incubator"
+    },
+    {
+      "id": "7fe9ef23e93e",
+      "date": "2026-12-19",
+      "published": "2026-12-19T15:46:29+00:00",
+      "title": "How Venture Center Helped Prof Julia A Kornfield Build a Medical Technology Startup in Pune",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9PLTh1RjdENThIT19CZFJXbmIyZHh0dWVrY0JZUDV6R2hNNFZ1bUd1YUVLWEJHVEpNWjJtVTdGWkR0OXlqbF9JMHdxZkJDTVJZcmk1aF9hZHpJbDdpb1RETlIwam9XcGFUR2Ezc3U4cXRLNHc1b3hyckV3?oc=5",
+      "source": "Venture Center Pune",
+      "publisher": "Sahyadri Startups",
+      "region": "india",
+      "sectors": [
+        "Healthcare"
+      ],
       "kind": "incubator"
     },
     {
@@ -163,6 +249,18 @@
       "kind": "incubator"
     },
     {
+      "id": "20ca7e8d6df1",
+      "date": "2026-12-17",
+      "published": "2026-12-17T10:00:01+00:00",
+      "title": "How a Y Combinator-backed video startup is trying to take the pain out of AI filmmaking",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNblRzZjU3YXNTU0lXNkpoOEFUVDhLSGZHbHUtQmlfZ2lCNEhsd2xSbmtUNW1sd0FQT0dDS0xDY1B1X0Y0b3c3MDB6UTNodjFzYWlRQ19RODJfMHJMYmlQTXNpSjBRdUdvS0l1NWhRaVRDcXFLNmZpY0xRdTVzcTZQV09kYnBjdw?oc=5",
+      "source": "Y Combinator India",
+      "publisher": "AOL.co.uk",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
       "id": "ae4773c34fe9",
       "date": "2026-12-17",
       "published": "2026-12-17T10:00:00+00:00",
@@ -172,6 +270,20 @@
       "publisher": "Business Insider",
       "region": "india",
       "sectors": [],
+      "kind": "accelerator"
+    },
+    {
+      "id": "cbaebd068555",
+      "date": "2026-12-17",
+      "published": "2026-12-17T09:13:08+00:00",
+      "title": "Y Combinator-backed Kara raises $8.2 million for diamond semiconductor technology",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSjJ0SE4xLVlZWXNNdGlCWFhvdXczSjhmdzR1ajhQNDI2XzJmRXdhRWkyNUp2N0VtRGFRSFRFUlVwMnROZmRNUHptdGVhNi03RXVodmRHSHd5LVQ2QzMtSVN4YmJsOURsVFhMSU5tZGxJdWs2VkhSRWR6eHBHbUFCZnBkbENPQm5rV0hQVXZuU3ZoSDhqRWlqbzRWd3RSM1UtQUNzN3RMWmZYV2tEUzBCNG5hYjQwUW5YenJmQ3FkT3NsVWlsRU1oUFVmQ3Y3dHRtUlE0TERyR0pFaEpSM0xraDR3ZHBMSUtQbjZSYm5xbVppQTDSAfgBQVVfeXFMTXl0ZWw5VTdBQ1ktYVNrcFdITGVIR1lFdnljd0pmRkVBZGdMd0J3dlQ0SUxyeEllSGJLRDJtb3VpT2NBazR2VTU2X1lqaVQ2YklfV3RlQl95WGQ5VFdrLWJqSGFtRzJBbUtZb1EtTzZ2dVVLME52OWtWVUVUdzNSLS1FLTBYNDFXdmNLMFhfSTRZY2ItMTNRaFFCREg1TFd2Q21zS3V1SzBFREVXNFQyRlBrV2hBOU9KUDhvU045UkFudXhlejhtRVBySWxtUWtIUU1hc0JOamhOaVRVcGp4d1BDNmZ5WVVCUkJHbmVMMnpYWFNVWWtPS0U?oc=5",
+      "source": "Y Combinator India",
+      "publisher": "electronics.economictimes.indiatimes.com",
+      "region": "india",
+      "sectors": [
+        "Manufacturing"
+      ],
       "kind": "accelerator"
     },
     {
@@ -259,6 +371,20 @@
       "kind": "incubator"
     },
     {
+      "id": "f964dff8cbe9",
+      "date": "2026-12-16",
+      "published": "2026-12-16T06:43:20+00:00",
+      "title": "IIT Kharagpur Strengthens Research in Solar Energy, Battery Storage and Alternative Fuels",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObzFBTGhXYzR0ZWJTTEpTMGZBZXZyb3hwUHRWMFg2TFM1YWdyT29GUWF5NEowcWM2SXBjZDhYdWVEUUREX1BOLVJ3OV80NG43TTdiOVBKeERNYnZ5QUFTdVlLSkpUeWgwcU5zTHgyalU4OWpCWUFBbC0tZlVJQnVzMkRqUVZBQkZyVmp5eVEyZTFoQVZSdFQ1SnlTb0JvVVdzeUtLVTllajJDaXBwZ0UyQzZXWEk?oc=5",
+      "source": "IIT Kharagpur STEP",
+      "publisher": "Chemical Industry Digest",
+      "region": "india",
+      "sectors": [
+        "Sustainability"
+      ],
+      "kind": "incubator"
+    },
+    {
       "id": "5b35cd94fed7",
       "date": "2026-12-16",
       "published": "2026-12-16T03:30:00+00:00",
@@ -281,6 +407,20 @@
       "region": "india",
       "sectors": [],
       "kind": "accelerator"
+    },
+    {
+      "id": "064c4625f1b4",
+      "date": "2026-12-15",
+      "published": "2026-12-15T11:22:00+00:00",
+      "title": "India’s Space Sector Records Six-Fold Rise in Private Investment, while 2.80 Lakh StartUps Drive the Country’s Deep-Tech Ambitions: Dr. Jitendra Singh During Interaction with IIT Madras Students",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EVUJnTzBySnJCRERtb0xmVzBLLWNNQVNqbWU0emFCQmd6bEp5MFlxRlZaSkVwVl92Mk10QzZvU0V4ZTZMUnMzZVJsQ1I4SDlSbVJCb3RoRjFRMUV6ZUZRVjVUX0NCNlNU?oc=5",
+      "source": "IIT Madras Incubation Cell",
+      "publisher": "Press Information Bureau",
+      "region": "india",
+      "sectors": [
+        "Education"
+      ],
+      "kind": "incubator"
     },
     {
       "id": "b6cfc21655c3",
@@ -645,130 +785,6 @@
       "region": "india",
       "sectors": [],
       "kind": "incubator"
-    },
-    {
-      "id": "bc7500345e10",
-      "date": "2026-12-08",
-      "published": "2026-12-08T18:28:25+00:00",
-      "title": "What is Relsym Solutions? IIT Bombay professor’s startup to develop technology that can predict chip ageing",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPcmxSWFkwY1dmTzY2NGdYYXRFaWNBSUVLZW5nUWItUG9EcDhib0gwTjBDcmZVcWxrWFdnOEIweTFjdmVKWHdiY0xhV0xwaVNHYVJrdmUyaTlmS3R2ek4xeXB3c1h2ZEN3dGxHUVkyRTR5OEtBdmNVcUx2T3BfUTNBR2VjeS04V2Q5WTVOMjJvRkJEQzlCRjZicUNrWnV4OUtyTmJjTThzLVA3bW9hOEdQNFcwMWJRaHNRdk9tb1ZHa1l2RG5NcjRwdllZWVR6VThHT3JWM2VEam5ralNVS0xmbVRRaUNOYlloNDlXSnRLLUdkekttNDI1NjNtTTFEWmfSAf8BQVVfeXFMT3JsUlhZMGNXZk82NjRnWGF0RWljQUlFS2VuZ1FiLVBvRHA4Ym9IME4wQ3JmVXFsa1hXZzhCMHkxY3ZlSlh3YmNMYVdMcGlTR2FSa3ZlMmk5Zkt0dnpOMXlwd3NYdmRDd3RsR1FZMkU0eThLQXZjVXFMdk9wX1EzQUdlY3ktOFdkOVk1TjIyb0ZCREM5QkY2YnFDa1p1eDlLck5iY004cy1QN21vYThHUDRXMDFiUWhzUXZPbW9WR2tZdkRuTXI0cHZZWVlUelU4R09yVjNlRGpua2pTVUtMZm1UUWlDTmJZaDQ5V0p0Sy1HZHpLbTQyNTYzbU0xRFpn?oc=5",
-      "source": "SINE IIT Bombay",
-      "publisher": "Livemint",
-      "region": "india",
-      "sectors": [],
-      "kind": "incubator"
-    },
-    {
-      "id": "b229b3922181",
-      "date": "2026-12-08",
-      "published": "2026-12-08T16:16:45+00:00",
-      "title": "OU, T-Hub Sign Pacts to Boost Conservation, Start-Ups",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTUlPLUN4ek5vd05VYTZaZVNuWTlNcHJhMjlEWTAwZExWRC10WmtmZ1B6dFBidUh4OGM2cmNvZW4wY0plZnpUVUFfalB3VHI5eHdfYUsyVXFrNGx5MWk0d3FLaVJRX2FaOVhLS3B0X180OGk2UlBnd2ZpZHpRcnlzZkwwNVhDRDE2X1Z0VUd0UnRPWlRkTFRjeTRwYlJOZ2IxRV9IeFBEdWJURERPR3psaTk5WU9OcnNX0gG-AUFVX3lxTE9GbkIzNV9XaWFXX1BJR2w2bXNqY3dLd01JRzN1VlBzcjZ4OWlvUUpwUmdHcXpJQmkwRXRlOFFOWjRzNW9jcF83TXdiOW1NNF9SS1JxMHdyWG9QOTBfdHYtZm1NdHlsblpBRHlZSU96TWI5QzZFU0dlX1hOUWhkaHpnT21nSXBVTTN2YzMwZnlGaUlhZmZWNUY3TE1NQ25oemxmSGJ6aThlbDl6OFMxZWJHdFJMd2tJOUdhblJnNlE?oc=5",
-      "source": "T-Hub",
-      "publisher": "Deccan Chronicle",
-      "region": "india",
-      "sectors": [],
-      "kind": "incubator"
-    },
-    {
-      "id": "03a0e3cd397c",
-      "date": "2026-12-08",
-      "published": "2026-12-08T15:05:25+00:00",
-      "title": "Imperial and India's C-CAMP announce Indegene as first industry partner of Indo-UK Life Science Corridor",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNejdlX3ZBb1hoOVlUSHY5TFFwaU41czgtTTQ1dVQ2bDNsUGctRFp4cmV1MlJEMTlqQWFZdWJWdVFNbGNJOXVra3JXZUtxRlBBRjNzN2FNYUlQQTZPQnJHRmVQd2cwVkxxMmh0YW5CLWFOTlNkN2R5OUFqT1NaY0xjQk43aEp2TGtjYlNIS3NzUmVEVVV3cldCbTdsOUNaTlZNbklZVXh5ZkFrWC1NMmlLUl9qa3dMWjZXQXR1QUZ6MFlTenppUzc4ajdEYTdOalpzWjhZeVBMTWlzTEVMZjNQVFV4aHJ6cW5xNnc?oc=5",
-      "source": "C-CAMP",
-      "publisher": "Imperial College London",
-      "region": "india",
-      "sectors": [],
-      "kind": "incubator"
-    },
-    {
-      "id": "8831995ccc57",
-      "date": "2026-12-08",
-      "published": "2026-12-08T14:17:28+00:00",
-      "title": "MGU, T-Hub sign MoU as Telangana pushes universities to become innovation and Startup hubs",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbzlMb3RSYi1KQW9kbzJTMVVQaHhhbEJDMnFyZDlaLTJwTEo3ZlZ1OHNVam1UOWhlLUFpNFRQbGkzQlhIeEVBNmlSUjlFWjRILTRGT2tValdTSC1xeGVzWmZOTk44QUV0ZktRb2h3Vkk4MGJ0UVVMSzZQVGdWWHBKT1ZULUkyOHpxXzVMMmh4LXFDWWpqLWFqbzVKeGR3Nk5Ob0NObGRyWEdPYmdiUDd0Z3F1cVRnLTZfZkpmN01EYlRhNWxKQkFiVg?oc=5",
-      "source": "T-Hub",
-      "publisher": "Hindudayashankar",
-      "region": "india",
-      "sectors": [],
-      "kind": "incubator"
-    },
-    {
-      "id": "a78a395af2e7",
-      "date": "2026-12-08",
-      "published": "2026-12-08T12:59:19+00:00",
-      "title": "From IIT Kharagpur to Healthcare Innovation: How Innovodigm Is Rethinking Vaccine Delivery Through Microneedle Patches",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNV0lUSWFBcjRvemhJTHVUOVNfbS1ZRWlCTkV1V3BMUDNzUXI2d2daTkRVZ1otMXBUMGZBdmRyMWUtVWdwMkNxZlMyeW1palp5VHhtRWJDeVBaUGYxMFBld2lWaXlLZndOVGFZb0dQRzU2VXYyOWFMa18tU3ZmZlQtOXQ2Z3N2d2MwY1RDSFRYOWR3MEZyNjBxZjg2LTh2LWFrcUdiU2lVQnVsOExsZ0dwN2tXdmwxbVVRWGxnVmhtTTZkYTNERlpLRm1hZmhBbHZzbkxXUDJ2WkYzZ1NRcHBKVGtYQ1ljd3NrSko5blhxZDM2WC1yc0k4?oc=5",
-      "source": "IIT Kharagpur STEP",
-      "publisher": "Indian Startup Times",
-      "region": "india",
-      "sectors": [
-        "Healthcare"
-      ],
-      "kind": "incubator"
-    },
-    {
-      "id": "be6db9f379b8",
-      "date": "2026-12-08",
-      "published": "2026-12-08T11:58:02+00:00",
-      "title": "This IIT Bombay professor-led startup is building physics-based software to predict chip failures before they happen",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcktDU01xRzlZWkpHNFk1Q0pLbE9WcWcxV1hqMTFzemhoVV9xd0x2OEtja2t2LTJnUjg3X19sSnFtbmJmR3psa3pMOUNaWF9PZF9YektGdEREX3FjMlZaRjd0NEF4ckRjajZKdkxGVWFNaFA4OXM3a1hyT05SRVJkay00cjF5ZU1SSHl5bzRaTTcyNHN0b1ZybnlsSlJ3TVFhYmw1enBkbmFENVM1Sk4xZXcySmN4VjNzMlhmcG15OW0wc0loUWhoZkRB?oc=5",
-      "source": "SINE IIT Bombay",
-      "publisher": "Startup Pedia",
-      "region": "india",
-      "sectors": [],
-      "kind": "incubator"
-    },
-    {
-      "id": "558820fe1f56",
-      "date": "2026-12-08",
-      "published": "2026-12-08T11:31:00+00:00",
-      "title": "IIM Calcutta Innovation Park and IDFC FIRST Bank Select 16 Startups for Sustainable Innovation Programme",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaDJPRm1rRnNCSk0xZHREYTN1eVdueGZXUGNkNC12cVlEa2tzdktQVTBDemtEN1RMdGxpRHVUVDVPYnRLY3Q4UnRWR1dubkRmVUhubGlLblU3aWI5eUo3aHlqeGllbWRwNFNrZ1JUVFI1SkRsczE1R0E3c3pjMm55QzVFVnBVaFZHV2NMZ0plRWNPYmk0OThjTGNfU2wyLXBXazJlaU82MGg1ejV2NVY2WE1hQkw4QjJ1Q2xrc3hPeTh5bEg3WXFEVnZkT1F1YUdTSEprbFpSaw?oc=5",
-      "source": "IIM Calcutta Innovation Park",
-      "publisher": "The CSR Universe",
-      "region": "india",
-      "sectors": [
-        "Sustainability"
-      ],
-      "kind": "incubator"
-    },
-    {
-      "id": "dcb3b62ab503",
-      "date": "2026-12-08",
-      "published": "2026-12-08T11:06:00+00:00",
-      "title": "IIM Calcutta Innovation Park and TRLM Select 150 Women-Led Enterprises in Tripura for Incubation",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQU2R0UmxfUFZXU2FBYzZpLU9Ib0pJMThRZjh3ckFvM0FJOV9VSFYyVFZMNmF2OXY1NGs5WGFxODJGOGhPd1NFMG5NOWc4QzVUOXBmWmdRdEZ3RmVYdHRZUUhhZFFfRWpiaWowMlhBU0xKR0xkZzBoR21uTDluSy0yelBQbGQ1RTV3UDEzOTZuSi1PQS1wZnlvbHBDZ3dzTzR2amRaQ0xEUzNOTTRfSlU0ZFNUMWZNSlhYTjhEWFphM1Rsc0VuSU1LOUhOOXE?oc=5",
-      "source": "IIM Calcutta Innovation Park",
-      "publisher": "The CSR Universe",
-      "region": "india",
-      "sectors": [],
-      "kind": "incubator"
-    },
-    {
-      "id": "f7bf8a7dca27",
-      "date": "2026-12-08",
-      "published": "2026-12-08T01:00:16+00:00",
-      "title": "Chip Reliability: IIT Bombay Startup Uses AI to Predict Chip Failures",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON0pZTjV2MHFzcWdvZVV6eWlVUnFSRWljSk4xS0tDMUhuYkpTSWl5bW9vQ0RkLUdoRG1QVkdkUTBXc2JETGRhNHB6Zi0zQnF3YWFXcGRwWEFHay1FOHZIbENOc2hmdDE5bVpZOWlfWkNZZFZNMVhOT1ZYZ1lqZ1IxVXJrdjc5WXhqNlFr?oc=5",
-      "source": "SINE IIT Bombay",
-      "publisher": "theopenpress.in",
-      "region": "india",
-      "sectors": [],
-      "kind": "incubator"
-    },
-    {
-      "id": "1aec1e44d115",
-      "date": "2026-12-08",
-      "published": "2026-12-07T19:54:00+00:00",
-      "title": "Madhuri Dixit is a proud mom as her son Ryan Nene’s startup gets selected by Y Combinator, pens heartfelt",
-      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNZHcxQXZGUmxHV01QcE41Ty1rd2JFbFRja1Z3T3I2NFBSMW1IeDRfQWVIZ1hFOHNzckd2RTlGOURfWklxWVRpS05JcldYeFJDQ2pZX1JmTEZWWEVOV0hQaVd4T3hMYzcxYmVkM2tKMlNYTExDRE9EYVk0M2ZtcTlpcExYSU81bUJxc0xLc1E3bXVickFNa193MjdpdkRzWVFGVUNuTV9aUHlKanVpY3J0NlI0WlcxZTRoSGF4MktjQ1l2TTUwZWJOVGtsTEFyTVRYNDNmekllZFc5LXNIak16aWlaT1JRbjJRYnYzaUtKYi1XOHl2U1RjRzh5Y2JfbjVTZ1NWM0lqUEZoQ3g4VF9tMWdIelZwZExjelM1Vm9zdDFhd1JMbkZnRXB30gGvAkFVX3lxTE9LOWVtYmx1bWFtb2dvREZWOHlPVzRnSHdmTkNCaVlfTTBPcGhsWGxoRG5qLVJxQ3g1UFNiNXRpYnJHQzJMNXZLQWV0bW5SSVU2UjB4aGs2YUV0TkhFVnYwX1RzblN0NFYxQ2lETnFKN1pNclpUVll4WF8xWFZmSVpEWlVPM2hYVGw5amgwSG9raVNFbkMyaFY4YWVIekx6TkJWcGtzOWZmaWhQaThaUFRJUDdodWdoY2VoMFh0enZ3UzNRQjRKSlpCbkMyeFF4dlFPQzhVWEJRc21iZThfcHVhUkl3MUNQQ0RjcG5QeVp3NFZNaEc1YWpQV1kxUDFlb0RVM19Qc0VYbVluN1hIOUMza2I3a1BpRTFzX0cyNGhDeUN6NlM2WGc5U3M2YWxSbw?oc=5",
-      "source": "Y Combinator India",
-      "publisher": "The Times of India",
-      "region": "india",
-      "sectors": [],
-      "kind": "accelerator"
     }
   ]
 }

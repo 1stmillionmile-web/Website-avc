@@ -2,6 +2,266 @@
   "schema": 1,
   "deals": [
     {
+      "id": "zoomedo-2026-12-22",
+      "date": "2026-12-22",
+      "startup": "Zoomedo",
+      "website": "",
+      "sector": "Healthcare",
+      "industry": "Healthcare platform",
+      "stage": "Pre-seed",
+      "amount": "$350,000",
+      "amount_inr_cr": 3.08,
+      "investors": [
+        "Nirmal Gehlot",
+        "Tarun Gehlot",
+        "Utkarsh Classes"
+      ],
+      "lead_investor": "Nirmal Gehlot, Tarun Gehlot",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Entrackr",
+      "source_url": "https://entrackr.com/snippets/healthcare-startup-zoomedo-raises-pre-seed-round-led-by-utkarsh-classes-founders-12934429",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/healthcare-startup-zoomedo-raises-pre-seed-round-led-by-utkarsh-classes-founders-12934429"
+        },
+        {
+          "name": "Dailyhunt",
+          "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPUTRZMUFBMzZheFM5SldjblhxWkpNakVVQ3pFLU1CS3E0R2ZhNFlqdlU2anBBWjhhNl9hMmI1NHRvdXdXekJzazMtaS1TWVo4bHI2NmhVcWpGYW5OanFKZ2xwazhCTnRYTG5BNGdaa1RyM3lPWWJQQ2NhNHlBNkIzREhTTHgtS1F1aFB4QXFzSW9oRklCcDFkTExKWm5SblFlNWJBUWNFbkkyUGlCc0liQ2hqWmZkY2IxbzdMcGFsVVE1UGZSVHJkd1EtU0ZjSC0tazlvbUJJS0ZyaDhMNVptQ3JFR05uU0ZqZWtTaE1nTXpXTGp6UFJzWGdKRXhvaVRwdmxMOXl4N2NndGdOTzVoaUFYajVzaDVUY2JIQnQ2cy10bzRFQWpaU1lXZE50M1RoYkFESjIzTmg1RzdQQlk5ZzRJb3REZ243LXFzblFGZzJ0cWppU0dFbnhFWGRZZ1pYV3lPMUxRbnEtNWR4RlYtVHVvc0RhTWZiRTIw?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "kharesiya-brands-2026-12-21",
+      "date": "2026-12-21",
+      "startup": "Kharesiya Brands",
+      "website": "",
+      "sector": "Consumer",
+      "industry": "Multi-category consumer products",
+      "stage": "Seed",
+      "amount": "₹20 Cr",
+      "amount_inr_cr": 20.0,
+      "investors": [
+        "FAAD",
+        "Nandan Capital"
+      ],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Inc42",
+      "source_url": "https://inc42.com/buzz/house-of-brands-kharesiya-raises-%e2%82%b920-cr-from-faad-nandan-capital/",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/house-of-brands-kharesiya-raises-%e2%82%b920-cr-from-faad-nandan-capital/"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/kharesiya-brands-raises-rs-20-cr-in-maiden-funding-round-12932119"
+        },
+        {
+          "name": "https://ascendants.in/",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWDBNSVlFeVIydTNWZTlFUVI0OWF6d2NHMEZxdDVWOTNzU0V4Y2tlWGIzejFXWWwyOGR0ODJLTC1UdWRWbENqMUx5bEJqVlFndnFXX05UZktQQ0FxeEUxS1NFZzh3b2s1Zml5WGlPd1VwTU44RU1CWjFkQlQ1U2R4YnF5V2RTSVhaTktqbFdUYnNjRVl0cjVz?oc=5"
+        },
+        {
+          "name": "Indian Startup Times",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd0FWV3hpRkZ4N1Q5MTRTSTJKMzdHVmctcmV3OEEzdFhjOUV4Z3lrNWNITWNBRXdOYUlOOTdlc0pDaHJKdUgtVE1CTDlrdWtoMVZDMnJhYjBNc2ZGaHlYRzNlMEVuQXJmdlZZbHFqUWZsdGgzUkpaa3NueTBKdGVsbHlOYmdyTlc1b3Nwai1salM2R2NfNUJ3Y2thaGNCWThVWVRBZWNCdGFDLU0xcHViSTZ4am5BbzBLR2FiZw?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "yu-foods-2026-12-21",
+      "date": "2026-12-21",
+      "startup": "Yu Foods",
+      "website": "",
+      "sector": "Consumer",
+      "industry": "D2C instant food brand",
+      "stage": "Undisclosed",
+      "amount": "$7 Mn",
+      "amount_inr_cr": 61.6,
+      "investors": [
+        "Capitar Ventures"
+      ],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Inc42",
+      "source_url": "https://inc42.com/buzz/yu-foods-raises-7-mn-from-capitar-ventures/",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/yu-foods-raises-7-mn-from-capitar-ventures/"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "lymph-2026-12-21",
+      "date": "2026-12-21",
+      "startup": "Lymph Labs",
+      "website": "",
+      "sector": "Healthcare",
+      "industry": "AI platform for doctors",
+      "stage": "Undisclosed",
+      "amount": "₹38 Cr",
+      "amount_inr_cr": 38.0,
+      "investors": [
+        "upGrad"
+      ],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Inc42",
+      "source_url": "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors/",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors/"
+        },
+        {
+          "name": "Bharat Fast",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObk1Za1BmOXlOSTd5UlFiWlQwcDc4YVo5aGhhVVI1SGQ5QmsyMFUwdjMySFdZeXczaktraUpPRGF4WElXZnBIR1hLS1ZsVWZ4c2dxQ3A3alZocTdFR2RrNU9rSDE4YjVDNkEtcWt5aWxtSko3cUpJcHRoZnFOVU5nOFhIN0dlS0lTN1lqMGgtMjdZdw?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "nuplay-ai-2026-12-21",
+      "date": "2026-12-21",
+      "startup": "NuPlay AI",
+      "website": "",
+      "sector": "Deeptech",
+      "industry": "Enterprise AI",
+      "stage": "Series A",
+      "amount": "",
+      "amount_inr_cr": null,
+      "investors": [
+        "IndiGo Ventures"
+      ],
+      "lead_investor": "",
+      "founders": "Mukesh Bansal",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Entrackr",
+      "source_url": "https://entrackr.com/snippets/indigo-ventures-invests-in-mukesh-bansal-nuplay-ai-12932267",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/indigo-ventures-invests-in-mukesh-bansal-nuplay-ai-12932267"
+        },
+        {
+          "name": "Indian Startup Times",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZDh5RmdDcEpSb0c0bG1xZWZpakNpcVBmUFNCZnc2YmJXV0l6UFJrc080NDdCcm00V2dBNER6bFRCcVB4QUo5ek44bUVqZEdoV1RGazlyX0ZqRXMycTFYRXpQRHhlaC1ieXZkRndhdVJJNWdnRFZzX0hHZ1FaNHpkYmlwajd2M3FKWXlMOVU5eEg5dzhPRTdnQmxwNHpNY3RmLUZmRk9XQzZrSFF4Mm5vcWhfcHdhdS1CdGVxcVFQcldJdw?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "nootie-2026-12-21",
+      "date": "2026-12-21",
+      "startup": "Nootie",
+      "website": "",
+      "sector": "Consumer",
+      "industry": "Pet care brand and retail",
+      "stage": "Undisclosed",
+      "amount": "Rs 11.3 crore",
+      "amount_inr_cr": 11.3,
+      "investors": [
+        "Kairon Capital",
+        "Divisa Family Office",
+        "Innovist"
+      ],
+      "lead_investor": "Kairon Capital",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Entrackr",
+      "source_url": "https://entrackr.com/snippets/pet-care-brand-nootie-raises-rs-113-cr-led-by-kairon-capital-12931691",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/pet-care-brand-nootie-raises-rs-113-cr-led-by-kairon-capital-12931691"
+        },
+        {
+          "name": "siliconindia",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM2lBLUowbmxXOGEzZHlzUTkwUHVuRzc0MWZHclk0UXdMYV9nOHBIb2Zya01ZWkptaVk5VFlta1lNMG9BT2Q0aGZDWFdtZTZnQzFMODN3ZUI1dTBfSkRieUFZd1RoaUpfNlNEQWhxQWdMRVg0aUl1R2N4UHkxZ3dSVVNVclRBanVRWkJxYUhtRjMtYS15SXJLSmRzdnhlVFNhM3djODJRTF9RRHlOaVlDMjlIOVdaX01OTEczaXI3UEdWTldqdExQd0xONVdwYVU?oc=5"
+        },
+        {
+          "name": "ascendants.in",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQUVEYjJTQU5Cem53YUZtUmV1UmJvcU5ZZnMzY0gwOWxWQnpsTUpUUENCQlFCZzZpWXp5MkVGRVd4N0h0aU5sR0FIMzZzRVRPeFk5cTMtUkRBLUJnT3ZwaWh0Rk12dlM5djNNUTJxNXgtMDg2ZWE2cXNrZFo0UVdua1J3U0p6WUNRRDVETnRkQ3V1S2dwZXBCMEgtRjU3bDB1bWFXS3RER3F4Y2MxZWh6OVdNVzVfbmRiclh3ME5R?oc=5"
+        },
+        {
+          "name": "Bharat Fast",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd0l1dk1ORGdzVE5OTnAzSHhEMHd0UnNQV0xoTVBwdm4yYkpRb3E2bm4xdUt2SElGYUZhaTRoYzNjQTc5eEVCLXcwYmNBMWIwcmx6YTBNcFdFYzRkZUhKMGE4TmJMd1FRUVE4WndwamJhclVpd3pCdWFjZ18zU0hIM0pSVXZtWkNtUDFlS1ZZVU02WFRhQ0NSandB?oc=5"
+        },
+        {
+          "name": "https://ascendants.in/",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2w0Sk9ROHRBQXE2cjdYbHo4TUhlMTVaSkdwY2hoV0d6SC1RREl3djU5U1J1UTRadm43VHFFSkUzcGRDcGpSbnlXdFQyMUJHNmZBSEFKaHhIVjR4WF9YRHpJV1ZjdEIxaWZ2aXluTjlhY0NfcnpHOVVpZjNHX0lhdjFHQ0gzckV3V2YwQmVCbEJZdTlrdEk1V3M0RVR1Rnh5NXpaSEtn?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-22"
+    },
+    {
+      "id": "epicure-robotics-2026-12-21",
+      "date": "2026-12-21",
+      "startup": "Epicure Robotics",
+      "website": "",
+      "sector": "Consumer",
+      "industry": "Robotics kiosks",
+      "stage": "Pre-seed",
+      "amount": "$1 Mn",
+      "amount_inr_cr": 8.8,
+      "investors": [
+        "Anicut Capital"
+      ],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "BW Disrupt",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMUZWdnN3aDlWdVdhdUdwbzBlUVBxYWxuaWdySEJzQ2xoRXdJUnB0VnYwVXhIaVJrZlp2N1pkMXNESl9BaDFlZjhTb3VuSy1EblFWOG5iYktXRjg4eTBNd2tFSnB5ODgtTVktLWNybkhPZVQ1ZVZIOWNOMGJyeUQyNXNQb1UwTmZLZDdtekt0Wl9ZZDRnZmlvcjVBSHRFVlNHek1yaTc5Z0lNclhRWjlfUjVuT2J6cnM?oc=5",
+      "sources": [
+        {
+          "name": "BW Disrupt",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMUZWdnN3aDlWdVdhdUdwbzBlUVBxYWxuaWdySEJzQ2xoRXdJUnB0VnYwVXhIaVJrZlp2N1pkMXNESl9BaDFlZjhTb3VuSy1EblFWOG5iYktXRjg4eTBNd2tFSnB5ODgtTVktLWNybkhPZVQ1ZVZIOWNOMGJyeUQyNXNQb1UwTmZLZDdtekt0Wl9ZZDRnZmlvcjVBSHRFVlNHek1yaTc5Z0lNclhRWjlfUjVuT2J6cnM?oc=5"
+        },
+        {
+          "name": "Deccan Herald",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWW1nRG85OWVIbGR5RHlSV3dNRW4wX1VuazZSZmNnLTdkVjdSVXNvWXBRdk95MHVXeG5KTHNLNmF2WjJTODhSdUxoNVlHT2ZPREpXaDYwamJjZlhKUHVWOVJPYmlHeWhFZDE2djl2SVJGenNnOVhpWGp6R0xJNW03dWNnVHE5akozSVl2S041LXBqak8tTDhUaDdJbi1adWxsWWdiLS16alNDeERH?oc=5"
+        },
+        {
+          "name": "DT Next",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZHlyVEgtVGZkZkdOQkNuUGdpWVNqM3VWTFVrUElXOFNkY19IQXNpYVFobHF5bG5qeG1kUU5hX0M0eEtKX3Q2VVBqTFAxWERIVzRMR20xT2tfbUtpSWdOR0tMY013M19TMnBlcUkwUFk4RzNFNjVLZ3pSemlOQWJxYzc1NkRnc3c3clNmci1hU3FTUHVUMF800gGkAUFVX3lxTE1fTTh4WWN1MDRyQVZHZVhsYlUzLTIwYXlHNWxDZWhqVDE0c0ttM0dxYjhJT3VXdTg5Zm1BNi15UXBYZ0tvaDlUdFhVaHllSUkzbU9HMS1FZlVqSmRyemYtS0l1QmRMOTNJMGRndjBHVzYzdzREZTY0UW5TMHJlNkxuaFV6TWNVb0k5UzVpRXIxQjFVX1FYeGtob3VqUGFzVzBZbWY2?oc=5"
+        },
+        {
+          "name": "Bharat Fast",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbnZrYTZmVXp1TXhweDBVRWNDMmtZS09kQzRrN3hCQmNNWUlFUGlCbjVFR3Q3dUdhUEdVeEQ3WjhxazNtbDNsczlIVWMzdzRmT1lDX2RGWFVfT2V2dEJTNFhVWEdlN0NYTkVKOUtTbXMxM0poWHZMWkxELUM3R2VLSUJOTHY2ZWJiRjAzTUd6QTh2TXJPT3RfdFBDZVY?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-22"
+    },
+    {
       "id": "savitar-2026-12-19",
       "date": "2026-12-19",
       "startup": "Savitar",
@@ -27,6 +287,36 @@
       ],
       "check": false,
       "added": "2026-12-20"
+    },
+    {
+      "id": "baaz-2026-12-18",
+      "date": "2026-12-18",
+      "startup": "Baaz",
+      "website": "",
+      "sector": "Other",
+      "industry": "",
+      "stage": "Series B",
+      "amount": "$5M",
+      "amount_inr_cr": 44.0,
+      "investors": [
+        "BIG Capital",
+        "Rapido's Sanka"
+      ],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Know Startup",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeXJvR0ZlajFQbk1PT25DWlVQU3JuRElVTlU1NEg0MVdJWXMxMWJmbTA0QkRCVTFBY1Voa1pmdEFYQzdscmJRcXVWSmg2MUlvdlQ0NFUxNHNhLWFaUUZ2YTV4SGlXWVZLWXhtSkp4NXRTVll2TmFKU1JnSm9hUVRRY0FCaXBPTzd0Mlp3S3d1bw?oc=5",
+      "sources": [
+        {
+          "name": "Know Startup",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeXJvR0ZlajFQbk1PT25DWlVQU3JuRElVTlU1NEg0MVdJWXMxMWJmbTA0QkRCVTFBY1Voa1pmdEFYQzdscmJRcXVWSmg2MUlvdlQ0NFUxNHNhLWFaUUZ2YTV4SGlXWVZLWXhtSkp4NXRTVll2TmFKU1JnSm9hUVRRY0FCaXBPTzd0Mlp3S3d1bw?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-22"
     },
     {
       "id": "prozo-2026-12-18",
@@ -1112,7 +1402,7 @@
       ],
       "lead_investor": "",
       "founders": "",
-      "valuation": "",
+      "valuation": "$788 Mn",
       "country": "India",
       "region": "india",
       "source": "Inc42",
@@ -1141,6 +1431,10 @@
         {
           "name": "Entrackr",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVjYzTFEydmdpajVmd21BNFBlNHoxUWxnNHJmNmQ3ckVqdFJsQlBXWVkybjZYSURQR3lwajZNRlZXRkdoMEFSTnhhS3BQREEwRy1MX1pickhsQUpVd3U3d0l0c01JX0gxcHhmaEFOYk82R1dGSXF6MmxZZU1xc3Q4ay1B0gGCAUFVX3lxTE1WNjNMUTJ2Z2lqNWZ3bUE0UGU0ejFRbGc0cmY2ZDdyRWp0UmxCUFdZWTJuNlhJRFBHeXBqNk1GVldGR2gwQVJOeGFLcFBEQTBHLUxfWmJySGxBSlV3dTd3SXRzTUlfSDFweGZoQU5iTzZHV0ZJcXoybFllTXFzdDhrLUE?oc=5"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/decoding/decoding-country-delights-latest-round-founders-stake-fall-below-15-valuation-flat-at-788-mn-12932180"
         }
       ],
       "check": false,
@@ -1381,6 +1675,10 @@
         {
           "name": "TechGig",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLWJxN0cyZVpWbERUWk4xc1RQdUxCYWhyN05YS1NvNWtadEJIQTVzTGROeVFBM3dUUmJXalZHNnQ4T0xPdGR4eTRjRXBTYVFyOElLN1RqWWdnSXlBbkZtNms5SHBzVVRtVmpLNVI1aDJ3M252Vzl5RGNjVVN2VzVXYUFFSnFhUnpyNVZTZHljcFdRelNDemlXRFNpandWN3NKX2FHSEZVYnU3aEFl0gGyAUFVX3lxTE9KbGZDVWFmWm83anFocFBrdGgySEQ2VmVZVlZZUkU5aWt1MzFONmVaYmQtbW1OcEJaQlhQTGhGU3J1TnlVc2FadXBsaGhyTVhrTS1YNmoyN2hBOXVwVU1pVGZMNFhZYjZNeDFnRF9SZERuUmFWUTYyUExjZ1BzWE9tYUVseHk4VlBjeFhVWFdSNkpjZFFydHNzeFVTZzltaHVDNlRWYWhQUTVTeFhKSVFGcXc?oc=5"
+        },
+        {
+          "name": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcmN2RmdRZ2UyZW9faEFBZDJ2V1I1ZjZBbk5PM0NoWks5UFpkUHVZZlZ3TnlZSTZNd1dzRUtWZ192OFNEM1Z1bzBjdmpmZUtuWWUwdlM2T3BQa0xDYjBKcWZuSjhEbFVmbnRFQkhrNG81VXBMeGM4V0Jyd2stbV9fUzJqT2t3TmhDVW1kS1ZaT2ZHR3pNbzh5bTBEVVBCaTdfTGVJZ3BlZktxRkJQcURycUF6Qi1IYXJtN0wtM2VONGZja1pWMjlTR2NnQjRlT0pDUnZjcEpjZ0wyMVAtbmfSAeMBQVVfeXFMTmR5eG1hM1ViTWJVS0lERmhOMHd2SVNCdGZRbmVYNUZqNHJ1WGt3aFlGdndTWDlFVFF4a3dFcFlYNHNGQVRvdWlVQWNTYTJTY0liSDk1RlYwQWZmU2dUMS02b2NpSFZNOEFsZG1wOXUtOGJZMVhrV2swWFJOOXV2WXZXZXlob04tVlBmOEw3cnBzOHZqYmVPVU1yUFcyQnVMOXdSNWw5cm85aVU1NzhDTWZPYnpxS3hYWUVSTEhrQU1KUmFuVGxLSHlVeHMwb3M1dXN3YjlOQmpPWHBhQkM1TURKV2s?oc=5"
         }
       ],
       "check": false,
@@ -2876,450 +3174,6 @@
       ],
       "check": false,
       "added": "2026-12-09"
-    },
-    {
-      "id": "thinkmetal-2026-12-08",
-      "date": "2026-12-08",
-      "startup": "ThinkMetal",
-      "website": "",
-      "sector": "Deeptech",
-      "industry": "Metal 3D printing technology",
-      "stage": "Grant",
-      "amount": "₹6.7 Crore",
-      "amount_inr_cr": 6.7,
-      "investors": [],
-      "lead_investor": "",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Sahyadri Startups",
-      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZVFpZTlkSm9vSXpaNDJBMkdmSHZ2b0dYTGZsU0NpNzNTQWVITkZRMVdpTGpmUHJLN0ZpYXpmd1hheUlISXJXR3BaZ19zSDZYSHlIUFhWanFpRGtqZWtDblh4eFVuN0pQLVdVY3FyLWNENHNaUzloQ0xfdjlKeElhMDN1NHp4QQ?oc=5",
-      "sources": [
-        {
-          "name": "Sahyadri Startups",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZVFpZTlkSm9vSXpaNDJBMkdmSHZ2b0dYTGZsU0NpNzNTQWVITkZRMVdpTGpmUHJLN0ZpYXpmd1hheUlISXJXR3BaZ19zSDZYSHlIUFhWanFpRGtqZWtDblh4eFVuN0pQLVdVY3FyLWNENHNaUzloQ0xfdjlKeElhMDN1NHp4QQ?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-11"
-    },
-    {
-      "id": "apollyon-dynamics-2026-12-08",
-      "date": "2026-12-08",
-      "startup": "Apollyon Dynamics",
-      "website": "",
-      "sector": "Deeptech",
-      "industry": "Defence technology solutions",
-      "stage": "Undisclosed",
-      "amount": "Rs. 3 crore",
-      "amount_inr_cr": 3.0,
-      "investors": [
-        "Tonbo",
-        "HBL"
-      ],
-      "lead_investor": "",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Telangana Today",
-      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10MkFPb0NvbDZtZHZBY0V0N0tsbFlRcjF6YzZ4c2dMNGV3Q09mX2V3STVpSFhCRWxnUXMxV2NoVDAyTm4tMWZBWXZ1NnQ0bFBEeDRqOU1QeEJzc1dydmVibzNLZw?oc=5",
-      "sources": [
-        {
-          "name": "Telangana Today",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10MkFPb0NvbDZtZHZBY0V0N0tsbFlRcjF6YzZ4c2dMNGV3Q09mX2V3STVpSFhCRWxnUXMxV2NoVDAyTm4tMWZBWXZ1NnQ0bFBEeDRqOU1QeEJzc1dydmVibzNLZw?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-11"
-    },
-    {
-      "id": "slice-2026-12-08",
-      "date": "2026-12-08",
-      "startup": "slice",
-      "website": "",
-      "sector": "Financial Services",
-      "industry": "AI-native small finance bank",
-      "stage": "Undisclosed",
-      "amount": "$100 Mn",
-      "amount_inr_cr": 880.0,
-      "investors": [
-        "Goodwater Capital",
-        "Neo Group"
-      ],
-      "lead_investor": "Goodwater Capital",
-      "founders": "",
-      "valuation": "$570 Mn",
-      "country": "India",
-      "region": "india",
-      "source": "Inc42",
-      "source_url": "https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/"
-        },
-        {
-          "name": "Entrackr",
-          "url": "https://entrackr.com/news/slice-announces-100-mn-funding-at-570-mn-valuation-12877260"
-        },
-        {
-          "name": "Entrackr",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdUJXcTlnMFJzUmZ0Mk82dWFaOTBTLVNjUTg2Vnd6TXJMUllJVy0wekpleTVpM3hIM0o1cVlNT2lkaHcxU1I4UzU0LVMyWWd4TWhjY0M2VkJ1RkU0ZXBJQjd0Zm5MVkxxZVBnQi0ycURDZ0FCOWI2bDBvQm1BMFVWLXRMVHpXRVlySmtfVUpB0gGOAUFVX3lxTFB1QldxOWcwUnNSZnQyTzZ1YVo5MFMtU2NRODZWd3pNckxSWUlXLTB6SmV5NWkzeEgzSjVxWU1PaWRodzFTUjhTNTQtUzJZZ3hNaGNjQzZWQnVGRTRlcElCN3RmbkxWTHFlUGdCLTJxRENnQUI5YjZsMG9CbUEwVVYtdExUeldFWXJKa19VSkE?oc=5"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/slice-raises-100-million-led-by-goodwater-capital-and-neo-group"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-09"
-    },
-    {
-      "id": "navi-2026-12-08",
-      "date": "2026-12-08",
-      "startup": "Navi",
-      "website": "",
-      "sector": "Financial Services",
-      "industry": "Fintech services",
-      "stage": "Series B",
-      "amount": "$100 Mn",
-      "amount_inr_cr": 880.0,
-      "investors": [
-        "Elevation Capital",
-        "Prosus",
-        "Elevation"
-      ],
-      "lead_investor": "Elevation Capital",
-      "founders": "Sachin Bansal",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Inc42",
-      "source_url": "https://inc42.com/buzz/sachin-bansals-navi-bags-100-mn-from-elevation-capital-prosus/",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/sachin-bansals-navi-bags-100-mn-from-elevation-capital-prosus/"
-        },
-        {
-          "name": "Entrackr",
-          "url": "https://entrackr.com/news/navi-raises-additional-100-mn-from-elevation-capital-and-prosus-12876014"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/navi-raises-additional-usd-100m-from-elevation-capital-prosus"
-        },
-        {
-          "name": "Entrackr",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTE05VFNEWmlxSnppYzFyWk80R3BTRjhnaS1JdUEwWWwxT3pxY05QVjdyMEQtN0NvOVREU3VBVjdRLW40Vmg4TUYyczJoM2Q5b21CTHMwMnoweTkyMThIYjNLa3hYUUtFZjJnVlc2UGJGSHlFOWpyaUNteHRtdkUzOWJWYWcxODY0T1FIRGFIMnZnNEtycTlMNmo0d2lpNXPSAZ8BQVVfeXFMUExNOVRTRFppcUp6aWMxclpPNEdwU0Y4Z2ktSXVBMFlsMU96cWNOUFY3cjBELTdDbzlURFN1QVY3US1uNFZoOE1GMnMyaDNkOW9tQkxzMDJ6MHk5MjE4SGIzS2t4WFFLRWYyZ1ZXNlBiRkh5RTlqcmlDbXh0bXZFMzliVmFnMTg2NE9RSERhSDJ2ZzRLcnE5TDZqNHdpaTVz?oc=5"
-        },
-        {
-          "name": "BWDisrupt",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQWNlcG5iT1lPTDI5YURzd3VjZnhRREdjRUVxSS0wSE0zb0lablFrdXY5RHZJbXFWYzdsMDRob25iZHVBRWlGQUthSF9ZYlJwdEZaX3p4aWFUc202TGpHTEZmX1FTUGdVNE00cnBGR2hlRVF5SWJKUGJQS19IVlRDZ1pMMWVtTTlOYl9HaGZGUjByaHNHWno1N3RMbktFYTNCODdHY3V3UlNNSFV3bGc?oc=5"
-        },
-        {
-          "name": "Zee Business",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPNWlWMXcxejIydjE0M2lJYlpXT2JZa2oxUlFTLUtNcHFkdmxUT0swS0VqanRqcEhWNC1pY19SajZndFFYVTJ6VTNiYU5FMkY2MGg1M2JLa2VEY3plT3Z4dHZIejlySDM5WjBwREpOclNMZno0dTJFcFMzSHRuNkNaVGVBY193c2pCOWR4M1E1VkRuSFBTRGIyNFNNbFlXYklRZUVKMDhHLWVybEVIYmJKX0d1aExxOGNaRlBwODBWdFAxTGhVS1hHdGQxcHh1TWxxS1Z3S21NNEY3bEtaaEtSa3pzZDdZV3R4Wk1WT3ZiYkZBaFBPbnpJSmNwVXNSTWN6bFBsMExTbGRleVVwVlE?oc=5"
-        },
-        {
-          "name": "TechStory",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWWpnbzFXcEJlNGswcHFRRUpZZDhsZk5ndzZjYkd5UkV6dkVIYkJtNjFweDhZSkZmS3MwcGVEZHB1bjY4SVozNnVkWWJ1SlV3cU9LNjkwYWJkYi1oaVJrcl9sV2tZWlZWVlUyb3pieDhNX3lFaVJfWmROOFdtVjhsOElnVVc2UDRBWmNnOGctNVkwMFlxY015aFNOWDl0S3dBN2c3M3BORHo?oc=5"
-        },
-        {
-          "name": "theopenpress.in",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOenVlNVdKbGkyY2Q1M09aVkt2dWtXWk54TVMxd1pxYk9JcFQxNUFra1EycFR2ZFU2R0MzR2p2eFpCZHlTTVFfNWdrZ0NMTEF3WmJvUm42djRHV0kzNVpYUkh2MmZMMDRzZUt4N1BYOWR6Y0VUU0FWNTRyNHBqeHMtWDdWMEhEWkltUlE?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-09"
-    },
-    {
-      "id": "earthen-energy-2026-12-08",
-      "date": "2026-12-08",
-      "startup": "EarthEn Energy",
-      "website": "",
-      "sector": "Sustainability",
-      "industry": "Energy storage technology",
-      "stage": "Seed",
-      "amount": "$4.2 million",
-      "amount_inr_cr": 36.96,
-      "investors": [
-        "Transition VC"
-      ],
-      "lead_investor": "Transition VC",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Entrackr",
-      "source_url": "https://entrackr.com/snippets/earthen-energy-raises-42-mn-in-seed-round-led-by-transition-vc-12878137",
-      "sources": [
-        {
-          "name": "Entrackr",
-          "url": "https://entrackr.com/snippets/earthen-energy-raises-42-mn-in-seed-round-led-by-transition-vc-12878137"
-        },
-        {
-          "name": "Entrackr",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUzExRTl1ak9JNnBIcjFONGdGRkxNX1VrQkR5TGxaRkdqZXF0Rm9ZUVNVSFdlVC1TMFo0dU1keVM1N19LOE5mRmdmcWE3LVcxUndQRmI5cVdaUjROZlQ5S054eklFRW03QXVqNzJLSGwyeDBHa1gzcHBHY3hRd1hDb25lWkJFVGpfeFB4TWU1ZGlOMkxNVG44Rmk4ZFNqamdlMDln0gGjAUFVX3lxTE5TMTFFOXVqT0k2cEhyMU40Z0ZGTE1fVWtCRHlMbFpGR2plcXRGb1lRU1VIV2VULVMwWjR1TWR5UzU3X0s4TmZGZ2ZxYTctVzFSd1BGYjlxV1pSNE5mVDlLTnh6SUVFbTdBdWo3MktIbDJ4MEdrWDNwcEdjeFF3WENvbmVaQkVUal94UHhNZTVkaU4yTE1UbjhGaThkU2pqZ2UwOWc?oc=5"
-        },
-        {
-          "name": "BWDisrupt",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOajA2aXBRR2YycGlRYkZPcUp0R3p1MmFsOW9vdEQ1bWREMUFOeDkzUTZzcElIamEtXzFkdVVYS0VLaENuVXhzQUtYMUVTd0s5MGwwT0Q2b1l3c2FDYzEtN1dHaERHTGlpc2hzWjhOVVMzYnc2X3d5REhWQlZ4RlNrRlhWZ0RXdFdTak94alBrT2Uzb05fbUhsZzVTaXFrR3RtNmQzenlYelk0a2s?oc=5"
-        },
-        {
-          "name": "CNBC TV18",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNblRrZVdmNHpCTkY2ZGY4T1lXSnBGMHpfd3dVSHJHWVR5ZG9nT2RNalVxSHk2UGhsbFhIU3B6STBFSm9kN3ROeVktM1kwN2NRV3NSOGwtd2Z6SmlGdkpDZ3BKLUZ2TC1QU1llMzQzRVE0N2cxUVhGemNXakduZGptOVFoTTY2YlpUaHZXeFpGZWZ0cnJLVnFSZy16UGd0R1RLU3JaSEV2TmVRRE94OW5BQWp1TjTSAboBQVVfeXFMUFgxS1hvRXJTekxZYllnY01UcDllX2R2TzZQOW1pYm1WN20xVHpSWXdZTV9iZXhwV096YVlnQ0NWVDNCUTJQSVQ3c2Q0T1IwTlpxbkdpaW1MX3BGb3BKNmctWEZxWFRZNUQ3TldQbTR5dHFJVWNnWWt4Rl9wUDRGVFJIWWxFQ2dFVG9tVDNVQk5QeGFIUkRoRVlMU2MtTXVKTXdXd1ZpN3VjQ3dsOUc4WkhQaGhxbUF4Y0VB?oc=5"
-        },
-        {
-          "name": "VCCircle",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSlp3TzRIV3A2RXlMYS0tNUJKM1dKU2JST2s4UG1QeEVtWHYxZXBvajBQUVkwNENsOV9KdEVNZGRKdmszMktKbkJMLVBEVVhEeVZlaEpRdlA2UXNsU2RYQjhzdUtTZExQalUzZVBlcFRYakhhMm8xTjdTakJocEViVnRPeTVxbjkxd0EwWVJGYjZkUURCS3l4YWY4NWM0OTAzdWVR0gGrAUFVX3lxTFAydUp4ZnZoVl9Mc1YzQWwxZHlsME40RnVHX094T3Fta2ctQ0RvTmhrVkNRVjExUnNCQXBScmZVWVZPVEp1bnUycjA4Z0xmczRhRktERU9mS0VSU3k2NGNFYlFUQ2w2NzNlYk9xcjVtQ3dWMWhqZTZvRDZWSnAxekF4cUg1d29lM2kzeWxrVWZSOW5ac3llYjF3Ul90d2lQdC1XdlNJdlloUUxzNA?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-09"
-    },
-    {
-      "id": "ecozen-solutions-2026-12-08",
-      "date": "2026-12-08",
-      "startup": "Ecozen Solutions",
-      "website": "",
-      "sector": "Sustainability",
-      "industry": "Solar power electronics manufacturing",
-      "stage": "Debt",
-      "amount": "over $10 million",
-      "amount_inr_cr": 88.0,
-      "investors": [],
-      "lead_investor": "",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Entrackr",
-      "source_url": "https://entrackr.com/snippets/ecozen-raises-over-10-mn-in-debt-to-set-up-solar-manufacturing-facility-12877454",
-      "sources": [
-        {
-          "name": "Entrackr",
-          "url": "https://entrackr.com/snippets/ecozen-raises-over-10-mn-in-debt-to-set-up-solar-manufacturing-facility-12877454"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-09"
-    },
-    {
-      "id": "curefoods-2026-12-08",
-      "date": "2026-12-08",
-      "startup": "Curefoods",
-      "website": "",
-      "sector": "Consumer",
-      "industry": "Cloud kitchen and food services",
-      "stage": "Debt",
-      "amount": "Rs 125 crore",
-      "amount_inr_cr": 125.0,
-      "investors": [
-        "BlackSoil Capital"
-      ],
-      "lead_investor": "",
-      "founders": "Ankit Nagori",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Entrackr",
-      "source_url": "https://entrackr.com/snippets/curefoods-raises-rs-125-cr-from-blacksoil-12876579",
-      "sources": [
-        {
-          "name": "Entrackr",
-          "url": "https://entrackr.com/snippets/curefoods-raises-rs-125-cr-from-blacksoil-12876579"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/curefoods-raises-rs-125-crore-in-debt-from-blacksoil-capital"
-        },
-        {
-          "name": "Indian Startup Times",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTkEwZTNLR0ttOHNTSWZ5dnlLVUdYTVNya0tZOGt3Vk1yX2dRc2d5OENhVXpwQVdFR2pRZkRidWJoNEF6NnEzcGZFMU5lMUd3b01XN3hqbXUyWS1RUzRBZHdGbGJUbVJzbHNwbFFXd0p4LV9tN3E4LVVNd0dEMEZOTWhUV2htT1FOLUpwRjFKS3BEMXhNV1B1SUZLWkw2eVhFOHRzR1MzaFZHU0dVb1V4eHFSMU1LNUhIelFkN1lGVlRfNWRwY21yUjN2bmI?oc=5"
-        },
-        {
-          "name": "https://ascendants.in/",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNkN0LTNFR2prcUJfcTNMR2UxdENRNlJtLWh1cllsRzJFZFVRSHBnd015M2hiMUxEVUFqbGNWa19ZQTdvdFVsZkdjRk1YeWJzTTFpZC13MGFfeGI3ZGZ0OXVtMVpiRzBFVE9wcko2LTR3Q1dXWk5ITjVKMFB1Q2p3Wk9PZGlraU81MzlqaUo5bnNFRDBCdzFHNV82clF2Ym8?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-09"
-    },
-    {
-      "id": "clarc-ai-2026-12-08",
-      "date": "2026-12-08",
-      "startup": "CLARC AI",
-      "website": "",
-      "sector": "Deeptech",
-      "industry": "Industrial AI solutions",
-      "stage": "Pre-seed",
-      "amount": "Rs 3.25 crore",
-      "amount_inr_cr": 3.25,
-      "investors": [
-        "MGS Ventures"
-      ],
-      "lead_investor": "MGS Ventures",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Entrackr",
-      "source_url": "https://entrackr.com/snippets/mgs-ventures-invests-rs-325-cr-in-industrial-ai-startup-clarc-ai-12876209",
-      "sources": [
-        {
-          "name": "Entrackr",
-          "url": "https://entrackr.com/snippets/mgs-ventures-invests-rs-325-cr-in-industrial-ai-startup-clarc-ai-12876209"
-        },
-        {
-          "name": "VCCircle",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSlp3TzRIV3A2RXlMYS0tNUJKM1dKU2JST2s4UG1QeEVtWHYxZXBvajBQUVkwNENsOV9KdEVNZGRKdmszMktKbkJMLVBEVVhEeVZlaEpRdlA2UXNsU2RYQjhzdUtTZExQalUzZVBlcFRYakhhMm8xTjdTakJocEViVnRPeTVxbjkxd0EwWVJGYjZkUURCS3l4YWY4NWM0OTAzdWVR0gGrAUFVX3lxTFAydUp4ZnZoVl9Mc1YzQWwxZHlsME40RnVHX094T3Fta2ctQ0RvTmhrVkNRVjExUnNCQXBScmZVWVZPVEp1bnUycjA4Z0xmczRhRktERU9mS0VSU3k2NGNFYlFUQ2w2NzNlYk9xcjVtQ3dWMWhqZTZvRDZWSnAxekF4cUg1d29lM2kzeWxrVWZSOW5ac3llYjF3Ul90d2lQdC1XdlNJdlloUUxzNA?oc=5"
-        },
-        {
-          "name": "ET Entrepreneur",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbXJvRnFxOW0zTFFIXzF4Uks4X0FBdGJXWDZ1UDMxYXRCQUNDbHFwQVFvMTVDSDF1UkJ1eTVVRHotRlhtV0JJUUxXRGJYU3FiZkdjS0NMaFkxSElfbzluT051UW9STGdhN2JiYUVVVDZQMHNMTlJPcTZ1TGZhVmRNYTUyUXJZamxhQnNhUHdRNkkyRE9jZHAzYkd1Uy13ck1vcldnZGZMZy1LZWdKWGxKVHExdjZTZnJXNkVLMFRJclVkUmVyay1MZmJ3NV85ZDFxb0VCWVpB0gHbAUFVX3lxTE5iTVIwV0tfNUNReFFwdE96VnMxc3kxeEJlR3d0YnlwZ3V4SGowSWdYMWNtV21Za0tZNlBmV3BLMFhPVmthQUxVU1JLX0tua0lnLXNqY0pfdy01RlBkMkdTN1pKNm1pWUR0djkzbE9haDlZS1hMYmlvWGRrRWR5RXFURWxLTHRKNVdKbGNMTU4yTWRBNVdycmFXR3FVS0JOQlhtR1g1alhZSm1YdXJMeE1PZTZTRWlfeTRKRWJMY0RtbS1YTklxdkJUdFp3Q0dDZXlBTEJ0TzdlbFpDOA?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-09"
-    },
-    {
-      "id": "craev-foods-2026-12-08",
-      "date": "2026-12-08",
-      "startup": "Craev Foods",
-      "website": "",
-      "sector": "Consumer",
-      "industry": "Bakery innovation and manufacturing",
-      "stage": "Seed",
-      "amount": "Rs 10 crore",
-      "amount_inr_cr": 10.0,
-      "investors": [
-        "Ortella Global Capital"
-      ],
-      "lead_investor": "Ortella Global Capital",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Entrackr",
-      "source_url": "https://entrackr.com/snippets/og-capital-leads-rs-10-cr-seed-round-in-craev-foods-12875965",
-      "sources": [
-        {
-          "name": "Entrackr",
-          "url": "https://entrackr.com/snippets/og-capital-leads-rs-10-cr-seed-round-in-craev-foods-12875965"
-        },
-        {
-          "name": "Indian Startup Times",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZlRZckZDbG5xM0haWndXbTJpRmEwZ1JLU25Qam0wT3JOREpHZkl0UXFnaG5maUxpUkdmM0tEX0YtdWtlMGxlWHdBclNTX2ptTnZJVE9XYWJGdmoyN2pELXNxbWsxUm42TWJMVHVCTXZ4U1R5cV9nNElYM21jeUJjTHFWUU1tWnplUXBhQWgzYm1OSDRwWlowbHpfaGU1cjBpNjNXRlJjRWtHZTZ3YzZoeTFfRmRFalR1Vk9JejRUdFZ1bU9XRldvWUdGRTVsOV9rVk5z?oc=5"
-        },
-        {
-          "name": "Dailyhunt",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWVVzU01EWlVwX01Bb0hwZHFnT0JOaWwzQjBmTzNBbTFRcm9WejN2d2RhVWNlRWl0N0VzUWdJcFBxUDN3eUVMYlBVblk0ZGhfWmhnRXBqS2wyWHY4Y2RmRmR0cjNfV1AyZ0t4a3NkYlZpbGV6ZkgwYk1yUTVJLXBwWFI1MVRDSVJPNk0tRGhpUjYwbkE2djR6cTQ5YVdPQ2VKLTVENFdqeGduZzN1d2JPZ3loS0ZIbUh6VEtvTlYtVTlLSnNIQmdNS0J1SU43S2ZrQU1wZWpYeVBhbkk?oc=5"
-        },
-        {
-          "name": "Indian Retailer",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeUpyR1FVSWVSQmNwaWk4LTNJQi1wcF90SkZfWVlKT1VoZEE2M1JjRl9yaDJBLVlIZi02MVlCdTMzdzJuckppU3VxYTBVUTVqeEpXY1VZUmZDY0JSOUNfbXBrQ3VrbElJR1VSbV9LdGxHY2tYT1Ftd09jV1B2Zm5YUDJNbV9SeWtuSm5iUlZUQ21RemprdEpFMjZKWWFrZ3NDb3JDOC0zT3g2Sm9nNlpNYlcyNA?oc=5"
-        },
-        {
-          "name": "Indian Startup News",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOR2V5cjFfZmt0STUyRmlHQkRIOTRzOTEyR0JVZkpxRk1RUUEtUkRtb2Z4ZWJIRlZWenNXVDFYbE9CbkQyVnRFQi04T0ZFU0tTS0hCdXB5QW1HMF83YTEtZG91VEJIQUZXSnh0S1VhMkdZZTkyeDNUcTNnc2otVHJ1TWxRZkVVSDVYNEJ5SEhCc3lvbnJ3aU5Fb0lpQld1M3F2RE93blVXOERVVkI0VldCWG9iVkoyVG1uMFVPTFdGQlEtVnc4LUJyd01VY0xaWXNwZWFyVGZCV3JwdmZsQ3hJa1lBV2lZZ9IB5gFBVV95cUxOR2V5cjFfZmt0STUyRmlHQkRIOTRzOTEyR0JVZkpxRk1RUUEtUkRtb2Z4ZWJIRlZWenNXVDFYbE9CbkQyVnRFQi04T0ZFU0tTS0hCdXB5QW1HMF83YTEtZG91VEJIQUZXSnh0S1VhMkdZZTkyeDNUcTNnc2otVHJ1TWxRZkVVSDVYNEJ5SEhCc3lvbnJ3aU5Fb0lpQld1M3F2RE93blVXOERVVkI0VldCWG9iVkoyVG1uMFVPTFdGQlEtVnc4LUJyd01VY0xaWXNwZWFyVGZCV3JwdmZsQ3hJa1lBV2lZZw?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-09"
-    },
-    {
-      "id": "relsym-solutions-2026-12-08",
-      "date": "2026-12-08",
-      "startup": "Relsym Solutions",
-      "website": "",
-      "sector": "Deeptech",
-      "industry": "Chip ageing prediction software",
-      "stage": "Seed",
-      "amount": "",
-      "amount_inr_cr": null,
-      "investors": [
-        "Ideaspring Capital",
-        "Y-Point Venture Capital Fund"
-      ],
-      "lead_investor": "Ideaspring Capital",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Mint Companies",
-      "source_url": "https://www.livemint.com/companies/news/what-is-relsym-solutions-iit-bombay-professor-s-startup-to-develop-technology-that-can-predict-chip-ageing-11796752724709.html",
-      "sources": [
-        {
-          "name": "Mint Companies",
-          "url": "https://www.livemint.com/companies/news/what-is-relsym-solutions-iit-bombay-professor-s-startup-to-develop-technology-that-can-predict-chip-ageing-11796752724709.html"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-09"
-    },
-    {
-      "id": "arkle-energy-2026-12-08",
-      "date": "2026-12-08",
-      "startup": "ARKLE Energy",
-      "website": "",
-      "sector": "Deeptech",
-      "industry": "Battery production technology",
-      "stage": "Seed",
-      "amount": "₹20 Cr",
-      "amount_inr_cr": 20.0,
-      "investors": [
-        "Gruhas",
-        "pi Ventures",
-        "T-Hub",
-        "Gruha",
-        "Nikhil Kamath"
-      ],
-      "lead_investor": "Gruhas",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Inc42",
-      "source_url": "https://inc42.com/buzz/arkle-energy-nets-%e2%82%b920-cr-to-expand-battery-production/",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/arkle-energy-nets-%e2%82%b920-cr-to-expand-battery-production/"
-        },
-        {
-          "name": "ET Entrepreneur",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxONHRvdTdKNEltOUpwakNKQ1hZMUtkODZqaF8tTUMyLW5XeXlaaHdoWWpmaFVUcG5SUk9EVk5aRTBVczhMSEpnXzNsazY3N1Nmd3VPNW9qS3BtZi1BeXczVGRxbDhINGtsb2pPbTBLTHBhcDN4QjZWNW9MRU8wYmt1R293SWNGaWgzdDI2RkZnTWhRVEJmdy1FdDZEZnd3cks3MHNVbjBMSWVveDJ2OVlpUEp3OVlvd01GaDFqLWJCQW10Tlp4QkV3Z1dGLVNXTUVSQi1vQTRwRE02VTFpQ1VlQjlfamgzUzIyeUdCcFU2dm9OWlZnUlHSAfsBQVVfeXFMUHhFNVhpX2NFNzRkOW5KazNGa1BwVXBuY1k0Z2cwV0xwLWpLNW1CT3ZFMWlWbnNuUHJ0UUhOS0pQdGpUcExMRjJVVDRIa1JVeGdrTllEeU5zYXlZcE1DS2p2eFM5RFlpcUJTTVZQV01LbHJ5Y3NNNnY3UEM0RTBncWhnNS1CVXVyTUJrZDZjbklmVzJFWWVWVm1GM3ZZVHZSUVplZUNuMkJ5MW52a3pGOWMwZTNvUWtTX0pRUEI0bU9IbGxIY0NWcVRUX1Atbkh4MXd0X0xjTGlEMlc3M0VyNmlwZENGWlJCSndlYXpYWDZNczBWa3QzM3RmZ1U?oc=5"
-        },
-        {
-          "name": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYmRLVHB4a2ZDX3p2dTY1aFNicEVRRnhCUGVCS3dXbUNQX3oyWUVYX21NczJCeGdQcjdqbHN1eXpkLXpWQmVZbGdtSE56MG9FM045MGdDaUcxRl9NNVhIZEczZ3BhNzhZbzFMemNWVVZ2N1ZLVkNpeDc1cUFyVjUzWUlILTJNd3FrQ1Q1WENCZ3lUNTBIYWpENzBMZ19KeTUzNWUzbUMweDdhSURLSFVkMEh6Q3Q2Uy1kNDh2bjFqaW92cG5lMnJSNDdjdXB3STdoM2pnQlh0QlliZ9IB3wFBVV95cUxOR0h5aFp2TENqV1lLMDZhY1ZIeEZiYW1uck5lbmJXQWVUbEtDUWJTTDBKcTVtR2YyYlllRDJjcHQwVjJsT2JKV2RrNXd5Rndta2tCWnBWZ05xZXhQVUJsUDdOaU1samgycjY2V0VmSHB4NVJIdzJUa3JXaDVpbW5CV3NzcWVvX3I0ZHF1WUszMHdLdE9Cam1RN0E1TkFON2FPNGtud055TVMwZlRmV1hoRHFWSDk5aUhERUIyX1dLTkF3VFB4SVJVUGJQZXl5UEhnQTM1eWowOHNDeXg4WE5R?oc=5"
-        },
-        {
-          "name": "Entrackr",
-          "url": "https://entrackr.com/snippets/arkle-energy-raises-rs-20-cr-in-seed-round-led-by-gruhas-12875655"
-        },
-        {
-          "name": "Energetica India Magazine",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWEV2aVoyZjZvYkg4Q1Jwc3BJamFWSERyQktRWGpoNHNNNG8yVDRGU05yVjhZNnAycjJLd0h0UzhjLU1vZnV3MXI3d0VxR2NoampGbS1aYzltQ21rTmN3RHNmOEVhaFZpa3E3dW1GbTg0Yy1BUWRkaUJOcFF1ZFBiUTR6VWVwcTg0RDNYMEwzeG5YMmpBTGVoaU9UWVpUR2FUMGxmd1M3U2otb0ZwS0RrWGJaTHROMi01RmpDR1lnUHBoM1pMYjJGaUpOWGw5NHZHR2pEd3cyUURnekVueEE?oc=5"
-        },
-        {
-          "name": "Entrackr",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeGtxM1lTV2xLX0g3YW9JRmtYRDRPZUJqM2hoVGdzczFmTmlaOW9mbDc4ZVJOcndyeFZxSVh5ZEEtTzJkbXF1TGZJS0ZSZHl5LWtUMmZfTXBGNG9JUzB2eU1xV1VlZTFMNE82bUtCZkd5anVYRmp0RWFsZWtHZUxqNFpUTWxxNEtxUG5IZ2dqR1p4MWVuOXFEMUZzVdIBmwFBVV95cUxNeGtxM1lTV2xLX0g3YW9JRmtYRDRPZUJqM2hoVGdzczFmTmlaOW9mbDc4ZVJOcndyeFZxSVh5ZEEtTzJkbXF1TGZJS0ZSZHl5LWtUMmZfTXBGNG9JUzB2eU1xV1VlZTFMNE82bUtCZkd5anVYRmp0RWFsZWtHZUxqNFpUTWxxNEtxUG5IZ2dqR1p4MWVuOXFEMUZzVQ?oc=5"
-        },
-        {
-          "name": "BWDisrupt",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNVc5Z1BTam1Va3pIc0thTVo4U0tnaWpNajRaRkN1WmtnYzJWR2p5LVd2cHByeXN4dkpoTTlXaEpxemE5MUtqc0taYUluT1VUMDl2S1pIQ0ZNZlY4SEgzZTdhWjRlRUlpR0lPZV9aSlFYWFdHbElBaDc5LVhfNUdJNERYMnE5UWYtYWt2Q1ZDTkpJRUgwalEwMy1VX3VNLTFVUXZxcFRMWWlwQUhoTGV0WWwzaV9ZbE5faFZfNmJDbHlwT0U4eGpDMWRSYw?oc=5"
-        },
-        {
-          "name": "Dailyhunt",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeDRRSTdxLWlNQ2J1aV9rZkxJSW5ob3g2dGN6VXctZHhzMHVLRXJxeVEycXozc25KNnZEVzlQNnhCbjI5cG9pcnZ3Q3lwVkk5NHZ5TEtmd3ByWERDRkRhYnNHTmQ0VExXRGc5UWg2VWxFaWNDQWJpNWxLeC1OaGFEamFVS1ZkNVBtS3BIY2tKZkFRa09mdi1GZHBQZVNXeTVQSFlLN1lUUk9ZNHJUUkduVHRtSGltbWJSMkVUcXZpYmx0TV9vdXExcnVjMmFxOHZULW5pbGxoNHJBek04STNsNGoxSQ?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-08"
     }
   ]
 }
