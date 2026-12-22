@@ -34,7 +34,7 @@ export function colLetter(i) {
 /** .xlsx bytes -> [{ name, rows: string[][] }] (rows are 0-based; row i is spreadsheet row i+1). */
 export function readXlsx(bytes) {
   const files = unzipSync(bytes, {
-    filter: (f) => /^xl\/(workbook\.xml|sharedStrings\.xml|_rels\/workbook\.xml\.rels|worksheets\/[^/]+\.xml)$/i.test(f.name),
+    filter: (f) => /^xl\/(workbook\.xml|sharedStrings\.xml|_rels\/workbook\.xml\.rels|worksheets\/[^/]+\.xml|worksheets\/_rels\/[^/]+\.rels)$/i.test(f.name),
   });
   const text = (p) => (files[p] ? strFromU8(files[p]) : "");
   const book = text("xl/workbook.xml");
@@ -52,6 +52,19 @@ export function readXlsx(bytes) {
     const rid = /\br:id="([^"]+)"/.exec(m[0])?.[1];
     const body = text(rels[rid] || "");
     if (!body) continue;
+    // LinkedIn addresses hidden behind clickable text ("LinkedIn", "View profile"): cell -> address.
+    const part = rels[rid];
+    const targets = {};
+    for (const h of text(part.replace(/([^/]+)$/, "_rels/$1.rels")).matchAll(/<Relationship\b[^>]*>/g)) {
+      const id = /\bId="([^"]+)"/.exec(h[0])?.[1];
+      if (id) targets[id] = unxml(/\bTarget="([^"]+)"/.exec(h[0])?.[1] || "");
+    }
+    const links = {};
+    for (const h of body.matchAll(/<hyperlink\b[^>]*>/g)) {
+      const ref = /\bref="([A-Z]+\d+)/.exec(h[0])?.[1];
+      const url = targets[/\br:id="([^"]+)"/.exec(h[0])?.[1]] || "";
+      if (ref && LINKEDIN.test(url)) links[ref] = url;
+    }
     const rows = [];
     for (const rm of body.matchAll(/<row\b([^>]*?)(?:\/>|>([\s\S]*?)<\/row>)/g)) {
       const rnum = Number(/\br="(\d+)"/.exec(rm[1])?.[1] || rows.length + 1);
@@ -67,6 +80,9 @@ export function readXlsx(bytes) {
         else if (t === "inlineStr") val = runText(/<is\b[\s\S]*?<\/is>/.exec(inner)?.[0] || "");
         else if (t === "b") val = v === "1" ? "TRUE" : v === "0" ? "FALSE" : "";
         else val = v != null ? unxml(v) : "";
+        const formula = unxml(/<f\b[^>]*>([\s\S]*?)<\/f>/.exec(inner)?.[1] || "");
+        const hidden = links[ref] || /HYPERLINK\(\s*"([^"]*linkedin\.com\/in\/[^"]+)"/i.exec(formula)?.[1];
+        if (hidden && !LINKEDIN.test(val)) val = hidden;
         cells[ref ? colIndex(ref) : cells.length] = val;
       }
       rows[rnum - 1] = Array.from(cells, (c) => c ?? "");

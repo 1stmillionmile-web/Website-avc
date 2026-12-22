@@ -150,6 +150,7 @@ function Upload({ passcode, perMonth, apifyOn, onDone, onCancel }) {
   async function send() {
     setErr("");
     if (linkCol < 0) return setErr("Pick the column with LinkedIn links.");
+    if (!withLink.length) return; // the red note under the summary says what to do
     const body = {
       name: title.trim() || file.name, file_name: file.name, tab: file.tabs[tab].name, header_row: header,
       headers: heads, name_col: nameCol, linkedin_col: linkCol,
@@ -224,8 +225,14 @@ function Upload({ passcode, perMonth, apifyOn, onDone, onCancel }) {
               ? <> · {toFill.length <= perMonth ? "all in one monthly batch" : `about ${Math.ceil(toFill.length / Math.max(1, perMonth))} monthly batches of ${perMonth}`}</>
               : <> · looked up with Firecrawl (about 1 credit each; anyone already looked up is free)</>)}
           </p>
+          {!withLink.length && (
+            <p className="bad">
+              No LinkedIn profile links found here, so there is nothing to look up. {file.tabs.length > 1 ? "Try another Sheet tab above, or pick" : "Pick"} the
+              right LinkedIn column. Links must look like linkedin.com/in/name.
+            </p>
+          )}
           <div className="row">
-            <button className="primary" disabled={busy || linkCol < 0 || !data.length} onClick={send}>{busy ? "Uploading…" : "Upload"}</button>
+            <button className="primary" disabled={busy || linkCol < 0 || !withLink.length} onClick={send}>{busy ? "Uploading…" : "Upload"}</button>
           </div>
         </div>
       )}

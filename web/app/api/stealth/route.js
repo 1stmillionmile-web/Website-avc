@@ -58,6 +58,9 @@ export async function POST(req) {
     if (!Number.isInteger(row?.r) || row.r < 1 || !Array.isArray(row.cells)) return json({ error: "Bad row in upload." }, 400);
     clean.push({ r: row.r, cells: row.cells.slice(0, headers.length).map((c) => str(c, 20000)) });
   }
+  if (!clean.some((r) => /linkedin\.com\/in\//i.test(r.cells[linkedinCol] || ""))) {
+    return json({ error: "No LinkedIn profile links in the chosen column. Pick another sheet tab or column." }, 400);
+  }
   const filterCol = intOrNull(body?.fill_filter?.col);
   const sheet = {
     name: str(body?.name, 80).trim() || "Untitled sheet",
