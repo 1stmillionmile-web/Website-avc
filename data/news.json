@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "id": "cf9d998a893a",
+      "date": "2026-12-22",
+      "published": "2026-12-22T08:05:36+00:00",
+      "title": "We see significant opportunities for AI-powered technologies in the future of medical technology",
+      "url": "https://www.biospectrumindia.com/interviews/17/29069/we-see-significant-opportunities-for-ai-powered-technologies-in-the-future-of-medical-technology.html",
+      "source": "BioSpectrum India",
+      "publisher": "BioSpectrum India",
+      "region": "india",
+      "sectors": [
+        "Healthcare"
+      ]
+    },
+    {
       "id": "51713e93dd6e",
       "date": "2026-12-22",
       "published": "2026-12-22T00:49:47+00:00",
@@ -304,6 +317,20 @@
       ]
     },
     {
+      "id": "60dbf964d785",
+      "date": "2026-12-21",
+      "published": "2026-12-21T13:07:12+00:00",
+      "title": "Namita Thapar commits Rs 10 Cr to advance women’s healthcare in India",
+      "url": "https://www.biospectrumindia.com/news/16/29068/namita-thapar-commits-rs-10-cr-to-advance-womens-healthcare-in-india.html",
+      "source": "BioSpectrum India",
+      "publisher": "BioSpectrum India",
+      "region": "india",
+      "sectors": [
+        "Healthcare",
+        "Education"
+      ]
+    },
+    {
       "id": "b42c25888c31",
       "date": "2026-12-21",
       "published": "2026-12-21T13:04:48+00:00",
@@ -408,6 +435,19 @@
       "sectors": [
         "Manufacturing",
         "Consumer"
+      ]
+    },
+    {
+      "id": "fbed41f4d179",
+      "date": "2026-12-21",
+      "published": "2026-12-21T12:11:03+00:00",
+      "title": "proRITHM and Lord’s Mark Industries team up to scale AI-powered, wireless patient monitoring in India and overseas",
+      "url": "https://www.biospectrumindia.com/news/16/29066/prorithm-and-lords-mark-industries-team-up-to-scale-ai-powered-wireless-patient-monitoring-in-india-and-overseas.html",
+      "source": "BioSpectrum India",
+      "publisher": "BioSpectrum India",
+      "region": "india",
+      "sectors": [
+        "Healthcare"
       ]
     },
     {
@@ -555,6 +595,19 @@
       ]
     },
     {
+      "id": "c9665d7e285a",
+      "date": "2026-12-21",
+      "published": "2026-12-21T11:16:26+00:00",
+      "title": "3M India and Critical Care Nurses Society launch national initiative to advance skin integrity",
+      "url": "https://www.biospectrumindia.com/news/16/29062/3m-india-and-critical-care-nurses-society-launch-national-initiative-to-advance-skin-integrity.html",
+      "source": "BioSpectrum India",
+      "publisher": "BioSpectrum India",
+      "region": "india",
+      "sectors": [
+        "Healthcare"
+      ]
+    },
+    {
       "id": "a434aa13820e",
       "date": "2026-12-21",
       "published": "2026-12-21T11:15:08+00:00",
@@ -699,6 +752,19 @@
       ]
     },
     {
+      "id": "1353cf6d31f5",
+      "date": "2026-12-21",
+      "published": "2026-12-21T10:22:26+00:00",
+      "title": "5C Network launches Bionic Academy to build India’s next-generation AI-native healthcare workforce",
+      "url": "https://www.biospectrumindia.com/news/16/29061/5c-network-launches-bionic-academy-to-build-indias-next-generation-ai-native-healthcare-workforce.html",
+      "source": "BioSpectrum India",
+      "publisher": "BioSpectrum India",
+      "region": "india",
+      "sectors": [
+        "Healthcare"
+      ]
+    },
+    {
       "id": "e61c4f07b068",
       "date": "2026-12-21",
       "published": "2026-12-21T10:18:39+00:00",
@@ -828,6 +894,19 @@
       "sectors": [
         "Financial Services",
         "MSME Technology"
+      ]
+    },
+    {
+      "id": "e859f56b1fbc",
+      "date": "2026-12-21",
+      "published": "2026-12-21T09:19:48+00:00",
+      "title": "The Energy Transition is India’s Biggest Manufacturing Opportunity this Decade",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeHQtX1UxVFNseHgwZkNBNTh4VWlCcWZBNGJhTmZGanVrVDNZVGxjV21iOGd1Vy1HVU5oMXNVbkoxSEJkM2lEUDk1THNFeWZNLU5OOExLeDlxRk50UnBLcGdfZEZ4N3luN1NWQ2MyeGtvLTAyZThVdWg2RjhzdnFwZWw5ODNSbDZ1UlFNWUc1MjBTLTFLN0VKVXB5bXEzcDNCNFNTSE9wVTlHSHAxMFFWSG9CVkE4dFFtZ040?oc=5",
+      "source": "IEEMA (electrical industry)",
+      "publisher": "Energetica India Magazine",
+      "region": "india",
+      "sectors": [
+        "Manufacturing"
       ]
     },
     {
@@ -6021,6 +6100,19 @@
       "region": "india",
       "sectors": [
         "Consumer"
+      ]
+    },
+    {
+      "id": "86fd62456993",
+      "date": "2026-12-16",
+      "published": "2026-12-16T07:44:49+00:00",
+      "title": "IEEMA Welcomes India-Canada CEPA, Sees Export And Manufacturing Opportunities For Electrical Industry",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbzZJSDA4N05venhhVEpyM19Zc2Zuc0o2WmZmSDduUjFyTVg4ZWloTFhMeXpqYl9QY1VmSEg2RUpiM0piTVVFQXBfd29IaUFvZmhNcTZyMjMtTnB4eTQ5Qk9GMFJGbTJJRjV0M3EzbTdPNjJZcFI5UVFXX0x2REtkQ3JWM1lLTU9nQlhCa2g1cVNVbkx5eUpuOHpnOE1LZGZYRU9MVTE3VGpZejhsSHpZQVdHcnA4MDdwek1wTjRmTEJUUWFZaFRSSG1mQXR1Zy1hXy1Z?oc=5",
+      "source": "IEEMA (electrical industry)",
+      "publisher": "SolarQuarter",
+      "region": "india",
+      "sectors": [
+        "Manufacturing"
       ]
     },
     {
