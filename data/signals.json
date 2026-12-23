@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "id": "ff80051bc9cd",
+      "date": "2026-12-23",
+      "published": "2026-12-23T00:43:00+00:00",
+      "title": "Oregon AI Accelerator (OAIX) Awards $50,000 to 13 Startups at Cohort 2 Demo Day",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQU5xQ0pvR0lJOXo1S2xjdDNLTWozN21qTktYc0M3TEx4WjAzR295ZWhCS2Z5bklqQVpHbGYxMC15RG5WMHVkYWJORktpa2FQTmprLTAxZnVwWGVFNkJTcjlPNl8yY1JabjB1MmFrQzFFMlVCNEN2OV9rU3RfZFowRXU1enBTSk5POVZxWTNMUHdBWVh6TzhnN3hadW51TlBOQjBEcVQxSERSZG9jSkxYSDZoTTJvV0hFT2c?oc=5",
+      "source": "Demo days India",
+      "publisher": "EIN News",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
+    },
+    {
+      "id": "970863e97ab9",
+      "date": "2026-12-22",
+      "published": "2026-12-22T11:48:47+00:00",
+      "title": "IIT Delhi Incubated Startups Raise Over $120 Million; 13 Professors Launch Deep-Tech Ventures in a Year",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOYTZPOFJzS0tCOTYxbTI1d0JSaU5GR3RHYnI5ejZvSFYweU52aThWb0c0NE5OYjlWamJ2dXRsV1NpVDVvX0NsSzZNdGRTQWFoR3B6TA?oc=5",
+      "source": "FITT IIT Delhi",
+      "publisher": "thepublicworld.com",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
+    },
+    {
+      "id": "53f9e604c686",
+      "date": "2026-12-22",
+      "published": "2026-12-22T06:13:37+00:00",
+      "title": "IIT Delhi Startups Raise Over Rs 1,100 Crore, 13 Professors Turn Founders",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU1Jkc3Q4SHl2T2dqVXMyMlFWMThBZ2E5SF9XT1VKWXNDNFVCTmszbW96clJIT3pRbDI3OWFVWHJoSjZlcThRUElaVWRkd2h4a3RtbVg3TjNiNUtpYkdMV05ZeHJkeVRnZXl2RWlZQk5Rb2FsSzZUQnJKVUlPbVZTUTBLUU42WWNmTkgweDFpOGY3MUFZTkY2VmgwOHlFX3U3Tk1zRW90REpGZnk2eFE3cW1R0gG6AUFVX3lxTE90d0FFZVlKeGNSeGpKQzhwV19lcnVJSzFZRFZDa0M0Y3RQU2JUUHZlaHJYck9GNGtJZTFhMy1IS2p4NjNyaTY5dWF4UWYtODBtbkdpSDNraU1rZzRJTHJDbTc4bGNkMU1ZSkJNMEFlYkE3RlBzcjF4WHFONl8wY1V2c1FDclFBWWJycjN0eXFxZWcxVVoyWmVrTVhBVnpCZWdQMlMzeFFtS2ViX2J3d3QxcTBEaUZoOUpwQQ?oc=5",
+      "source": "FITT IIT Delhi",
+      "publisher": "NDTV",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
+    },
+    {
+      "id": "ad59e82f13c8",
+      "date": "2026-12-22",
+      "published": "2026-12-22T02:50:44+00:00",
+      "title": "TDB to unveil fresh startup funding after Rs 3,000-crore RDI fund boost",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQTlhQTQxVGV3WDNVaWNSRzJCYXZrVklwT2g5QW1rZWhLdTB5NW5vTndoVkhNVjhuUC1PNXhsUzVwS0c2MG1DMjROUFFkVWNkendSOFR2Ql92ZFNkd0lKUGFFQUZKc2FrQ0ZxM0FQS24zaVN1ZHdDX2JUQkk3V3MwS0QwRFo4dm9Ob1ZFSjJIdXItemxwOGtMc2FpaW93LXlzZDZ1NEtuUFR4UGJmVEhsZHcweUlsQWJHTFAtSmo4NDdsNWM0RkZoaHFGYUhOR2JtZEHSAdcBQVVfeXFMTWYta092RWZGUFMyN29pNzMwSkNNZWFzY0FXazFlemlwYmgxYlMwV3VJM2dTVGVxQUd2SVVubGFxeGxkcWRKZUQzdk9kcTZWZ1hEM0h5ak94UUpwQlgxa3hpWlZSV25nZ3QtYzlGVUlhNTRMNDJ2SjhYajNuSTZTUnk0a1k3c3Bad29hZ2x3Skpra2lBcGFGcVhLZ0JGYmNSZFprbXVMTFlQMGw5a3VOOXExOGpUYW1YVkk1MG15dUFObE1ZMEhvUGFxbG16UTExeWVTai0yR1U?oc=5",
+      "source": "RDI Fund",
+      "publisher": "Moneycontrol.com",
+      "region": "india",
+      "sectors": [],
+      "kind": "grant"
+    },
+    {
       "id": "0c23f84b185e",
       "date": "2026-12-22",
       "published": "2026-12-21T23:58:36+00:00",
@@ -32,6 +80,18 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdXVtTlVJZmJ2MndqOWdNTWVzbUNkMG40NE9rME9WUHo2bFA1UXNTRTI3cUVXQUE0UFJ1WlJCLTJFdFRiOGNmaGI5eEFMbnF1Q1J1QjE4VDhYb1BWS3hGNWpjcGkxY3dQX0ZuNHFQeklQOFlrSE5KRl9jUC1jQVVOVWZwWldSRzlF?oc=5",
       "source": "SINE IIT Bombay",
       "publisher": "Newsband",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
+    },
+    {
+      "id": "c25d9110292d",
+      "date": "2026-12-21",
+      "published": "2026-12-21T13:11:26+00:00",
+      "title": "IIT Madras-Incubated Bodhan AI Launches Open AI Models for Indian Languages",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2UFVBczZieVZxSk9hMkFXenZNTFZialpxM2dWb1ZkQ1paYXk1RTBCTmtBcWxwcTFMNGZXMjEwVWdQelI5eGI4SFRLMndYQWcwUWtXRWtkSTE1WGVBb09YdlFYUjl6dHFjTTEyYm9aaUl3cnRiSVI5VTdn?oc=5",
+      "source": "IIT Madras Incubation Cell",
+      "publisher": "LiveChennai",
       "region": "india",
       "sectors": [],
       "kind": "incubator"
@@ -70,6 +130,20 @@
       "publisher": "Dailyhunt",
       "region": "india",
       "sectors": [],
+      "kind": "incubator"
+    },
+    {
+      "id": "d32ea58e14a4",
+      "date": "2026-12-21",
+      "published": "2026-12-21T08:00:00+00:00",
+      "title": "MRVC Partners with IIT Bombay SINE for AI and Robotics",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVHBhOWpjRzBsZ2RJUkdMVmpPQUpmblZ2bTZtOWFkeW5PWVU2RC1mbkc0N1VOXzdLODZTZkRjM0hZSVNPWjNZc1BveW81MmZuS1htNkhldEVzWmJtSmpqbVhKVF9QZW1wS1M5TTF0NUxjUGNTQ284Qi1fR1RLTmZyWEFwdGd2X3k2WEVPY1pOdw?oc=5",
+      "source": "SINE IIT Bombay",
+      "publisher": "MUMBAI VIRAL",
+      "region": "india",
+      "sectors": [
+        "Manufacturing"
+      ],
       "kind": "incubator"
     },
     {
@@ -158,6 +232,20 @@
       "publisher": "Hindustan Times",
       "region": "india",
       "sectors": [],
+      "kind": "incubator"
+    },
+    {
+      "id": "7f079cc40166",
+      "date": "2026-12-18",
+      "published": "2026-12-18T09:01:50+00:00",
+      "title": "IIT Madras to host Defence Intelligence Summit 2027: What to expect",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTHFpa0RQRFVrZm82Rk4yUGFpMWVhSkR0cXJkOEplckFHcjQ2QUFIXy1HSGdOQTRkNDlGeWRrdXBUaUcyOEtKNDhVMHFCNUpFenBZbmRjT3FnSHVEdW85RWt0aVJRcjhrRFBxYS13aTQ4WlFhM18zbUhXSU0yaUlmdnhQclB1WVRJWmc?oc=5",
+      "source": "IIT Madras Incubation Cell",
+      "publisher": "YourStory.com",
+      "region": "india",
+      "sectors": [
+        "Manufacturing"
+      ],
       "kind": "incubator"
     },
     {
@@ -342,6 +430,18 @@
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZUNQdHBjTFJGUEFNVG5VMmRHVS00YllxdDlPZTlySm9GODBRSDV0UEphVTNsY3Vram5fTXdKTnk1eGRsNHJ6V0NmWF9HUFU1NmNCRFVwb2dITjhsLS1zM1JjN2VHdzR6QmZFZ3BJRnZuV3VETlpXQTN0NHRvOFBQVU1KT1dseXEwT3RzYkZnbXdyMGNUNnZpV2tqaDN3M043QVlwanh4MkcyMklIdi1GSndFWXBoU3UxMU5Qc0VSSDN0Y01rX1BKbA?oc=5",
       "source": "T-Hub",
       "publisher": "Deccan Herald",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
+    },
+    {
+      "id": "f0f12c025dc4",
+      "date": "2026-12-16",
+      "published": "2026-12-16T11:40:04+00:00",
+      "title": "T-Hub partners with Launch Texas to create Telangana-Texas startup corridor",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE91bWUtRXVoZlZvOHZRSjRDSGNWS1RROE5LWEl2QV9naUY0T2ZWMnVBelM2LTF3dF9FT3Fsa0pxUGFBak0xTnBj?oc=5",
+      "source": "T-Hub",
+      "publisher": "Telangana Today",
       "region": "india",
       "sectors": [],
       "kind": "incubator"
@@ -718,70 +818,6 @@
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRUgwWnpxZ1VNSTI5eVVSYTJvMXcwZlg5WkVzRmtCXzN6T1hwZWNLN1d2c2RjdmNEWFRGZ1k2dXQ4M0ZCTGNBSmdja0ZKUTN6U2NRUU9GRTRnT2NCMjBkeTM4S0dYWUVVNE1oUmVxTktwVDkxSnJ3NER2LXBmLWNycm5hUTRjX1FMNi03cE1xcE0zYWs0WjA0QjJRekxzbVhabVFSLXVZQ0ZaS2xkLXhVX0cybldzbTRQYmJ5OGJRdnpFeUpQMEVXVThGSW9YdEhVQjZzaDktQW9tZ9IB3wFBVV95cUxQLW8xaGhOZDVnSWFmZ29SUnItUzFhV0hYWnBKTmlPN1pUcXpLb0RZeFBqV21TcVJFQUNydGYyRGJnMWtneWQ5VWNPOV9JcGt4VXpPWUEyWU01UXJtYm9PV1lrZk1VVmdadGt4T2p1UVZHMlFzdlJrMU5DS0xPbkFmNjZIbUtvSWU4T2oyc0d5clU4N2haQkJ5d2J3OHpHbV9zdWJHTmlDYkNMekhDQkhOQ3lsTmprSXBER0JGdVRWeUY5NDNlQ1FJc3NvMWM1YWtmaEN2dEVrMHk2U1JGUUVZ?oc=5",
       "source": "T-Hub",
       "publisher": "Deccan Chronicle",
-      "region": "india",
-      "sectors": [],
-      "kind": "incubator"
-    },
-    {
-      "id": "71599cc22911",
-      "date": "2026-12-09",
-      "published": "2026-12-09T16:26:24+00:00",
-      "title": "A year at the Accra AI Community Centre and our first Applied AI Lab Demo Day",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdmlRVVBtN2tBbEtSaE8yaHdwWDRtbFZKOVh0d3IwWU1lMXkwc0todkNuM2c0RFNtZUhxSWw2RWYteTktZ2RKRUNQMjFiZ21lbl9BTVBsYnRET1dQUm96WlBBeVVqWGs5MEs1elNwV2pqdndvckg2Yy0za3V3eVRndnVDeDZTcDQ5eHMxbzNfTjEwUnMwV1BhYTU4WnBWNFUzYWxocTEzVEZhMzdtZ2ZXLUR1RDlpX09YZDV2Y2NkRklhaFlzeFA2NUFfX0Rva3V4VVczU2d4N1pBUXh3RTlzalNWTFNZQQ?oc=5",
-      "source": "Demo days India",
-      "publisher": "blog.google",
-      "region": "india",
-      "sectors": [],
-      "kind": "accelerator"
-    },
-    {
-      "id": "4c314c8f3574",
-      "date": "2026-12-09",
-      "published": "2026-12-09T16:24:28+00:00",
-      "title": "T-Hub, Johns Hopkins University affiliate Jhpiego to collaborate for public health",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYXdkZ3lxc0kzcTctTXJDVzIyZ3lRQ0l3dnJRMU5yUW5xZTdIN2VmUkxIam5nMnBFZWFHYXp0aHpONkVySGRiWnJDS3hDb0M5UlFTVUtCSVRjQXVhUGdKV1lFNUFuVHYza0kzb3FMYjFuVUszcHUwWHJNS21PLWhlX3JNd3hZdTZ1SjN0ek1jTzFsLWUyQnMzUHlkbWw5OXBrVUF0QnViYmpUZmFjNUUzVHhuaEhhbHFmbDFhTTljUEE5U1Bkb3R0OHZENlBaV1d0OGNJbjNUVWZ4aVZzbDhOSnFB0gHoAUFVX3lxTE52NW52NEp2WU5SOG9iUU9ITzJOUmdrTWVCT3VpZ0tfcHVSNWtWVXlBY1JxdFNqVjlhUGRXYVZ4a3p6SW9fWkk5LXlEaF9tb3ZGc1doWmNjTUZVTWpqU2RGMjNVQzlJamJXekJXUVNrSGtmUkpBYk11ems4VWEwYkFXWENuX0VqYkVuTmdzaXA2dnViOXVxX0ltZUROVUpDWkJZRVMwMzNlMUNGekt1YmZOUTVlbjhEOEFnUjRyS1pPTVRmdkxoMlEwN0V4dVNXblZrTjgxeWt6TFRUVkpjSEVTVXJwXzNqRk4?oc=5",
-      "source": "T-Hub",
-      "publisher": "The Hindu",
-      "region": "india",
-      "sectors": [
-        "Education"
-      ],
-      "kind": "incubator"
-    },
-    {
-      "id": "438507355f41",
-      "date": "2026-12-09",
-      "published": "2026-12-09T12:59:10+00:00",
-      "title": "IIT Hyderabad start-up develops indigenous propulsion technology for defence sector",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOamRpcEdtczZMZXlEUk50RnVkdm9CRHhtSjlfakxSZGp3bDl4bFhWczNpTHlzY05ya0tNR0RtRU9hS2VJOF92aVUwSkNuM3dEYWRaaHdDNXhFWDBpYUxqelFmcm4tNnRVSXNWMnBLLU1FRWU2RmZDMkZidkFiV1dpazJfcmxHRGNoQWlMRWJ2TGVGX2FTVGc?oc=5",
-      "source": "IIT Hyderabad i-TIC",
-      "publisher": "Telangana Today",
-      "region": "india",
-      "sectors": [
-        "Manufacturing"
-      ],
-      "kind": "incubator"
-    },
-    {
-      "id": "bb12766f9449",
-      "date": "2026-12-09",
-      "published": "2026-12-09T09:01:03+00:00",
-      "title": "IIM Calcutta Innovation Park, IDFC FIRST Bank Select 16 Startups For IGNITE Programme",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcVNNQ3lpT3RxQXVCWFdjNk1pZzQ5QnFGcWlxdS1kSUc2aEk1emo0OS1KSm5vSUJCT2JaajVSZnVGbTVIVTRENlNzNTVIR3lTdFVrc0ljdHZzTnVpMEVGRGlPS1o2LUt6UnNnYmpGa3Q3Yy1OcFgxN3M5LS1zQ2dQM3FvTWdyOFFNVDZ4aG1MakVVZmNVa0s4M1R3QWJTMW1XZmNfdHZ6WXk1c1gtWWJWV3Y0MVhhLTlDWENVbmtQb1JLT09Dd1E2c3dVVVB3UnVrT0R6TjI0TTE?oc=5",
-      "source": "IIM Calcutta Innovation Park",
-      "publisher": "TradingView",
-      "region": "india",
-      "sectors": [],
-      "kind": "incubator"
-    },
-    {
-      "id": "a72cc0a6ce74",
-      "date": "2026-12-09",
-      "published": "2026-12-09T08:00:40+00:00",
-      "title": "T-Hub and Jhpiego announce SAMBHAV to address pressing challenges in public health",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZWdRb1NIN2t5cGZMQm8xVFBJbXkzamhqeEI0YlAyckFsRFRFSkg1aEdtZWhjeEZEeVhnS00wRlV1b2VWZlo3OFlVSGhJTDUyeWQ1ZUZtVWlKNnk3bzlqTmpZLXg4SG5IYVFWVU5PbXdsSFFFLTMxbVlya2RRZHRCZWtMLVc3VzFuSFNQclVzb3hiWUlhejVWVUZIY2ROY21QWUZtNHRER2lxSFdBYVE4NkR1UGh0aDJEanNBR1RKeDdHaXlB0gHXAUFVX3lxTE1zcXVMcU1OencxLVlCbUo1TzZ2dXhUNVZqSmx6V3MzLTRpVVhJd0huQ3BRYzQ2RldkZVFranhZSWZEN2c1cW9mMG9qYkFPTEFJMjY4SzJrTEhaVWtHLVdaTEFQUDlSaDhtQzRPQUs2Q3o1RXRIVDJfSlMtLTF0cWh2bmVaQmE4Wkx0cDRSRmR2XzRaMUpEVFd4MFVfZUZtOHBzeGdtVGxqTkVCbWJGZzByZEYwQTY5ZWszRi1YN0k1VGJLOXRWaTd0c0ZZRjRoVzliVHg4Z21J?oc=5",
-      "source": "T-Hub",
-      "publisher": "Indian Pharma Post",
       "region": "india",
       "sectors": [],
       "kind": "incubator"
