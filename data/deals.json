@@ -2,6 +2,35 @@
   "schema": 1,
   "deals": [
     {
+      "id": "c2i-semiconductors-2026-12-24",
+      "date": "2026-12-24",
+      "startup": "C2i Semiconductors",
+      "website": "",
+      "sector": "Deeptech",
+      "industry": "Semiconductor chip design",
+      "stage": "Undisclosed",
+      "amount": "$15 million",
+      "amount_inr_cr": 132.0,
+      "investors": [
+        "Peak XV"
+      ],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "DD News",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSFVfSTY2U3hXSXZQLWhPejhWakJWSmw4elV1T01yRWdWR3lGZ0hTVGVxRjVBb09JVFlMQm5taHROaFhWRFViR0dWak1CM2JnQ2tEenl6dzlWSThJSVNoOXZVcWNMMkJCX0xmLXNjZHFJTE5sTGJoU1lBSXdBeTg1UjJLRGdienpvVDhzMDZZZUhSS0xaSENiNm40V1FXdUR6UHc5d2VJYlFGMDVCZEg1Ty1NZm1BMEhZSVQydTQ2eVJfUFRJNTJBVC1XanNZb1owdlFYNEpkVQ?oc=5",
+      "sources": [
+        {
+          "name": "DD News",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSFVfSTY2U3hXSXZQLWhPejhWakJWSmw4elV1T01yRWdWR3lGZ0hTVGVxRjVBb09JVFlMQm5taHROaFhWRFViR0dWak1CM2JnQ2tEenl6dzlWSThJSVNoOXZVcWNMMkJCX0xmLXNjZHFJTE5sTGJoU1lBSXdBeTg1UjJLRGdienpvVDhzMDZZZUhSS0xaSENiNm40V1FXdUR6UHc5d2VJYlFGMDVCZEg1Ty1NZm1BMEhZSVQydTQ2eVJfUFRJNTJBVC1XanNZb1owdlFYNEpkVQ?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-26"
+    },
+    {
       "id": "five-lasercut-2026-12-24",
       "date": "2026-12-24",
       "startup": "Five Lasercut",
@@ -158,6 +187,10 @@
         {
           "name": "VCCircle",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYWpXbU91VU0tTWNTQkI5RlJodjl2amFpOVFVT1dkdmdXeU1YcTRPMXY0ZDhkXzF3MmhkX2RTNG5kd1h1YVR2WWo4bzkwakNmdmhkcXpkTnd5akVzcHdzTWp4aDRzRF9XU2hrSmJyOU8xNzR0R3c3NjczcWFNUVBfMkVjNEl0c0xYMjVYUEdMdlBZNWvSAZsBQVVfeXFMUDdYb09hOGVseXlXRUxtblp5TGtEbGtjb0YyWkVTalZhTlIwWEw0N0RlaHQ0amc0UElFVURuQUhRNHZqV3hHOTI5YjJoZ3VqbFlKUGliTVRUckZSTUc3ZktycGtMNEFncVI4R3hRajJQY3NldlZPWTZkWjBDTGhUYV9reHRYdEhJM3hXUnYyZm1hV1gydGhiMzZ2NWc?oc=5"
+        },
+        {
+          "name": "BW Disrupt",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUGwxZFhhdXJWb3JHTlh2Rmg3NG43RE5BRk56SzBIeW50UjMxaE1uY1BMemlwR3l5LW1SZ29MeXZLVVgzaFJySFNwUzE5OF9vYk90R3dGMU1hWlQ1dWVqUTlLaVZBZDd2eEZjU0JLeGxwZjVBSHVlVGZUWVAzaWlrYkI2b2pvd2Ffb21pZTYtS0dTR0pVLWp4TGx4LUxYeks5UUE?oc=5"
         }
       ],
       "check": false,
@@ -261,6 +294,10 @@
         {
           "name": "Indian Startup News",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQmFRWG5xWXJRSGFUWXBQa1NsVmtFeXVzSmQzbk16dG02ZDl0YzI1Z0RWYlNLdG1oS01iYUJ4SHNZUkhjdTRTb0RjS0drMVp4dXJvZ0ZNejdCdFpoX2RpTkdnY0xuYUl1WkdHbXU4TzM4aGpIbTkwNWlMT3FzZ3ZrRXk3ZUVZRk1idDBYU1VZd191T0dEeEtwUWtmQi1pU3BqVnZZcXNMY1o3R1BjUk1WYS13eVdEbm1aYmk0RkZuUG5zbVV00gHEAUFVX3lxTE5CYVFYbnFZclFIYVRZcFBrU2xWa0V5dXNKZDNuTXp0bTZkOXRjMjVnRFZiU0t0bWhLTWJhQnhIc1lSSGN1NFNvRGNLR2sxWnh1cm9nRk16N0J0WmhfZGlOR2djTG5hSXVaR0dtdThPMzhoakhtOTA1aUxPcXNndmtFeTdlRVlGTWJ0MFhTVVl3X3VPR0R4S3BRa2ZCLWlTcGpWdllxc0xjWjdHUGNSTVZhLXd5V0RubVpiaTRGRm5QbnNtVXQ?oc=5"
+        },
+        {
+          "name": "ET Chemicals",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPSEM5V2dvMEd5eTFUR3JSdjR3Tzdhc1RtdjIzbWdQZmJ4WWVQSjBsRTA4VThkLTNVSHZOcXlFemhGZF9QMWdfZzNHblNJNkRiLWl5TVl4cVY0bWJYT1g3YUg1SFNvX0RwTnpyWmtWZzgwVWo5VmhhclZfTVF3ZzY1RnVBMGo1UlUxRUV6UTU0OEFLbUVXdFY4R3BIQ3pjWW9OVUNQUHBfZHU2OVM0R1E5QnBITTFhbXFGOXhobTJUeWZTOWg4blVLTGRwckNwLVM1R0pLZnI4LWp0dGg4YnVtNEZzNUdYVWxOM09xTlJIOTJRaFUycXltd0txOENfRHY3STRoOG44OFIzUdIBjwJBVV95cUxPc2ZGN0pPbUYtRzg5MFBhcTNxdGRoZW5FMmI0bEtLS1I3Z2VqbklKRnJteGd4S1REWjVtbHFmRkFSd0c4Vzd4ZDZ0el9iWWJLRGR0SzhiWWNjTVhqX3ptd2hXeUlCTExDMDNael9MNU9ubnNPMHg0RWlRS19jSHFPcUtNejBvMGYxdUlKQ3hwWHYxdTdZZzFPUU9FSVBlUlM1YU1ocHYzZmtyYkxucGhkaFpRV0ZCODBVaTNHUTVVXzZranduRURLN1hvWlpwWGNjTlFPWlN4c2dPdzQ1ZXVpSkJ4YVdQVlRaQl9IZi1ZaUQ1YnkzWXFrSUtnMXc5SnVyUFlvZFBOQzlyYmJXalh3?oc=5"
         }
       ],
       "check": false,
@@ -444,7 +481,7 @@
       "website": "",
       "sector": "Consumer",
       "industry": "Cookware and kitchenware",
-      "stage": "Undisclosed",
+      "stage": "Series A",
       "amount": "Rs 250 Cr",
       "amount_inr_cr": 250.0,
       "investors": [
@@ -452,7 +489,7 @@
       ],
       "lead_investor": "",
       "founders": "",
-      "valuation": "",
+      "valuation": "Rs 1,013 crore",
       "country": "India",
       "region": "india",
       "source": "YourStory",
@@ -461,6 +498,10 @@
         {
           "name": "YourStory",
           "url": "https://yourstory.com/2026/12/bergner-india-raises-rs-250-crore-from-a91-partners"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/decoding/decoding-bergner-india-founder-and-family-retain-2636-stake-after-27-mn-maiden-round-12946848"
         }
       ],
       "check": false,
@@ -494,6 +535,10 @@
         {
           "name": "BW Disrupt",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbU9PSnE2a0hvUXQ0UEcxX2FJSXpzaWF0R0lXTzZ4YWdNV3VPb0daa2xfSEFEYUk4cjhKZzE0RUVMcVl6ckk3WWIzRHZZcnpKaWtRd05FWG1QVHhiMUpQb0xKY0lDMXgwWEY1U043bXE1S3RqU0d6aUVNY3BBcUM3V1RkWDdLNEx5Y2VMeEhVeEFTWnFDcUVleHpwQnFHNXA5UHdtRC1tQnNocnhZYXdn?oc=5"
+        },
+        {
+          "name": "ET Entrepreneur",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZVBpSE1qUm9QbFh6R0N6TmdkY0RrMkZfVk10eFB4emdPUUhNRVBfOEdmMmprVFA5S0lQeGVib0FvTW92YVhiUEp6bVRzbDRiWFNBdW9ULVI3bjRCdUVja1hueEJTX0tDSW0zUzZoVFRMdWhub2kybUpHcWZqZzVva1lLbjVQYy1salM1QXdnc29vd2dmazJPQUtpbXNsX2RpQUoxMzBLTTZBOVBkQ2wxdXJ4UXNtaHphZTVMRVoyQVF5ZWhtOWRKcGpIbnnSAdIBQVVfeXFMUE9Zbjd5eUNZME8wRnh2ZXd4UGI1R1dveEFtSHhwQmE0TGR4dUlxQjN4VWdhdFRXT01tV2JEMjc5RnhSbHlvZHlVaUMxVTJ3azY3ZlRROThhdzZuWGt1cGhnWVJrYmFCRzJJVWNOaTh1MG1qQmFUelRxRW5oWG1UY2pJRVFwQ2RUUUt3VnYyUTVpczAyMUdEQko4S1NCTW9wZ3dOQ2YwRlo5LVVleGp3OUJPdDlTRWN3d0FESzRlUjJPSlR6VmduR0h2dTFFeVJ5Wk1R?oc=5"
         }
       ],
       "check": false,
@@ -2789,33 +2834,6 @@
       ],
       "check": false,
       "added": "2026-12-15"
-    },
-    {
-      "id": "nexera-health-2026-12-12",
-      "date": "2026-12-12",
-      "startup": "Nexera.Health",
-      "website": "",
-      "sector": "Healthcare",
-      "industry": "AI-powered healthcare platform",
-      "stage": "Undisclosed",
-      "amount": "$15 million",
-      "amount_inr_cr": 132.0,
-      "investors": [],
-      "lead_investor": "",
-      "founders": "Himanshu Rajpurohit",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Mint Companies",
-      "source_url": "https://www.livemint.com/companies/people/who-is-himanshu-rajpurohit-the-nexera-health-founder-rejected-on-shark-tank-india-now-on-forbes-30-under-30-11797075423611.html",
-      "sources": [
-        {
-          "name": "Mint Companies",
-          "url": "https://www.livemint.com/companies/people/who-is-himanshu-rajpurohit-the-nexera-health-founder-rejected-on-shark-tank-india-now-on-forbes-30-under-30-11797075423611.html"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-13"
     }
   ]
 }
